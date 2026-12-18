@@ -1,0 +1,156 @@
+items:
+  # Copy File Path
+  c:
+    command: workspace:copy-full-path
+    description: Copy File Path
+  # Show Files
+  f:
+    command: file-explorer:open
+    description: Show Files
+  
+  # Layout Switch
+  l:
+    command: workspaces:save-and-load
+    description: Toggle Layout
+  
+  # Toggle Left Sidebar
+  #~<C-k>R for right
+  L:
+    command: app:toggle-left-sidebar
+    description: Toggle Left Sidebar
+  
+  # Pinning Tab
+  p:
+    command: workspace:toggle-pin
+    description: Toggle Pin
+
+  # Go to page
+  P:
+    command: pdf-plus:go-to-page
+    description: Go to Page
+
+  # Quiet Outline
+  q:
+    description: Quiet Outline
+    items:
+      j:
+        command: obsidian-quiet-outline:dec-level
+        description: Quiet Outline - Decrease Level
+      k:
+        command: obsidian-quiet-outline:inc-level
+        description: Quiet Outline - Increase Level
+      q:
+        command: obsidian-quiet-outline:focus-heading-tree
+        description: Quiet Outline View
+
+  # Rename File
+  r:
+    command: workspace:edit-file-title
+    description: Rename File
+  
+  # Toggle Right Sidebar
+  #~<C-k>L for left
+  R:
+    command: app:toggle-right-sidebar
+    description: Toggle Right Sidebar
+
+  # Git Source Ctrl Tab
+  s:
+    command: obsidian-git:open-git-view
+    description: Git Source Control
+  
+  # Insert `CurrTime
+  t:
+    command: templater-obsidian:__Templates/`CurrTime.md
+    description: Insert Current Time
+  
+  # Focus on last note
+  #:Consistent with vscode
+  W:
+    command: editor:focus
+    description: Focus on Note
+  
+  # Close Tab
+  #:"Ctrl" to prevent accidental move
+  #~Same to direct <A-w> in most situations
+  #:A solution to terminal swallowing Alt keys; consitent with vscode
+  C-c:
+    command: pane-relief:ordered-close
+    description: Close Tab
+  
+  # Delete Current File
+  #:"Ctrl" to prevent accidental move
+  C-d:
+    command: app:delete-file
+    description: Delete File
+  
+  # Show in Explorer
+  #:"Ctrl" for involving leaving the workspace
+  C-e:
+    command: open-with-default-app:show
+    description: Show in Explorer
+  
+  # Open in Default App
+  C-o:
+    command: open-with-default-app:open
+    description: Open in Default App
+  
+  # Print PDF
+  #:Consistent with browser
+  C-p:
+    command: better-export-pdf:export-current-file-to-pdf
+    description: Export PDF
+  
+  # Reload App
+  #:"Ctrl" to prevent accidental move
+  C-r:
+    command: app:reload
+    description: Reload App
+  
+  # CkCs
+  #:Good old tradition
+  C-s:
+    command: app:open-settings
+    description: Config Keyboard Shortcut
+  
+  # Reserved
+  #:Prevent accidental double click
+  C-k:
+    command: "dummy"
+    description: dummy command
+  # Focus Terminal
+  C-`:
+    command: terminal:toggle-focus-on-last-terminal
+    description: Focus Terminal
+  
+  # Terminal Tab
+  A-`:
+    command: terminal:open-terminal.default.current
+    description: Open Terminal
+  
+  # Place Tabs
+  A-1:
+    command: pane-relief:put-1st
+    description: Move to Tab 1
+  A-2:
+    command: pane-relief:put-2nd
+    description: Move to Tab 2
+  A-3:
+    command: pane-relief:put-3rd
+    description: Move to Tab 3
+  A-9:
+    command: pane-relief:put-last
+    description: Move to Last Tab
+
+  # Swap Tabs
+  A-e:
+    command: pane-relief:swap-next
+    description: Swap Next Tab
+  A-q:
+    command: pane-relief:swap-prev
+    description: Swap Previous Tab
+  
+  # Repeat Last Command
+  .:
+    command: spacekeys:repeat-last
+    description: Repeat

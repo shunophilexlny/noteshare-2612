@@ -1,0 +1,14 @@
+*.git
+
+# Local Obsidian layouts, navigation history, and usage data
+/.obsidian/workspace*.json
+/.obsidian/vault-stats.json
+/.obsidian/plugins/obsidian-quiet-outline/markdown-states.json
+/.obsidian/plugins/various-complements/histories.json
+
+# Keep the live Iconic configuration and exclude its rotating backups
+/.obsidian/plugins/iconic/data.json.backup*
+
+# Local setup notes and editor swap files
+/.obsidian/snippets/*.NOTE.md
+.*.sw?

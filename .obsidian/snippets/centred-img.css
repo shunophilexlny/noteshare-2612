@@ -1,0 +1,18 @@
+.markdown-rendered img, 
+.cm-embed-block img {
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    /* Pushes the image left from its centered position */
+    position: relative !important;
+    right: 13px !important; 
+}
+
+.mermaid {
+    position: relative !important;
+    max-width: 450px;
+}
+
+text.sequenceNumber {
+    fill: #074e06 !important;
+}

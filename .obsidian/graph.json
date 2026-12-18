@@ -1,0 +1,51 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": true,
+  "hideUnresolved": true,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "[\"level\":Auths]",
+      "color": {
+        "a": 1,
+        "rgb": 1743238
+      }
+    },
+    {
+      "query": "[\"level\":Regis]",
+      "color": {
+        "a": 1,
+        "rgb": 58907
+      }
+    },
+    {
+      "query": "[\"level\":Hubs]",
+      "color": {
+        "a": 1,
+        "rgb": 16744448
+      }
+    },
+    {
+      "query": "[\"level\":SII]",
+      "color": {
+        "a": 1,
+        "rgb": 65531
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -0.8,
+  "nodeSizeMultiplier": 0.776302083333333,
+  "lineSizeMultiplier": 1.13359375,
+  "collapse-forces": false,
+  "centerStrength": 0.0859375,
+  "repelStrength": 11.40625,
+  "linkStrength": 0.908854166666667,
+  "linkDistance": 91,
+  "scale": 0.04231590268975911,
+  "close": true
+}

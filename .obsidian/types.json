@@ -1,0 +1,16 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "Parent": "text",
+    "Affiliation": "multitext",
+    "Category": "multitext",
+    "Certified": "datetime",
+    "Count": "number",
+    "Completion": "number",
+    "Level": "multitext",
+    "Rank": "multitext",
+    "Status": "multitext"
+  }
+}

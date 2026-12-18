@@ -1,0 +1,29 @@
+{
+  "pluginList": [
+    "zspher/obsidian-vimrc-support",
+    "artisticat1/obsidian-latex-suite"
+  ],
+  "pluginSubListFrozenVersion": [
+    {
+      "repo": "zspher/obsidian-vimrc-support",
+      "version": "latest"
+    },
+    {
+      "repo": "artisticat1/obsidian-latex-suite",
+      "version": "1.14.1"
+    }
+  ],
+  "themesList": [],
+  "updateAtStartup": true,
+  "updateThemesAtStartup": true,
+  "enableAfterInstall": true,
+  "loggingEnabled": false,
+  "loggingPath": "BRAT-log",
+  "loggingVerboseEnabled": false,
+  "debuggingMode": false,
+  "notificationsEnabled": false,
+  "globalTokenName": "",
+  "personalAccessToken": "",
+  "selectLatestPluginVersionByDefault": true,
+  "allowIncompatiblePlugins": false
+}

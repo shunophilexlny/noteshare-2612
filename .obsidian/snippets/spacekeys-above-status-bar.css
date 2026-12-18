@@ -1,0 +1,11 @@
+/* Dock Spacekeys suggestions to the top edge of the visible status bar. */
+body:has(.spacekeys-modal-container) .status-bar {
+  anchor-name: --spacekeys-status-bar;
+}
+
+.spacekeys-modal-container > .modal.spacekeys-modal {
+  background-color: #F1ECFE;
+  position: fixed;
+  bottom: 27px; /* Vault status-bar height for older Obsidian renderers. */
+  bottom: anchor(--spacekeys-status-bar top, 0px);
+}

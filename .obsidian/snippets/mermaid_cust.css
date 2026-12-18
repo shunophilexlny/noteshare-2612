@@ -1,0 +1,16 @@
+/* Center Mermaid diagrams in Obsidian */
+.block-language-mermaid,
+.mermaid {
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+}
+
+/* Control maximum size of the diagram SVG */
+.block-language-mermaid svg,
+.mermaid svg {
+  max-width: 100% !important;
+  /* max-height: 1145px !important; */
+  width: auto !important;
+  height: auto !important;
+}

@@ -1,0 +1,485 @@
+{
+  "hiddenProperties": [
+    "cssclasses",
+    "cover",
+    "banner_position",
+    "banner",
+    "cover_shape"
+  ],
+  "markdownProperties": [],
+  "propertyPillColors": {},
+  "propertyLongtextColors": {},
+  "tagColors": {},
+  "enableBanner": true,
+  "enableIcon": true,
+  "enableCover": true,
+  "bannerProperty": "banner",
+  "iconProperty": "icon",
+  "coverProperties": [
+    {
+      "property": "cover",
+      "format": ""
+    }
+  ],
+  "coverShapeProperty": "cover_shape",
+  "coverPositionProperty": "cover_position",
+  "bannerHeight": 150,
+  "bannerHeightMobile": 100,
+  "bannerHeightPopover": 100,
+  "bannerMargin": -20,
+  "bannerMarginMobile": 0,
+  "bannerFading": true,
+  "coverDefaultWidth1": 200,
+  "coverDefaultWidth2": 250,
+  "coverDefaultWidth3": 300,
+  "coverMaxHeight": 500,
+  "coverMaxHeightTopBottom": 400,
+  "coverMaxHeightMobile": 200,
+  "coverMaxHeightTopBottomCanvas": 200,
+  "coverVerticalWidth": 200,
+  "coverHorizontalWidth": 300,
+  "coverSquareWidth": 250,
+  "coverCircleWidth": 250,
+  "coverMaxWidthPopover": 150,
+  "coverMaxWidthCanvas": 150,
+  "progressProperties": {
+    "rating": {
+      "maxNumber": 100
+    },
+    "completion": {
+      "maxNumber": 100
+    }
+  },
+  "bannersFolder": "",
+  "coversFolder": "",
+  "showColorSettings": false,
+  "showTextColorSettings": false,
+  "showHiddenSettings": false,
+  "showHiddenEmptySettings": false,
+  "showExtraFormattings": false,
+  "showMdProperties": false,
+  "iconsFolder": "",
+  "iconSize": 70,
+  "iconTopMargin": 70,
+  "iconTopMarginMobile": 44,
+  "iconTopMarginWithoutBanner": -10,
+  "iconLeftMargin": 0,
+  "iconGap": 10,
+  "bannerIconGap": 0,
+  "bannerIconGapMobile": 20,
+  "iconColor": "",
+  "iconColorDark": "",
+  "iconBackground": false,
+  "bannerPositionProperty": "banner_position",
+  "addPillPadding": "all",
+  "enableColorButtonInBases": false,
+  "customDateFormat": "",
+  "customDateTimeFormat": "",
+  "enableCustomDateFormat": false,
+  "enableCustomDateFormatInBases": false,
+  "enableRelativeDateColors": false,
+  "settingsTab": "ICONS",
+  "propertyFormats": {},
+  "enableColoredProperties": true,
+  "nonLatinTagsSupport": false,
+  "enableColorButton": true,
+  "propertySearchKey": "Ctrl",
+  "showTagColorSettings": false,
+  "iconSizeMobile": 70,
+  "iconSizePopover": 50,
+  "hidePropertiesInPropTab": false,
+  "mathProperties": [],
+  "enableMath": false,
+  "dateColors": {
+    "past": {
+      "pillColor": "default",
+      "textColor": "default"
+    },
+    "present": {
+      "pillColor": "default",
+      "textColor": "default"
+    },
+    "future": {
+      "pillColor": "default",
+      "textColor": "default"
+    }
+  },
+  "coverPosition": "left",
+  "enableBannersInPopover": true,
+  "enableIconsInPopover": false,
+  "enableCoversInPopover": false,
+  "hideAllEmptyProperties": false,
+  "hiddenWhenEmptyProperties": [
+    "cssclasses"
+  ],
+  "iconInTitle": false,
+  "titleIconSize": 30,
+  "titleTextIconMatchTitleSize": true,
+  "imageLinkFormat": "link",
+  "hideMetadataContainerIfAllPropertiesHiddenEditing": false,
+  "hideMetadataContainerIfAllPropertiesHiddenReading": false,
+  "autoHidePropertiesWithBanner": false,
+  "hideCoverCollapsed": false,
+  "hidePropTitle": false,
+  "hideAddPropertyButton": false,
+  "dontShowColorMigrationMessage": false,
+  "propertyColors": {
+    "Affiliation": {
+      "GUNMU": {
+        "pillColor": "none",
+        "textColor": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        }
+      },
+      "MAJL": {
+        "pillColor": {
+          "h": 192,
+          "s": 100,
+          "l": 81
+        },
+        "textColor": "default"
+      },
+      "MATH": {
+        "pillColor": "blue",
+        "textColor": "default"
+      }
+    },
+    "Category": {
+      "AlgoProb": {
+        "pillColor": "green",
+        "textColor": "default"
+      },
+      "Basics": {
+        "pillColor": "yellow",
+        "textColor": "default"
+      },
+      "Courses": {
+        "pillColor": "blue",
+        "textColor": "default"
+      },
+      "Defi": {
+        "pillColor": "yellow",
+        "textColor": "default"
+      },
+      "Draft": {
+        "pillColor": {
+          "h": 0,
+          "s": 0,
+          "l": 33
+        },
+        "textColor": "default"
+      },
+      "Explained": {
+        "pillColor": "cyan",
+        "textColor": "default"
+      },
+      "GGG": {
+        "pillColor": "red",
+        "textColor": "default"
+      },
+      "GUNMU": {
+        "pillColor": "none",
+        "textColor": {
+          "h": 0,
+          "s": 0,
+          "l": 100
+        }
+      },
+      "Logs": {
+        "pillColor": {
+          "h": 180,
+          "s": 0,
+          "l": 49
+        },
+        "textColor": "default"
+      },
+      "MajorNotes": {
+        "pillColor": "yellow",
+        "textColor": "yellow"
+      },
+      "Methods": {
+        "pillColor": "blue",
+        "textColor": "default"
+      },
+      "Q&A": {
+        "pillColor": "green",
+        "textColor": "default"
+      },
+      "QuickNotes": {
+        "pillColor": "cyan",
+        "textColor": "default"
+      },
+      "Spec": {
+        "pillColor": "orange",
+        "textColor": "default"
+      },
+      "Sums": {
+        "pillColor": "yellow",
+        "textColor": "default"
+      },
+      "Transac": {
+        "pillColor": "cyan",
+        "textColor": "default"
+      },
+      "xmp": {
+        "pillColor": {
+          "h": 256,
+          "s": 100,
+          "l": 97
+        },
+        "textColor": {
+          "h": 258,
+          "s": 88,
+          "l": 66
+        }
+      }
+    },
+    "Status": {
+      "canon": {
+        "pillColor": {
+          "h": 70,
+          "s": 98,
+          "l": 83
+        },
+        "textColor": "default"
+      },
+      "ongoing": {
+        "pillColor": "green"
+      },
+      "pending": {
+        "pillColor": {
+          "h": 195,
+          "s": 98,
+          "l": 78
+        },
+        "textColor": {
+          "h": 203,
+          "s": 100,
+          "l": 50
+        }
+      },
+      "ref-ive": {
+        "pillColor": "red",
+        "textColor": "default"
+      }
+    },
+    "Level": {
+      "Auths": {
+        "textColor": {
+          "h": 171,
+          "s": 83,
+          "l": 23
+        },
+        "pillColor": {
+          "h": 172,
+          "s": 48,
+          "l": 57
+        }
+      },
+      "Hubs": {
+        "pillColor": {
+          "h": 29,
+          "s": 100,
+          "l": 66
+        },
+        "textColor": {
+          "h": 27,
+          "s": 100,
+          "l": 36
+        }
+      },
+      "Regis": {
+        "pillColor": {
+          "h": 75,
+          "s": 67,
+          "l": 63
+        },
+        "textColor": {
+          "h": 84,
+          "s": 100,
+          "l": 24
+        }
+      },
+      "SII": {
+        "pillColor": "cyan",
+        "textColor": "default"
+      }
+    },
+    "Rank": {
+      "⭐(拉)": {
+        "pillColor": {
+          "h": 233,
+          "s": 100,
+          "l": 77
+        },
+        "textColor": "default"
+      },
+      "⭐⭐(NPC)": {
+        "pillColor": {
+          "h": 233,
+          "s": 100,
+          "l": 77
+        },
+        "textColor": "default"
+      },
+      "⭐⭐⭐(人上人)": {
+        "pillColor": {
+          "h": 233,
+          "s": 100,
+          "l": 77
+        },
+        "textColor": "default"
+      },
+      "⭐⭐⭐⭐(顶级)": {
+        "pillColor": {
+          "h": 233,
+          "s": 100,
+          "l": 77
+        },
+        "textColor": "default"
+      },
+      "⭐⭐⭐⭐⭐(夯)": {
+        "pillColor": {
+          "h": 233,
+          "s": 100,
+          "l": 77
+        },
+        "textColor": "default"
+      }
+    },
+    "Comment": {
+      "GUNMUGUNMUGUNMUGUNMUGUNMUGUNMUGUNMUGUNMU": {
+        "pillColor": "default",
+        "textColor": {
+          "h": 0,
+          "s": 0,
+          "l": 84
+        }
+      }
+    },
+    "Description": {
+      "all pending issues from the whole vaults": {
+        "pillColor": "none",
+        "textColor": {
+          "h": 0,
+          "s": 0,
+          "l": 76
+        }
+      },
+      "calculus learning notes": {
+        "pillColor": "default",
+        "textColor": {
+          "h": 0,
+          "s": 0,
+          "l": 69
+        }
+      },
+      "GUNMUGUNMUGUNMU": {
+        "pillColor": "default",
+        "textColor": {
+          "h": 0,
+          "s": 0,
+          "l": 72
+        }
+      },
+      "pending TODOs that you would want to complete before a certain time": {
+        "pillColor": "default",
+        "textColor": {
+          "h": 0,
+          "s": 0,
+          "l": 85
+        }
+      }
+    },
+    "tags": {
+      "MATH": {
+        "pillColor": "default",
+        "textColor": "orange"
+      },
+      "Appendents": {
+        "pillColor": "orange",
+        "textColor": "default"
+      }
+    }
+  },
+  "propertyColorSettingRevealed": "",
+  "coverClassesMigrated2": true,
+  "propertySelectOptions": {},
+  "enablePropertySearch": true,
+  "enableSetNNColors": false,
+  "enableSetPPColorsFromNN": false,
+  "extraColors": [],
+  "themeColors": [
+    {
+      "name": "red",
+      "enabled": true
+    },
+    {
+      "name": "orange",
+      "enabled": true
+    },
+    {
+      "name": "yellow",
+      "enabled": true
+    },
+    {
+      "name": "green",
+      "enabled": true
+    },
+    {
+      "name": "cyan",
+      "enabled": true
+    },
+    {
+      "name": "blue",
+      "enabled": true
+    },
+    {
+      "name": "purple",
+      "enabled": true
+    },
+    {
+      "name": "pink",
+      "enabled": true
+    },
+    {
+      "name": "accent",
+      "enabled": true
+    }
+  ],
+  "showThemeColors": false,
+  "showExtraColors": false,
+  "showProgressBars": false,
+  "showSelectionButtons": false,
+  "propertySelectSettingRevealed": "",
+  "allTasksCount": "tasks",
+  "completedTasksCount": "tasks_completed",
+  "uncompletedTasksCount": "tasks_uncompleted",
+  "completedTasksStatuses": [
+    "x"
+  ],
+  "uncompletedTasksStatuses": [
+    " "
+  ],
+  "addBaseTagColor": true,
+  "enableTasksCount": true,
+  "enableTaskNotesCount": false,
+  "allTNTasksCount": "tn_tasks",
+  "completedTNTasksCount": "tn_tasks_completed",
+  "uncompletedTNTasksCount": "tn_tasks_uncompleted",
+  "allTNProjectTasksCount": "tn_project_tasks",
+  "completedTNProjectTasksCount": "tn_project_tasks_completed",
+  "uncompletedTNProjectTasksCount": "tn_project_tasks_uncompleted",
+  "allTNInlineTasksCount": "tn_inline_tasks",
+  "completedTNInlineTasksCount": "tn_inline_tasks_completed",
+  "uncompletedTNInlineTasksCount": "tn_inline_tasks_uncompleted",
+  "allTNAndCheckboxTasksCount": "tn_and_checkbox_tasks",
+  "completedTNAndCheckboxTasksCount": "tn_and_checkbox_tasks_completed",
+  "uncompletedTNAndCheckboxTasksCount": "tn_and_checkbox_tasks_uncompleted",
+  "enableColoredInlineTags": false,
+  "autoTasksCount": true,
+  "enableColoredTagsInTagPane": false,
+  "dataVersion": 0
+}

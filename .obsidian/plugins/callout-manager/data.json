@@ -1,0 +1,201 @@
+{
+  "callouts": {
+    "custom": [
+      "gooning",
+      "udst",
+      "g",
+      "met",
+      "eg",
+      "closed",
+      "specase",
+      "ref",
+      "example",
+      "todo",
+      "note",
+      "danger",
+      "quote",
+      "info",
+      "cite"
+    ],
+    "settings": {
+      "example": [
+        {
+          "changes": {}
+        },
+        {
+          "condition": {
+            "colorScheme": "light"
+          },
+          "changes": {}
+        },
+        {
+          "condition": {
+            "colorScheme": "dark"
+          },
+          "changes": {
+            "color": "168, 130, 255"
+          }
+        }
+      ],
+      "todo": [
+        {
+          "changes": {
+            "icon": "lucide-send"
+          }
+        },
+        {
+          "condition": {
+            "colorScheme": "light"
+          },
+          "changes": {
+            "color": "108, 153, 187"
+          }
+        },
+        {
+          "condition": {
+            "colorScheme": "dark"
+          },
+          "changes": {
+            "color": "108, 153, 187"
+          }
+        }
+      ],
+      "gooning": [
+        {
+          "changes": {
+            "icon": "lucide-heart",
+            "color": "255, 138, 138"
+          }
+        }
+      ],
+      "udst": [
+        {
+          "changes": {
+            "icon": "lucide-key",
+            "color": "97, 171, 255"
+          }
+        }
+      ],
+      "note": [
+        {
+          "changes": {
+            "icon": "lucide-message-circle-warning"
+          }
+        }
+      ],
+      "g": [
+        {
+          "changes": {
+            "icon": "lucide-alert-triangle"
+          }
+        },
+        {
+          "condition": {
+            "colorScheme": "light"
+          },
+          "changes": {
+            "color": "242, 146, 146"
+          }
+        },
+        {
+          "condition": {
+            "colorScheme": "dark"
+          },
+          "changes": {
+            "color": "255, 32, 32"
+          }
+        }
+      ],
+      "met": [
+        {
+          "changes": {
+            "icon": "lucide-file-pen-line",
+            "color": "245, 212, 0"
+          }
+        }
+      ],
+      "danger": [
+        {
+          "changes": {
+            "icon": "lucide-bell-ring"
+          }
+        },
+        {
+          "condition": {
+            "colorScheme": "light"
+          },
+          "changes": {
+            "color": "233, 49, 71"
+          }
+        },
+        {
+          "condition": {
+            "colorScheme": "dark"
+          },
+          "changes": {
+            "color": "233, 49, 71"
+          }
+        }
+      ],
+      "eg": [
+        {
+          "changes": {
+            "icon": "lucide-lightbulb",
+            "color": "152, 108, 254"
+          }
+        }
+      ],
+      "closed": [
+        {
+          "changes": {
+            "icon": "lucide-archive",
+            "color": "170, 170, 170"
+          }
+        }
+      ],
+      "specase": [
+        {
+          "changes": {
+            "icon": "lucide-bookmark",
+            "color": "255, 102, 0"
+          }
+        }
+      ],
+      "quote": [
+        {
+          "changes": {
+            "icon": "lucide-scroll",
+            "color": "158, 158, 158"
+          }
+        }
+      ],
+      "ref": [
+        {
+          "changes": {
+            "icon": "lucide-at-sign",
+            "color": "0, 184, 212"
+          }
+        }
+      ],
+      "info": [
+        {
+          "changes": {
+            "color": "8, 109, 221"
+          }
+        }
+      ],
+      "cite": [
+        {
+          "changes": {
+            "color": "158, 157, 157"
+          }
+        }
+      ]
+    }
+  },
+  "calloutDetection": {
+    "obsidian": false,
+    "theme": true,
+    "snippet": true
+  }
+}

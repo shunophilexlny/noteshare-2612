@@ -1,0 +1,16 @@
+.custom-divider {  
+border-top: 2.1px dotted #999da5da;  
+height: 0;  
+width: 67% !important;  
+  
+margin-block: 0.3em !important;  
+margin-inline: auto !important;  
+}
+
+.markdown-rendered .custom-divider {
+  display: flow-root;
+  border-top: 2.1px dotted #999da5da;
+  width: 67% !important;
+
+  margin: 0.3em auto !important;
+}

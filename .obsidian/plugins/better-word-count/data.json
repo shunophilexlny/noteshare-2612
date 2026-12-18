@@ -1,0 +1,43 @@
+{
+  "statusBar": [
+    {
+      "prefix": "",
+      "suffix": " Words",
+      "metric": {
+        "type": 0,
+        "counter": 0
+      }
+    },
+    {
+      "prefix": " ",
+      "suffix": "Chars",
+      "metric": {
+        "type": 0,
+        "counter": 1
+      }
+    },
+    {
+      "prefix": " ",
+      "suffix": "Pages",
+      "metric": {
+        "type": 0,
+        "counter": 5
+      }
+    }
+  ],
+  "altBar": [
+    {
+      "prefix": "Tot: ",
+      "suffix": " files",
+      "metric": {
+        "type": 2,
+        "counter": 6
+      }
+    }
+  ],
+  "countComments": true,
+  "collectStats": true,
+  "displaySectionCounts": true,
+  "pageWords": 64,
+  "statsPath": ".obsidian/vault-stats.json"
+}

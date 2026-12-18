@@ -1,0 +1,19 @@
+{
+  "textFontFamily": "Verdana,Consolas,Arial",
+  "monospaceFontFamily": "Consolas,Arial",
+  "baseFontSizeAction": true,
+  "baseFontSize": 19,
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "side-bar",
+    "canvas_cust_color",
+    "centred-img",
+    "mermaid_cust",
+    "vim-mode-powerline",
+    "spacekeys-above-status-bar"
+  ],
+  "cssTheme": "Minimal",
+  "theme": "moonstone",
+  "accentColor": "#8a5cf5",
+  "nativeMenus": false
+}

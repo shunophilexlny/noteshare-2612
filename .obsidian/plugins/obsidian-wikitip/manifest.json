@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-wikitip",
+  "name": "WikiTip",
+  "version": "1.4.0",
+  "minAppVersion": "1.1.0",
+  "description": "Formatted hover tips on annotated wikilinks, text and Markdown inline elements, compatible with modifier-key core Page Preview.",
+  "author": "CUSTOMID",
+  "isDesktopOnly": true
+}

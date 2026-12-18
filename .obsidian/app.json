@@ -1,0 +1,21 @@
+{
+  "showLineNumber": true,
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "trashOption": "system",
+  "uriCallbacks": false,
+  "attachmentFolderPath": "attachment",
+  "promptDelete": true,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  },
+  "showInlineTitle": true,
+  "strictLineBreaks": true,
+  "readableLineLength": true,
+  "vimMode": false,
+  "rightToLeft": false
+}

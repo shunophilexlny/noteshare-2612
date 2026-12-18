@@ -1,0 +1,146 @@
+{
+  "biggerIcons": "mobile",
+  "clickableIcons": "on",
+  "showAllFileIcons": true,
+  "showAllFolderIcons": true,
+  "minimalFolderIcons": true,
+  "showMarkdownTabIcons": true,
+  "showTitleIcons": true,
+  "showTagPillIcons": true,
+  "showMenuActions": true,
+  "showSuggestionIcons": true,
+  "showQuickSwitcherIcons": true,
+  "showMoveFileIcons": true,
+  "showItemName": "desktop",
+  "useSearchKeywords": "on",
+  "maxSearchResults": 300,
+  "colorPicker1": "list",
+  "colorPicker2": "rgb",
+  "uncolorHover": false,
+  "uncolorDrag": false,
+  "uncolorSelect": false,
+  "uncolorQuick": false,
+  "maxBackups": 5,
+  "dialogState": {
+    "iconMode": true,
+    "emojiMode": true,
+    "rulePage": "file"
+  },
+  "appIcons": {},
+  "tabIcons": {
+    "Strange New Worlds": {
+      "icon": "lucide-link-2"
+    }
+  },
+  "fileIcons": {
+    "LICENSE": {
+      "icon": "lucide-key"
+    },
+    "README.md": {
+      "icon": "lucide-info"
+    },
+    "attachment": {
+      "color": "orange"
+    },
+    "ct.md": {
+      "icon": "lucide-book"
+    },
+    "se.md": {
+      "icon": "lucide-book"
+    },
+    "spacekeys.yml": {
+      "icon": "lucide-settings"
+    }
+  },
+  "bookmarkIcons": {},
+  "tagIcons": {},
+  "propertyIcons": {
+    "Affiliation": {
+      "icon": "lucide-spline"
+    },
+    "Certified": {
+      "icon": "lucide-clock-check"
+    },
+    "Comment": {
+      "icon": "lucide-percent"
+    },
+    "Completion": {
+      "icon": "lucide-bar-chart-big"
+    },
+    "Count": {
+      "icon": "dice-glyph"
+    },
+    "Descripshun": {
+      "icon": "lucide-scroll-text"
+    },
+    "Description": {
+      "icon": "lucide-scroll-text"
+    },
+    "From": {
+      "icon": "lucide-clock-check"
+    },
+    "Level": {
+      "icon": "lucide-layers-3"
+    },
+    "Parent": {
+      "icon": "lucide-arrow-up-left-from-square"
+    },
+    "Rank": {
+      "icon": "lucide-star-half"
+    },
+    "Related": {
+      "icon": "link-glyph"
+    },
+    "SeeAlso": {
+      "icon": "lucide-spline-pointer"
+    },
+    "Status": {
+      "icon": "lucide-milestone"
+    },
+    "TODO_Level": {
+      "icon": "lucide-check-circle"
+    },
+    "TODO_Type": {
+      "icon": "lucide-circle-dot"
+    },
+    "ToMerge": {
+      "icon": "lucide-git-merge"
+    }
+  },
+  "ribbonIcons": {
+    "markdown-importer:Open format converter": {
+      "icon": "lucide-file-input"
+    },
+    "table-editor-obsidian:Advanced Tables Toolbar": {
+      "icon": "lucide-table-properties"
+    },
+    "templates:Insert template": {
+      "icon": "lucide-book-template"
+    },
+    "workspaces:Manage workspace layouts": {
+      "icon": "lucide-layout-template"
+    },
+    "zk-prefixer:Create new unique note": {
+      "icon": "lucide-pencil-line"
+    }
+  },
+  "fileRules": [
+    {
+      "id": "YHID6",
+      "name": "xopp file",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "extension",
+          "operator": "contains",
+          "value": "xopp"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-book-open-check"
+    }
+  ],
+  "folderRules": [],
+  "biggerSearchResults": "mobile",
+  "rememberDeletedItems": false
+}

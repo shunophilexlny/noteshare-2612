@@ -1,0 +1,115 @@
+{
+  "userAdmonitions": {
+    "tsts": {
+      "type": "tsts",
+      "color": "rgb(173, 113, 113)",
+      "icon": {
+        "name": "lucide-anchor",
+        "type": "obsidian"
+      },
+      "command": false,
+      "title": null,
+      "styleWithCss": false,
+      "noTitle": false,
+      "copy": true
+    },
+    "udst": {
+      "type": "udst",
+      "color": "rgb(0, 123, 255)",
+      "icon": {
+        "name": "lucide-key-round",
+        "type": "obsidian"
+      },
+      "command": false,
+      "styleWithCss": false,
+      "noTitle": true,
+      "copy": false
+    },
+    "met": {
+      "type": "met",
+      "color": "rgb(255, 234, 0)",
+      "icon": {
+        "name": "lucide-file-pen-line",
+        "type": "obsidian"
+      },
+      "command": false,
+      "styleWithCss": false,
+      "noTitle": true
+    },
+    "ref": {
+      "type": "ref",
+      "color": "rgb(0, 255, 204)",
+      "icon": {
+        "name": "at",
+        "type": "fas"
+      },
+      "command": false,
+      "title": "ref",
+      "styleWithCss": true,
+      "injectColor": false,
+      "noTitle": true,
+      "copy": false
+    },
+    "g": {
+      "type": "g",
+      "color": "#7d7d7d",
+      "icon": {
+        "name": "exclamation",
+        "type": "fas"
+      },
+      "command": false,
+      "styleWithCss": true,
+      "injectColor": false,
+      "noTitle": false
+    },
+    "ezm": {
+      "type": "ezm",
+      "color": "rgb(108, 153, 187)",
+      "icon": {
+        "name": "lucide-send",
+        "type": "obsidian"
+      },
+      "command": false,
+      "styleWithCss": false,
+      "noTitle": false,
+      "copy": false
+    },
+    "r": {
+      "type": "r",
+      "color": "rgb(81, 172, 32)",
+      "icon": {
+        "name": "lucide-target",
+        "type": "obsidian"
+      },
+      "command": false,
+      "title": "",
+      "iconWithCss": false,
+      "injectColor": true,
+      "noTitle": true,
+      "copy": false
+    }
+  },
+  "syntaxHighlight": false,
+  "copyButton": false,
+  "version": "12.0.11",
+  "autoCollapse": false,
+  "defaultCollapseType": "open",
+  "injectColor": true,
+  "parseTitles": true,
+  "dropShadow": true,
+  "hideEmpty": false,
+  "icons": [
+    "octicons",
+    "fas"
+  ],
+  "rpgDownloadedOnce": false,
+  "useSnippet": false,
+  "snippetPath": "custom-admonitions.514362",
+  "open": {
+    "admonitions": true,
+    "icons": true,
+    "other": true,
+    "advanced": false
+  },
+  "useFontAwesome": false
+}

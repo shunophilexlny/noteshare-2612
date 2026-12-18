@@ -1,0 +1,256 @@
+/* Override these in a CSS snippet; use body so portalled panels inherit them. */
+body {
+  --wikitip-underline-offset: 0.12em;
+  --wikitip-underline-gap: 0.05em;
+  --wikitip-line-width: 1px;
+  --wikitip-dash-style: dotted;
+  --wikitip-width: 360px;
+  --wikitip-max-width: 80vw;
+  --wikitip-max-height: 65vh;
+  --wikitip-padding: 16px 20px;
+  --wikitip-radius: 8px;
+  --wikitip-background: var(--background-primary);
+  --wikitip-text: var(--text-normal);
+  --wikitip-border: var(--background-modifier-border);
+  --wikitip-shadow: 0 4px 20px rgb(0 0 0 / 20%);
+  --wikitip-font-size: 14px;
+  --wikitip-line-height: 1.6;
+  --wikitip-title-size: 18px;
+  --wikitip-title-weight: 700;
+  --wikitip-title-gap: 12px;
+  --wikitip-paragraph-gap: 10px;
+  /* Shipped per-Mord overrides; remove a line to fall back to the global value. */
+  --wikitip-mord-highlight-offset: 0.24em;
+  --wikitip-mord-math-bottom: 0.01em;
+}
+
+/* Marker data is still in the source; the marker itself has no layout box. */
+.markdown-rendered span.wiki-tip[data-tip] { display: none; }
+
+/* Inline tip decoration.
+   - A wikilink tip keeps the established two-line treatment: a solid
+     text-decoration underline with the tip's dashed line below it.
+   - A non-wikilink Mord is marked with a single dashed underline in the
+     position the solid line used to occupy, so it keeps its own Markdown
+     decoration (bold, italic, strike-through, highlight, ...) untouched.
+   - Inline code keeps the dashed line below its background box (the 1.2.0
+     position), and a target that already draws an underline (u, external
+     links) keeps that underline and gains the dashed line below it.
+   box-decoration-break keeps the lines correct when a target wraps. */
+
+/* Per-Mord appearance customization. Every converted target carries a
+   `wikitip-kind-<kind>` class; the decoration below resolves these variables,
+   so a CSS snippet can restyle one Mord form without touching the others:
+     --wikitip-mord-<kind>-line-style   (default: --wikitip-dash-style)
+     --wikitip-mord-<kind>-line-width   (default: --wikitip-line-width)
+     --wikitip-mord-<kind>-line-color   (default: currentColor)
+     --wikitip-mord-<kind>-offset       (default: --wikitip-underline-offset)
+     --wikitip-mord-<kind>-gap          (default: --wikitip-underline-gap)
+   Kinds: text, bold, italic, strike, highlight, code, math, link, underline,
+   html, space. Wikilink tips use the same property names with a
+   `--wikitip-mord-wikilink-` prefix. Inline math's pseudo-element line
+   position is exposed as --wikitip-mord-math-bottom (default: 0.13em). */
+.markdown-rendered .wikitip-mord {
+  --wikitip-tip-style: var(--wikitip-dash-style);
+  --wikitip-tip-width: var(--wikitip-line-width);
+  --wikitip-tip-color: currentColor;
+  --wikitip-tip-offset: var(--wikitip-underline-offset);
+  --wikitip-tip-gap: var(--wikitip-underline-gap);
+  --wikitip-tip-bottom: 0.13em;
+}
+.markdown-rendered .wikitip-kind-text {
+  --wikitip-tip-style: var(--wikitip-mord-text-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-text-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-text-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-text-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-text-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-bold {
+  --wikitip-tip-style: var(--wikitip-mord-bold-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-bold-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-bold-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-bold-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-bold-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-italic {
+  --wikitip-tip-style: var(--wikitip-mord-italic-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-italic-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-italic-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-italic-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-italic-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-strike {
+  --wikitip-tip-style: var(--wikitip-mord-strike-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-strike-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-strike-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-strike-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-strike-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-highlight {
+  --wikitip-tip-style: var(--wikitip-mord-highlight-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-highlight-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-highlight-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-highlight-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-highlight-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-code {
+  --wikitip-tip-style: var(--wikitip-mord-code-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-code-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-code-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-code-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-code-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-math {
+  --wikitip-tip-style: var(--wikitip-mord-math-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-math-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-math-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-math-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-math-gap, var(--wikitip-underline-gap));
+  --wikitip-tip-bottom: var(--wikitip-mord-math-bottom, 0.13em);
+}
+.markdown-rendered .wikitip-kind-link {
+  --wikitip-tip-style: var(--wikitip-mord-link-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-link-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-link-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-link-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-link-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-underline {
+  --wikitip-tip-style: var(--wikitip-mord-underline-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-underline-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-underline-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-underline-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-underline-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-html {
+  --wikitip-tip-style: var(--wikitip-mord-html-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-html-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-html-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-html-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-html-gap, var(--wikitip-underline-gap));
+}
+.markdown-rendered .wikitip-kind-space {
+  --wikitip-tip-style: var(--wikitip-mord-space-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-space-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-space-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-space-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-space-gap, var(--wikitip-underline-gap));
+}
+
+/* Wikilink tips: solid + dashed, customizable as the "wikilink" kind. */
+.markdown-rendered a.internal-link.wikitip-link {
+  --wikitip-tip-style: var(--wikitip-mord-wikilink-line-style, var(--wikitip-dash-style));
+  --wikitip-tip-width: var(--wikitip-mord-wikilink-line-width, var(--wikitip-line-width));
+  --wikitip-tip-color: var(--wikitip-mord-wikilink-line-color, currentColor);
+  --wikitip-tip-offset: var(--wikitip-mord-wikilink-offset, var(--wikitip-underline-offset));
+  --wikitip-tip-gap: var(--wikitip-mord-wikilink-gap, var(--wikitip-underline-gap));
+  text-decoration-line: underline !important;
+  text-decoration-style: solid !important;
+  text-decoration-color: var(--wikitip-tip-color) !important;
+  text-decoration-thickness: var(--wikitip-tip-width) !important;
+  text-underline-offset: var(--wikitip-tip-offset) !important;
+  border-bottom: var(--wikitip-tip-width) var(--wikitip-tip-style) var(--wikitip-tip-color);
+  padding-bottom: calc(var(--wikitip-tip-offset) + var(--wikitip-tip-gap));
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  cursor: help;
+}
+.markdown-rendered a.internal-link.wikitip-preview-mode { cursor: pointer; }
+
+/* Non-wikilink Mords: one dashed line, where the solid one used to be. */
+.markdown-rendered .wikitip-mord.wikitip-link:not(.wikitip-already-underlined) {
+  text-decoration-line: underline !important;
+  text-decoration-style: var(--wikitip-tip-style) !important;
+  text-decoration-color: var(--wikitip-tip-color) !important;
+  text-decoration-thickness: var(--wikitip-tip-width) !important;
+  text-underline-offset: var(--wikitip-tip-offset) !important;
+  cursor: help;
+}
+
+/* Inline code: no line through the code text; keep the dashed line below the
+   code's background box. */
+.markdown-rendered code.wikitip-mord.wikitip-link:not(.wikitip-already-underlined) {
+  text-decoration-line: none !important;
+  border-bottom: var(--wikitip-tip-width) var(--wikitip-tip-style) var(--wikitip-tip-color);
+  padding-bottom: calc(var(--wikitip-tip-offset) + var(--wikitip-tip-gap));
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+/* Inline math: MathJax CHTML renders every glyph as an atomic inline-block, so
+   no text-decoration on the math element (or its ancestors) is ever painted.
+   Draw the same dashed line with a pseudo-element anchored to the inline box. */
+.markdown-rendered .wikitip-mord.math:not(.wikitip-already-underlined) {
+  position: relative;
+  text-decoration-line: none !important;
+}
+.markdown-rendered .wikitip-mord.math:not(.wikitip-already-underlined)::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: var(--wikitip-tip-bottom);
+  border-bottom: var(--wikitip-tip-width) var(--wikitip-tip-style) var(--wikitip-tip-color);
+  pointer-events: none;
+}
+
+/* A target that already draws an underline keeps it; add the dashed line below
+   it (the pre-1.3.0 look for these targets). */
+.markdown-rendered .wikitip-mord.wikitip-link.wikitip-already-underlined {
+  text-decoration-thickness: var(--wikitip-tip-width) !important;
+  text-underline-offset: var(--wikitip-tip-offset) !important;
+  border-bottom: var(--wikitip-tip-width) var(--wikitip-tip-style) var(--wikitip-tip-color);
+  padding-bottom: calc(var(--wikitip-tip-offset) + var(--wikitip-tip-gap));
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  cursor: help;
+}
+
+/* A "none of Word" Mord has no text to decorate; the plugin renders a "?" in
+   its place and the rule above gives it the same single dotted underline. */
+
+.wikitip-popup {
+  position: fixed;
+  z-index: 10000;
+  display: block;
+  opacity: 1;
+  pointer-events: auto;
+  width: var(--wikitip-width);
+  max-width: min(var(--wikitip-max-width), calc(100vw - 24px));
+  max-height: var(--wikitip-max-height);
+  height: auto;
+  min-height: 0;
+  overflow: auto;
+  box-sizing: border-box;
+  padding: var(--wikitip-padding);
+  border: 1px solid var(--wikitip-border);
+  border-radius: var(--wikitip-radius);
+  background: var(--wikitip-background);
+  color: var(--wikitip-text);
+  box-shadow: var(--wikitip-shadow);
+  font-size: var(--wikitip-font-size);
+  line-height: var(--wikitip-line-height);
+  font-weight: normal;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.wikitip-popup .wikitip-title {
+  color: var(--wikitip-link-color);
+  font-size: var(--wikitip-title-size);
+  font-weight: var(--wikitip-title-weight);
+  margin-bottom: var(--wikitip-title-gap);
+}
+/* The title is a clone of the on-screen target (see cloneTitleElement); it
+   keeps the target's Markdown decoration but not the tip decoration. */
+.wikitip-popup .wikitip-title-element { color: inherit; }
+.wikitip-popup .wikitip-body { font-size: inherit; line-height: inherit; }
+.wikitip-popup .wikitip-body p { margin: 0 0 var(--wikitip-paragraph-gap); }
+.wikitip-popup .wikitip-body > :last-child { margin-bottom: 0; }
+.wikitip-popup .wikitip-body a { color: var(--wikitip-link-color); }
+
+/* Set only on a verified, used definition in a Reading-view render. */
+.markdown-preview-view blockquote.wikitip-definition-hidden { display: none !important; }
+
+/* Hide a footnote list once every entry in it belonged to a WikiTip. */
+.markdown-preview-view section.footnotes.wikitip-footnotes-empty { display: none !important; }

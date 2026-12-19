@@ -18,7 +18,7 @@
 
 ###### 语言的分类:
 
-> **Co**: @[CT_CAL_PPT, p.13](attachment/CT_CAL_PPT.pdf#page=13)
+> **另见**: @[CT_CAL_PPT, p.13](attachment/CT_CAL_PPT.pdf#page=13)
 
 - 低级语言
 	- 机器语言 @[CT_CAL_PPT, p.14](attachment/CT_CAL_PPT.pdf#page=14)
@@ -33,24 +33,24 @@
 ###### 程序分类:
 
 - **翻译程序**：能够将用某种编程语言编写的程序转换成另一种编程语言的程序，而且后者与前者的保持**逻辑上是等价**的。
-  > **X2**(img): @[CT_DFH_PPT, p.7](attachment/CT_DFH_PPT.pdf#page=7)
+  > **摘录**(图像): @[CT_DFH_PPT, p.7](attachment/CT_DFH_PPT.pdf#page=7)
 
    <img src="attachment/d2f6c963725b5ecdc77bf7b48ab6bd73.png" width="375" alt="">
 
    （不一定要转换成低级语言，可能是高级语言间相互转换）
 - **编译程序**：将**高级程序设计语言**程序翻译成逻辑上等价的**低级语言**(汇编语言,机器语言)程序的**翻译程序**。
-  > **X2**(img): @[CT_CAL_PPT, p.19](attachment/CT_CAL_PPT.pdf#page=19)
+  > **摘录**(图像): @[CT_CAL_PPT, p.19](attachment/CT_CAL_PPT.pdf#page=19)
 
    <img src="attachment/093b0a6c7a3f5287e4fe872b1db0dd1f.png" width="536" alt="">
 
 - **解释程序**：将源程序的某一条语句翻译后立即执行这一条语句，**边解释边执行**源程序本身，而**不产生目标程序**的翻译程序。
-  > **X2**(img): @[CT_CAL_PPT, p.20](attachment/CT_CAL_PPT.pdf#page=20)
+  > **摘录**(图像): @[CT_CAL_PPT, p.20](attachment/CT_CAL_PPT.pdf#page=20)
 
    <img src="attachment/f53f0a8bd09bda662874a92f8c334dca.png" width="356" alt="">
 
 *翻译器与解释器的区别*：
 
-> **X2**(img): @[CT_DFH_PPT, p.9](attachment/CT_DFH_PPT.pdf#page=9)
+> **摘录**(图像): @[CT_DFH_PPT, p.9](attachment/CT_DFH_PPT.pdf#page=9)
   
   <img src="attachment/e38e9826060c1b0ca54df65a5f7ebacd.png" width="383" alt="">
 
@@ -85,7 +85,7 @@
 
 前端和后端以中间代码为界
 
-> **X2**(img): @[CT_CAL_PPT, p.34](attachment/CT_CAL_PPT.pdf#page=34)
+> **摘录**(图像): @[CT_CAL_PPT, p.34](attachment/CT_CAL_PPT.pdf#page=34)
 
 <img src="attachment/6a6b778923fe96ffc6fef6cecbfe6bbb.png" width="525" alt="">
 
@@ -192,7 +192,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 - 需要提供必要的答案图形或表格
 ```
 
-> **Sa**: 课件里的题
+> **也见**: 课件里的题
 > 
 > - @[[#总结 - 从 Regex 到化简后的 DFA:]]
 
@@ -206,7 +206,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 2. 生成标记
 3. 构建标记序列
 
-> **X2**(img): @[CT_CAL_PPT, p.42](attachment/CT_CAL_PPT.pdf#page=42)
+> **摘录**(图像): @[CT_CAL_PPT, p.42](attachment/CT_CAL_PPT.pdf#page=42)
 
 <img src="attachment/22f6b58d5a46d778bd58c81cc3671d72.png" width="598" alt="">
 
@@ -216,7 +216,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 <token> ::= '<' <词法单元类别> ',' <词法单元属性值> '>'
 ```
 
-> **X2**(img): @[CT_CAL_PPT, p.50](attachment/CT_CAL_PPT.pdf#page=50)
+> **摘录**(图像): @[CT_CAL_PPT, p.50](attachment/CT_CAL_PPT.pdf#page=50)
 
 ![](attachment/c7239bbd9daa13f06fe83bbf5a98e87a.png)
 
@@ -260,13 +260,13 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>示例</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.71](attachment/CT_CAL_PPT.pdf#page=71)
+> **摘录**(图像): @[CT_CAL_PPT, p.71](attachment/CT_CAL_PPT.pdf#page=71)
 
 <img src="attachment/5f6235f33be5346a8dcb635d34917d88.png" width="481" alt="">
 
 <u>示例</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.73](attachment/CT_CAL_PPT.pdf#page=73)
+> **摘录**(图像): @[CT_CAL_PPT, p.73](attachment/CT_CAL_PPT.pdf#page=73)
 
 <img src="attachment/3d54784fd727be50723dbd4f7cc362cc.png" width="385" alt="">
 
@@ -308,7 +308,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 *$\varepsilon \mathrm{-closure}(I)$ 和 $\mathrm{Move}(I,a)$*:
 
-> **X2**(img): @[CT_CAL_PPT, p.81](attachment/CT_CAL_PPT.pdf#page=81)
+> **摘录**(图像): @[CT_CAL_PPT, p.81](attachment/CT_CAL_PPT.pdf#page=81)
 
    <img src="attachment/19cd63eb1b28ee120401387949461219.png" width="561" alt="">
 
@@ -376,17 +376,17 @@ $$(a\mid b)^*abb$$
 
 NFA:
 
-> **X2**(img): @[CT_CAL_PPT, p.83](attachment/CT_CAL_PPT.pdf#page=83)
+> **摘录**(图像): @[CT_CAL_PPT, p.83](attachment/CT_CAL_PPT.pdf#page=83)
 
 <img src="attachment/aaa92cfcfc2b99d6357968eba90622bd.png" width="499" alt="">
 
 DFA:
 
-> **X2**(img): @[CT_CAL_PPT, p.86](attachment/CT_CAL_PPT.pdf#page=86)
+> **摘录**(图像): @[CT_CAL_PPT, p.86](attachment/CT_CAL_PPT.pdf#page=86)
 
 <img src="attachment/7040a23972dd0442b15eedb0fb723f55.png" width="331" alt="">
 
-> **Sa**: 化简 DFA (后续任务) @[[#Hopcroft 算法:]]
+> **也见**: 化简 DFA (后续任务) @[[#Hopcroft 算法:]]
 
 > __*Back to*__... <!-- omn@backlinks:v2:85c76cb6ff289145 -->
 >
@@ -397,7 +397,7 @@ DFA:
 
 ###### Hopcroft 算法:
 
-> **Pre**: @[[#状态转换图/概念:]]
+> **前置**: @[[#状态转换图/概念:]]
 
 *标识*：
 
@@ -458,22 +458,22 @@ DFA:
 反正就按照下面的规则画就完了:
 
 - **单字符**：简单双状态
-  > **X2**(img): @[CT_CAL_PPT, p.93](attachment/CT_CAL_PPT.pdf#page=93)
+  > **摘录**(图像): @[CT_CAL_PPT, p.93](attachment/CT_CAL_PPT.pdf#page=93)
 
    <img src="attachment/be6ed496f6858d4115ebdcef9b949a7f.png" width="189" alt=""> <img src="attachment/94db2a6d6e5fd75dd10b9475558dce29.png" width="194" alt="">
 
 - **连接**：接受状态连初始状态
-  > **X2**(img): @[CT_CAL_PPT, p.94](attachment/CT_CAL_PPT.pdf#page=94)
+  > **摘录**(图像): @[CT_CAL_PPT, p.94](attachment/CT_CAL_PPT.pdf#page=94)
 
    <img src="attachment/7bba2d2ae7d426beeb49758687012b37.png" width="348" alt="">
 
 - **或运算**：用空串转移岔开来
-  > **X2**(img): @[CT_CAL_PPT, p.95](attachment/CT_CAL_PPT.pdf#page=95)
+  > **摘录**(图像): @[CT_CAL_PPT, p.95](attachment/CT_CAL_PPT.pdf#page=95)
 
    <img src="attachment/a7b45dda194d7862ef9ee230485657a3.png" width="436" alt="">
 
 - **闭包**: 空串连接始末状态，加自环和捷径
-  > **X2**(img): @[CT_CAL_PPT, p.96](attachment/CT_CAL_PPT.pdf#page=96)
+  > **摘录**(图像): @[CT_CAL_PPT, p.96](attachment/CT_CAL_PPT.pdf#page=96)
 
    <img src="attachment/f6663fa02a81b17ef051f895ad4ee84a.png" width="396" alt="">
 
@@ -483,7 +483,7 @@ DFA:
 
 $$ (a \mid b)^{*}abb $$
 
-> **X2**(img): @[CT_CAL_PPT, p.104](attachment/CT_CAL_PPT.pdf#page=104)
+> **摘录**(图像): @[CT_CAL_PPT, p.104](attachment/CT_CAL_PPT.pdf#page=104)
 
 <img src="attachment/b875d43d4bcbf3f9eb2b3c8a2c54a714.png" width="552" alt="">
 
@@ -496,7 +496,7 @@ $$ (a \mid b)^{*}abb $$
 
 ###### 总结 - 从 Regex 到化简后的 DFA:
 
-> **Pre**:
+> **前置**:
 > 
 > - @[[#Thompson 算法:]]
 > - @[[#子集法:]]
@@ -657,7 +657,7 @@ $abc$ 的前缀有：$\varepsilon$, $a$, $ab$, $abc$
 
 <u>例</u>: [CT_CAL_PPT, p.137](attachment/CT_CAL_PPT.pdf#page=137)
 
-> **X2**(img): @[CT_CAL_PPT, p.137](attachment/CT_CAL_PPT.pdf#page=137)
+> **摘录**(图像): @[CT_CAL_PPT, p.137](attachment/CT_CAL_PPT.pdf#page=137)
 
 <img src="attachment/66a7a8660f8ca7033979468c9c27642d.png" width="561" alt="">
 
@@ -697,7 +697,7 @@ $$ \begin{align}\, & A\rightarrow\beta_{1}A'\;\vert\;\beta_{2}A'\;\vert\;\dots \
 
 <u>例题</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.150](attachment/CT_CAL_PPT.pdf#page=150)
+> **摘录**(图像): @[CT_CAL_PPT, p.150](attachment/CT_CAL_PPT.pdf#page=150)
 
 <img src="attachment/6f3f3a5b46653a7515558cf63a8c519a.png" width="194" alt="">
 
@@ -779,7 +779,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 > *提示词的提示词*："给自上而下和自下而上分析都搞一个 `###### .../复习题:` 小节，参考第二章的范例"
 
-> **Sa**: 课件里的题
+> **也见**: 课件里的题
 > 
 > - @[[#计算 FIRST() 和 FOLLOW() 集]]
 > - @[[#构建预测分析表:]]
@@ -847,7 +847,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>例题</u>: @[CT_CAL_PPT, p.171](attachment/CT_CAL_PPT.pdf#page=171)
 
-> **X2**(img): @[CT_CAL_PPT, p.171](attachment/CT_CAL_PPT.pdf#page=171)
+> **摘录**(图像): @[CT_CAL_PPT, p.171](attachment/CT_CAL_PPT.pdf#page=171)
 
 <img src="attachment/0d25d1a478d8162e824d048b2a757d05.png" width="736" alt="">
 
@@ -878,7 +878,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 *形式化描述+手搓算法*：
 
-> **Pre**: [[#FIRST() 集]]
+> **前置**: [[#FIRST() 集]]
 
 自顶向下计算给出文法中所有非终止符的 FOLLOW() 集：
 
@@ -908,7 +908,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>例题</u>: @[CT_CAL_PPT, p.174](attachment/CT_CAL_PPT.pdf#page=174)
 
-> **X2**(img): @[CT_CAL_PPT, p.174](attachment/CT_CAL_PPT.pdf#page=174)
+> **摘录**(图像): @[CT_CAL_PPT, p.174](attachment/CT_CAL_PPT.pdf#page=174)
 
 <img src="attachment/f9784224708ba97e515fa136884ce053.png" width="525" alt="">
 
@@ -933,13 +933,13 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>例</u>: @[CT_CAL_PPT, p.176](attachment/CT_CAL_PPT.pdf#page=176)
 
-> **X2**(img): @[CT_CAL_PPT, p.176](attachment/CT_CAL_PPT.pdf#page=176)
+> **摘录**(图像): @[CT_CAL_PPT, p.176](attachment/CT_CAL_PPT.pdf#page=176)
 
 <img src="attachment/7630d215c9f30712b6df5ecae73706cf.png" width="555" alt="">
 
 ###### 构建预测分析表:
 
-> **Pre**: [[#计算 FIRST() 和 FOLLOW() 集]]
+> **前置**: [[#计算 FIRST() 和 FOLLOW() 集]]
 
 > **Ao**: @[CT_CAL_PPT, p.175](attachment/CT_CAL_PPT.pdf#page=175)
 
@@ -964,7 +964,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>例题</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.176](attachment/CT_CAL_PPT.pdf#page=176)
+> **摘录**(图像): @[CT_CAL_PPT, p.176](attachment/CT_CAL_PPT.pdf#page=176)
 
 <img src="attachment/050e10af538f84d744f28c304580ff51.png" width="609" alt="">
 
@@ -979,12 +979,12 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 *预测分析栈*：@[CT_CAL_PPT, p.177](attachment/CT_CAL_PPT.pdf#page=177)
 
 1. 启动时存储一个栈底符号（*串终结符*） '$\$$' 和一个 *开始符号* $S$.
-   > **X2**(img): @[CT_CAL_PPT, p.177](attachment/CT_CAL_PPT.pdf#page=177)
+   > **摘录**(图像): @[CT_CAL_PPT, p.177](attachment/CT_CAL_PPT.pdf#page=177)
 
     <img src="attachment/9bda7d2959e4f59b64cc6ad6ed5b55e1.png" width="72" alt="">
 
 2. 记当前栈顶指针指向 '$X$'，*输入缓冲区* 给出的输入符号为 '$a$'，*预测分析表* 的某一格则用 $\mathrm{M}(X,a)$ 表示。我们从输入的字符串的**左边**开始依次读入
-   > **X2**(img): @[CT_CAL_PPT, p.177](attachment/CT_CAL_PPT.pdf#page=177)
+   > **摘录**(图像): @[CT_CAL_PPT, p.177](attachment/CT_CAL_PPT.pdf#page=177)
 
     <img src="attachment/038db3b4ef0b503615f6a5e27c0dd7b0.png" width="171" alt="">
 
@@ -1002,7 +1002,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 ###### 使用预测分析表:
 
-> **Pre**: 需要了解前面几个知识点
+> **前置**: 需要了解前面几个知识点
 > 
 > - [[#构建预测分析表:]]
 > - [[#预测分析栈]]
@@ -1034,13 +1034,13 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>例题</u>: @[CT_CAL_PPT, p.185](attachment/CT_CAL_PPT.pdf#page=185)
 
-> **X2**(img): @[CT_CAL_PPT, p.185](attachment/CT_CAL_PPT.pdf#page=185)
+> **摘录**(图像): @[CT_CAL_PPT, p.185](attachment/CT_CAL_PPT.pdf#page=185)
 
 <img src="attachment/b7fb42556d741539242b27555d10059c.png" width="339" alt="">
 
 <u>例题</u>: @[CT_CAL_PPT, p.186](attachment/CT_CAL_PPT.pdf#page=186)
 
-> **X2**(img): @[CT_CAL_PPT, p.186](attachment/CT_CAL_PPT.pdf#page=186)
+> **摘录**(图像): @[CT_CAL_PPT, p.186](attachment/CT_CAL_PPT.pdf#page=186)
 
 <img src="attachment/00d2c556c840a9454b66b5e55c71025c.png" width="340" alt="">
 
@@ -1048,13 +1048,13 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 判断给出的文法是否为 LL(1) 文法，如果不是，改写成 LL(1) 文法并给出预测分析表
 
-> **X2**(img): @[CT_CAL_PPT, p.187](attachment/CT_CAL_PPT.pdf#page=187)
+> **摘录**(图像): @[CT_CAL_PPT, p.187](attachment/CT_CAL_PPT.pdf#page=187)
 
 <img src="attachment/5183143c139efb7ef30e7219ecfe53e9.png" width="532" alt="">
 
 <u>例题</u>: 二义性文法不是 LL(1) 文法 @[CT_CAL_PPT, p.188](attachment/CT_CAL_PPT.pdf#page=188)
 
-> **X2**(img): @[CT_CAL_PPT, p.188](attachment/CT_CAL_PPT.pdf#page=188)
+> **摘录**(图像): @[CT_CAL_PPT, p.188](attachment/CT_CAL_PPT.pdf#page=188)
 
 <img src="attachment/d7c49279985ad75737c72195af1ad16f.png" width="528" alt="">
 
@@ -1067,7 +1067,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 ###### LL(1) 分析的实现:
 
-> **Pre**: [[#预测分析表]]
+> **前置**: [[#预测分析表]]
 
 使用预测分析表可以实现 LL(1) 分析。
 
@@ -1137,7 +1137,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 > *提示词的提示词*："给自上而下和自下而上分析都搞一个 `###### .../复习题:` 小节，参考第二章的范例"
 
-> **Sa**: 课件里的题
+> **也见**: 课件里的题
 > 
 > - @[[#LR(0) 项目冲突:]]
 > - @[[#构造 SLR(1) 分析表:]]
@@ -1214,7 +1214,7 @@ $$ A\rightarrow\cdot \gamma   $$
 
 <u>例题</u>: @[CT_CAL_PPT, p.200](attachment/CT_CAL_PPT.pdf#page=200)
 
-> **X2**(img): @[CT_CAL_PPT, p.200](attachment/CT_CAL_PPT.pdf#page=200)
+> **摘录**(图像): @[CT_CAL_PPT, p.200](attachment/CT_CAL_PPT.pdf#page=200)
 
 <img src="attachment/d83dc8f469c1fce7c38f458589e9452a.png" width="491" alt="">
 
@@ -1246,7 +1246,7 @@ $$ A\rightarrow\cdot \gamma   $$
 
 ###### LR(0) 状态机与项集规范族:
 
-> **Pre**: 之前的两点
+> **前置**: 之前的两点
 > 
 > - [[#CLOSURE(I) 项集:]]
 > - [[#GOTO(I,X) 项集:]]
@@ -1284,7 +1284,7 @@ $$ A\rightarrow\cdot \gamma   $$
 
 最终产生的 LR(0) 状态机：
 
-> **X2**(img): @[CT_CAL_PPT, p.205](attachment/CT_CAL_PPT.pdf#page=205)
+> **摘录**(图像): @[CT_CAL_PPT, p.205](attachment/CT_CAL_PPT.pdf#page=205)
 
 <img src="attachment/038b8f513cc86d63a8ab666916dfc8f9.png" width="387" alt="">
 
@@ -1312,7 +1312,7 @@ $$ A\rightarrow\cdot \gamma   $$
 
 <u>例</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.195](attachment/CT_CAL_PPT.pdf#page=195)
+> **摘录**(图像): @[CT_CAL_PPT, p.195](attachment/CT_CAL_PPT.pdf#page=195)
 
 <img src="attachment/a53f0f4abdc8f65c5638bd13f42bc1b3.png" width="328" alt="">
 
@@ -1350,7 +1350,7 @@ $$ A\rightarrow\cdot \gamma   $$
 
 <u>例题</u>: @[CT_CAL_PPT, p.207](attachment/CT_CAL_PPT.pdf#page=207)
 
-> **X2**(img): @[CT_CAL_PPT, p.207](attachment/CT_CAL_PPT.pdf#page=207)
+> **摘录**(图像): @[CT_CAL_PPT, p.207](attachment/CT_CAL_PPT.pdf#page=207)
 
 <img src="attachment/4e9ceb0e9133667ad1b555566f3eb64d.png" width="629" alt="">
 
@@ -1370,7 +1370,7 @@ $$ A\rightarrow\cdot \gamma   $$
 
 <u>例题</u>: @[CT_CAL_PPT, p.209](attachment/CT_CAL_PPT.pdf#page=209)
 
-> **X2**(img): @[CT_CAL_PPT, p.209](attachment/CT_CAL_PPT.pdf#page=209)
+> **摘录**(图像): @[CT_CAL_PPT, p.209](attachment/CT_CAL_PPT.pdf#page=209)
 
 <img src="attachment/b84e6e2ace5794c9ac57529aad8646fd.png" width="570" alt="">
 
@@ -1409,7 +1409,7 @@ $$ A\rightarrow\cdot \gamma   $$
 
 <u>例题</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.211](attachment/CT_CAL_PPT.pdf#page=211)
+> **摘录**(图像): @[CT_CAL_PPT, p.211](attachment/CT_CAL_PPT.pdf#page=211)
 
 <img src="attachment/b8aa4f20ba04dd0c15ef8061008e66db.png" width="538" alt="">
 
@@ -1484,7 +1484,7 @@ $$
 
 ###### 构造 SLR(1) 分析表:
 
-> **Pre**: [[#构建 LR(0) 分析表]]
+> **前置**: [[#构建 LR(0) 分析表]]
 
 > **Ao**: @[CT_CAL_PPT, p.215](attachment/CT_CAL_PPT.pdf#page=215)
 
@@ -1504,7 +1504,7 @@ SLR(1) 分析对 *归约项目* 的处理做了一点小改进来降低冲突可
 
 <u>例题</u>: @[CT_CAL_PPT, p.217](attachment/CT_CAL_PPT.pdf#page=217)
 
-> **X2**(img): @[CT_CAL_PPT, p.217](attachment/CT_CAL_PPT.pdf#page=217)
+> **摘录**(图像): @[CT_CAL_PPT, p.217](attachment/CT_CAL_PPT.pdf#page=217)
 
 <img src="attachment/f4439a286da1ae37826fbe2c1abe1110.png" width="610" alt="">
 
@@ -1517,7 +1517,7 @@ SLR(1) 分析对 *归约项目* 的处理做了一点小改进来降低冲突可
 
 <u>例题</u>: @[CT_CAL_PPT, p.218](attachment/CT_CAL_PPT.pdf#page=218)
 
-> **X2**(img): @[CT_CAL_PPT, p.218](attachment/CT_CAL_PPT.pdf#page=218)
+> **摘录**(图像): @[CT_CAL_PPT, p.218](attachment/CT_CAL_PPT.pdf#page=218)
 
 <img src="attachment/88d1fa0e29adc892f2da3a03cca03067.png" width="605" alt="">
 
@@ -1540,7 +1540,7 @@ SLR(1) 分析对 *归约项目* 的处理做了一点小改进来降低冲突可
 
 <u>例题</u>: @[CT_CAL_PPT, p.221](attachment/CT_CAL_PPT.pdf#page=221)
 
-> **X2**(img): @[CT_CAL_PPT, p.221](attachment/CT_CAL_PPT.pdf#page=221)
+> **摘录**(图像): @[CT_CAL_PPT, p.221](attachment/CT_CAL_PPT.pdf#page=221)
 
 <img src="attachment/2bc8be473122584257c100e9c157e1be.png" width="591" alt="">
 
@@ -1585,7 +1585,7 @@ $$ [A\rightarrow\alpha\cdot,a], \quad a\in \mathrm{FOLLOW(A)}$$
 
 ###### CLOSURE(I) 有效项集:
 
-> **Pre**: 
+> **前置**: 
 > 
 > - @[[#CLOSURE(I) 项集:]]
 > - @[[#FIRST() 集]]
@@ -1605,7 +1605,7 @@ $$ [A\rightarrow\alpha\cdot,a], \quad a\in \mathrm{FOLLOW(A)}$$
 
 <u>例题</u>: @[CT_CAL_PPT, p.231](attachment/CT_CAL_PPT.pdf#page=231)
 
-> **X2**(img): @[CT_CAL_PPT, p.231](attachment/CT_CAL_PPT.pdf#page=231)
+> **摘录**(图像): @[CT_CAL_PPT, p.231](attachment/CT_CAL_PPT.pdf#page=231)
 
 <img src="attachment/19f3d9b2db492782e0a42471c9fe4fb8.png" width="538" alt="">
 
@@ -1615,13 +1615,13 @@ $$ [A\rightarrow\alpha\cdot,a], \quad a\in \mathrm{FOLLOW(A)}$$
 
 ###### GOTO(I,X) 有效项集:
 
-> **Pre**: [[#GOTO(I,X) 项集:]]
+> **前置**: [[#GOTO(I,X) 项集:]]
 
 也就是加上 *向前搜索字符* $a$ 就完事了
 
 <u>例题</u>: @[CT_CAL_PPT, p.233](attachment/CT_CAL_PPT.pdf#page=233)
 
-> **X2**(img): @[CT_CAL_PPT, p.233](attachment/CT_CAL_PPT.pdf#page=233)
+> **摘录**(图像): @[CT_CAL_PPT, p.233](attachment/CT_CAL_PPT.pdf#page=233)
 
 <img src="attachment/36176f21d07228ad7dccc5c9ea0a5669.png" width="555" alt="">
 
@@ -1635,11 +1635,11 @@ $$ [A\rightarrow\alpha\cdot,a], \quad a\in \mathrm{FOLLOW(A)}$$
 
 <u>例题</u>: @[CT_CAL_PPT, p.235-236](attachment/CT_CAL_PPT.pdf#page=235-236)
 
-> **X2**(img): @[CT_CAL_PPT, p.235](attachment/CT_CAL_PPT.pdf#page=235)
+> **摘录**(图像): @[CT_CAL_PPT, p.235](attachment/CT_CAL_PPT.pdf#page=235)
 
 <img src="attachment/7d861b8d6dab791ed3827fda02d9750e.png" width="579" alt="">
 
-> **X2**(img): @[CT_CAL_PPT, p.236](attachment/CT_CAL_PPT.pdf#page=236)
+> **摘录**(图像): @[CT_CAL_PPT, p.236](attachment/CT_CAL_PPT.pdf#page=236)
 
 <img src="attachment/ddaa3e503a949b447d19caf6f8ba36fe.png" width="583" alt="">
 
@@ -1656,17 +1656,17 @@ $$ [A\rightarrow\alpha\cdot,a], \quad a\in \mathrm{FOLLOW(A)}$$
 
 <u>例题</u>: @[CT_CAL_PPT, p.240](attachment/CT_CAL_PPT.pdf#page=240)
 
-> **X2**(img): @[CT_CAL_PPT, p.240](attachment/CT_CAL_PPT.pdf#page=240)
+> **摘录**(图像): @[CT_CAL_PPT, p.240](attachment/CT_CAL_PPT.pdf#page=240)
 
 <img src="attachment/27fdb46a6bbc8abb3f2dbc7f15058d15.png" width="600" alt="">
 
 *合并边*：
 
-> **Pre**: [[#Hopcroft 算法:]]
+> **前置**: [[#Hopcroft 算法:]]
 
 <u>例题</u>: @[CT_CAL_PPT, p.241](attachment/CT_CAL_PPT.pdf#page=241)
 
-> **X2**(img): @[CT_CAL_PPT, p.241](attachment/CT_CAL_PPT.pdf#page=241)
+> **摘录**(图像): @[CT_CAL_PPT, p.241](attachment/CT_CAL_PPT.pdf#page=241)
 
 <img src="attachment/e7b2594dc711fd3c6808fffa47a75a46.png" width="578" alt="">
 
@@ -1775,7 +1775,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 > *提示词的提示词*："给第四章语义分析也搞一个 `###### .../复习题:` 小节，参考前三章的范例"
 
-> **Sa**: 课件里的题
+> **也见**: 课件里的题
 > 
 > - @[[#综合属性的计算]]
 > - @[[#继承属性的计算]]
@@ -1797,7 +1797,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>示例</u>: @[CT_CAL_PPT, p.256](attachment/CT_CAL_PPT.pdf#page=256)
 
-> **X2**(img): @[CT_CAL_PPT, p.256](attachment/CT_CAL_PPT.pdf#page=256)
+> **摘录**(图像): @[CT_CAL_PPT, p.256](attachment/CT_CAL_PPT.pdf#page=256)
 
 <img src="attachment/69636e2c04d70b29154432da2529d1b8.png" width="421" alt="">
 
@@ -1810,17 +1810,17 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 也就是如下这颗树：
 
-> **X2**(img): @[CT_CAL_PPT, p.259](attachment/CT_CAL_PPT.pdf#page=259)
+> **摘录**(图像): @[CT_CAL_PPT, p.259](attachment/CT_CAL_PPT.pdf#page=259)
 
 <img src="attachment/444d21feb4846b7e62c56378dc8cd871.png" width="92" alt="">
 
 注意第一行中 $E_{1}$ 和 $E$ 是原 CFG 中的同一个符号（**下标是hyw**：看下面那幅图，虽然用的符号是一样的，但实际分析过程中**符号在不同的位置分析出来的值不同**，你要是不带下标，把第一行的语义规则写成 `E.val=E.val+T.val` 就搞得跟 `E.val+=T.val` 一样，为了"严谨"地描述语义规则，我们需要做点手脚区分两个符号，这里选择用下标）
 
-> **X2**(img): @[CT_CAL_PPT, p.259](attachment/CT_CAL_PPT.pdf#page=259)
+> **摘录**(图像): @[CT_CAL_PPT, p.259](attachment/CT_CAL_PPT.pdf#page=259)
 
 <img src="attachment/439c376b8d2ecf0d4b3fdc0a2b4ec2dd.png" width="264" alt="">
 
-> **Co**: 完整的示例语义分析树：@[CT_CAL_PPT, p.259](attachment/CT_CAL_PPT.pdf#page=259)
+> **另见**: 完整的示例语义分析树：@[CT_CAL_PPT, p.259](attachment/CT_CAL_PPT.pdf#page=259)
 > 
 > <img src="attachment/aecb2d164e16a429b0d02a606aaaedca.png" width="313" alt="">
 
@@ -1839,7 +1839,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 我们可以通过上一章中的 *语法树* 来可视化语义分析，它展现的是一个合法输入被分析的过程，之前学的 *语法分析树* 长这样：
 
-> **X2**(img): @[CT_CAL_PPT, p.140](attachment/CT_CAL_PPT.pdf#page=140)
+> **摘录**(图像): @[CT_CAL_PPT, p.140](attachment/CT_CAL_PPT.pdf#page=140)
 
 <img src="attachment/3146181a11b00dcb143556c55e64d7e2.png" width="127" alt="">
 
@@ -1866,7 +1866,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 下图的 SDD 随便挑一行来说，比如 $E\rightarrow E_{1}+T,\quad\{ E.val=E_{1}.val+T.val \}$，他的语法规则的特征是 “*推导式* 右边的东西的 *属性* 值能完全决定左边的东西的 *属性* 值”，体现为 *语法分析树* 中每个父节点的值都可以用子节点的值计算出来，有这样特征的 *属性* 叫做 *综合属性*（**S**ynthesized Attribute，S属性）。这里的 `val` *属性* 就是一个 *综合属性*。
 
-> **X2**(img): @[CT_CAL_PPT, p.259](attachment/CT_CAL_PPT.pdf#page=259)
+> **摘录**(图像): @[CT_CAL_PPT, p.259](attachment/CT_CAL_PPT.pdf#page=259)
 
 <img src="attachment/7d2a491284a680909ba13890a5a191c2.png" width="574" alt="">
 
@@ -1883,11 +1883,11 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>示例</u>: @[CT_CAL_PPT, p.262](attachment/CT_CAL_PPT.pdf#page=262) @[CT_DFH_PPT, p.315](attachment/CT_DFH_PPT.pdf#page=315)
 
-> **X2**(img): @[CT_CAL_PPT, p.261](attachment/CT_CAL_PPT.pdf#page=261)
+> **摘录**(图像): @[CT_CAL_PPT, p.261](attachment/CT_CAL_PPT.pdf#page=261)
 
 ![](attachment/3c15b631de900f157e415772364e04ae.png)
 
-> **X2**(img): @[CT_CAL_PPT, p.262](attachment/CT_CAL_PPT.pdf#page=262)
+> **摘录**(图像): @[CT_CAL_PPT, p.262](attachment/CT_CAL_PPT.pdf#page=262)
 
 <img src="attachment/bcc5677bdd392214e42cc4e615370a34.png" width="618" alt="">
 
@@ -1905,7 +1905,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 - 全都是 *综合属性*，**没有 *继承属性*** 的文法是 *S 属性文法*
 - **包含 *继承属性*** 的文法大多是 *L 属性文法*
 
-> **Co**: @[CT_DFH_PPT, p.316](attachment/CT_DFH_PPT.pdf#page=316)
+> **另见**: @[CT_DFH_PPT, p.316](attachment/CT_DFH_PPT.pdf#page=316)
 
 <u>例题</u>:
 
@@ -1930,7 +1930,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 <u>例题</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.268](attachment/CT_CAL_PPT.pdf#page=268)
+> **摘录**(图像): @[CT_CAL_PPT, p.268](attachment/CT_CAL_PPT.pdf#page=268)
 
 <img src="attachment/f655a26cff50ce399c97ae6a28f3e8d9.png" width="619" alt="">
 
@@ -1951,7 +1951,7 @@ pdf  := D:/__VAULTS/RES/CS-CT/CT_CAL_PPT.pdf
 
 如下图：
 
-> **X2**(img): @[CT_CAL_PPT, p.273](attachment/CT_CAL_PPT.pdf#page=273)
+> **摘录**(图像): @[CT_CAL_PPT, p.273](attachment/CT_CAL_PPT.pdf#page=273)
 
 <img src="attachment/8cca8f46bcd92b0346f52546d4f348cf.png" width="233" alt="">
 
@@ -1965,7 +1965,7 @@ $$XY_1Y_2Y_3$$
 
 原来的左递归文法
 
-> **X2**(img): @[CT_CAL_PPT, p.273](attachment/CT_CAL_PPT.pdf#page=273)
+> **摘录**(图像): @[CT_CAL_PPT, p.273](attachment/CT_CAL_PPT.pdf#page=273)
 
 <img src="attachment/8cca8f46bcd92b0346f52546d4f348cf.png" width="233" alt="">
 
@@ -1975,7 +1975,7 @@ $$\begin{aligned} a_0 &= f(X.x)\\\ a_1 &= h(a_0,Y_1.y)\\\ a_2 &= h(a_1,Y_2.y)\\\
 
 消除左递归后，
 
-> **X2**(img): @[CT_CAL_PPT, p.273](attachment/CT_CAL_PPT.pdf#page=273)
+> **摘录**(图像): @[CT_CAL_PPT, p.273](attachment/CT_CAL_PPT.pdf#page=273)
 
 <img src="attachment/76f25be5a5a06c015d9029d23c3652d0.png" width="202" alt="">
 
@@ -2076,7 +2076,7 @@ SDT: call; **order**
 
 <u>例题</u>: @[CT_CAL_PPT, p.288](attachment/CT_CAL_PPT.pdf#page=288)
 
-> **X2**(img): @[CT_CAL_PPT, p.288](attachment/CT_CAL_PPT.pdf#page=288)
+> **摘录**(图像): @[CT_CAL_PPT, p.288](attachment/CT_CAL_PPT.pdf#page=288)
 
 <img src="attachment/8c6cf1a5ddb3b732487fa5cf8239c0c4.png" width="279" alt="">
 
@@ -2095,11 +2095,11 @@ SDT: call; **order**
 
 <u>例题</u>: @[CT_CAL_PPT, p.291](attachment/CT_CAL_PPT.pdf#page=291)
 
-> **X2**(img): @[CT_CAL_PPT, p.291](attachment/CT_CAL_PPT.pdf#page=291)
+> **摘录**(图像): @[CT_CAL_PPT, p.291](attachment/CT_CAL_PPT.pdf#page=291)
 
 <img src="attachment/556b77ae91c1000d24302ffa02b4b1f4.png" width="473" alt="">
 
-> **Fre**: DAG 的存储结构：静态链表 @[CT_CAL_PPT, p.292](attachment/CT_CAL_PPT.pdf#page=292)
+> **后续**: DAG 的存储结构：静态链表 @[CT_CAL_PPT, p.292](attachment/CT_CAL_PPT.pdf#page=292)
 
 > __*Back to*__... <!-- omn@backlinks:v2:9b29b3ceb411574d -->
 >
@@ -2122,7 +2122,7 @@ x := y op z
 
 用 *三地址代码* 表示上面的 DAG (`a + a * (b - c) + (b - c) * d`)
 
-> **X2**(img): @[CT_CAL_PPT, p.294](attachment/CT_CAL_PPT.pdf#page=294)
+> **摘录**(图像): @[CT_CAL_PPT, p.294](attachment/CT_CAL_PPT.pdf#page=294)
 
 <img src="attachment/192d43ec14d8ffa6d3f8b93ab65a1514.png" width="319" alt="">
 
@@ -2231,13 +2231,13 @@ x := y op z
 
 <u>示例</u>: @[CT_CAL_PPT, p.299](attachment/CT_CAL_PPT.pdf#page=299)
 
-> **X2**(img): @[CT_CAL_PPT, p.299](attachment/CT_CAL_PPT.pdf#page=299)
+> **摘录**(图像): @[CT_CAL_PPT, p.299](attachment/CT_CAL_PPT.pdf#page=299)
 
 <img src="attachment/fd284e6868dc22ba3f17ae21456d8c11.png" width="586" alt="">
 
 用这个规则翻译一些 C 语言语句
 
-> **X2**(img): @[CT_CAL_PPT, p.300](attachment/CT_CAL_PPT.pdf#page=300)
+> **摘录**(图像): @[CT_CAL_PPT, p.300](attachment/CT_CAL_PPT.pdf#page=300)
 
 <img src="attachment/2e87978ff35740cd335b2ed5d579a5e1.png" width="480" alt="">
 
@@ -2303,7 +2303,7 @@ x := y op z
 
 ###### 变量声明文法的翻译:
 
-> **X2**: @[CT_CAL_PPT, p.308](attachment/CT_CAL_PPT.pdf#page=308)
+> **摘录**: @[CT_CAL_PPT, p.308](attachment/CT_CAL_PPT.pdf#page=308)
 
 <img src="attachment/ab8259540e9349cecaa4522b82b7643f.png" width="272" alt="">
 
@@ -2355,7 +2355,7 @@ x := y op z
 
 *一些定义*：
 
-> **X2**(img): @[CT_CAL_PPT, p.331](attachment/CT_CAL_PPT.pdf#page=331)
+> **摘录**(图像): @[CT_CAL_PPT, p.331](attachment/CT_CAL_PPT.pdf#page=331)
 
 <img src="attachment/e2b480463750d1c9aa36f9a8ee88efb0.png" width="375" alt="">
 
@@ -2400,7 +2400,7 @@ x = t3
 
 ###### 条件语句:
 
-> **Co**: @[CT_DFH_PPT, p.377](attachment/CT_DFH_PPT.pdf#page=377)
+> **另见**: @[CT_DFH_PPT, p.377](attachment/CT_DFH_PPT.pdf#page=377)
 
 *一般形式*：`if (E) S1; else S2;`
 
@@ -2434,7 +2434,7 @@ L3:
 
 *`while`*:
 
-> **Co**: @[CT_DFH_PPT, p.386](attachment/CT_DFH_PPT.pdf#page=386)
+> **另见**: @[CT_DFH_PPT, p.386](attachment/CT_DFH_PPT.pdf#page=386)
 
 一般形式：`while (E) S;`
 
@@ -2452,7 +2452,7 @@ L3:
 
 *`for`*:
 
-> **Co**: @[CT_DFH_PPT, p.382-383](attachment/CT_DFH_PPT.pdf#page=382)
+> **另见**: @[CT_DFH_PPT, p.382-383](attachment/CT_DFH_PPT.pdf#page=382)
 
 `for (E1; E2; E3) S;` 里面的东西按**执行顺序**排一次就出来了。`E1` 只执行一次，之后反复做的是 `判断 E2 → 执行 S → 执行 E3`。
 
@@ -2566,7 +2566,7 @@ while (A < X && B > 0) {
 	- 内存访问
 	- 内存释放
 - 内存分配的典型方式：堆、栈、静态区 @[CT_CAL_PPT, p.360](attachment/CT_CAL_PPT.pdf#page=360)
-  > **X2**(img): @[CT_CAL_PPT, p.360](attachment/CT_CAL_PPT.pdf#page=360)
+  > **摘录**(图像): @[CT_CAL_PPT, p.360](attachment/CT_CAL_PPT.pdf#page=360)
 
    <img src="attachment/86c17667dd2f1b345cfa5c3f542f8945.png" width="145" alt="">
 
@@ -2583,7 +2583,7 @@ while (A < X && B > 0) {
 
 - 活动树 @[CT_CAL_PPT, p.366](attachment/CT_CAL_PPT.pdf#page=366)
 - 活动记录 @[CT_CAL_PPT, p.368](attachment/CT_CAL_PPT.pdf#page=368)  
-  > **X2**(img): @[CT_CAL_PPT, p.368](attachment/CT_CAL_PPT.pdf#page=368)
+  > **摘录**(图像): @[CT_CAL_PPT, p.368](attachment/CT_CAL_PPT.pdf#page=368)
 
    <img src="attachment/a2cbc55d6c89e6d522e3f79e4222bc2f.png" width="170" alt="">
 
@@ -2605,7 +2605,7 @@ while (A < X && B > 0) {
 - 访问链 @[CT_CAL_PPT, p.382](attachment/CT_CAL_PPT.pdf#page=382)
 - 显示表 @[CT_CAL_PPT, p.387](attachment/CT_CAL_PPT.pdf#page=387)  
   例 @[CT_CAL_PPT, p.388](attachment/CT_CAL_PPT.pdf#page=388)
-  > **X2**(img): @[CT_CAL_PPT, p.389](attachment/CT_CAL_PPT.pdf#page=389)
+  > **摘录**(图像): @[CT_CAL_PPT, p.389](attachment/CT_CAL_PPT.pdf#page=389)
 
    <img src="attachment/17fe68798bde95fa73c591c0ebc90834.png" width="228" alt="">
 
@@ -2617,7 +2617,7 @@ while (A < X && B > 0) {
 
 <u>示例</u>: @[CT_CAL_PPT, p.367](attachment/CT_CAL_PPT.pdf#page=367)
 
-> **X2**(img): @[CT_CAL_PPT, p.367](attachment/CT_CAL_PPT.pdf#page=367)
+> **摘录**(图像): @[CT_CAL_PPT, p.367](attachment/CT_CAL_PPT.pdf#page=367)
 
 <img src="attachment/58e14cfc307484efd3beb06fe27d85b7.png" width="645" alt="">
 
@@ -2693,7 +2693,7 @@ s
 
 ###### 基本块划分:
 
-> **X2**: [CT_CAL_PPT, p.405](attachment/CT_CAL_PPT.pdf#page=405)
+> **摘录**: [CT_CAL_PPT, p.405](attachment/CT_CAL_PPT.pdf#page=405)
 
 - *入口语句*:
 	- 序列的**第一个语句**是入口语句
@@ -2703,7 +2703,7 @@ s
 
 <u>例题</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.406](attachment/CT_CAL_PPT.pdf#page=406)
+> **摘录**(图像): @[CT_CAL_PPT, p.406](attachment/CT_CAL_PPT.pdf#page=406)
 
 <img src="attachment/437ea8b6d0510b388652b098034b91f6.png" width="475" alt="">
 
@@ -2722,7 +2722,7 @@ s
 
 <u>例题</u>:
 
-> **X2**(img): @[CT_CAL_PPT, p.410](attachment/CT_CAL_PPT.pdf#page=410)
+> **摘录**(图像): @[CT_CAL_PPT, p.410](attachment/CT_CAL_PPT.pdf#page=410)
 
 <img src="attachment/aab607c9a829b747de25e38f2af260e1.png" width="543" alt="">
 
@@ -2760,7 +2760,7 @@ s
 
 <u>例题</u>: @[CT_CAL_PPT, p.416](attachment/CT_CAL_PPT.pdf#page=416)
 
-> **X2**(img): @[CT_CAL_PPT, p.416](attachment/CT_CAL_PPT.pdf#page=416)
+> **摘录**(图像): @[CT_CAL_PPT, p.416](attachment/CT_CAL_PPT.pdf#page=416)
 
 <img src="attachment/5dd1db2b0b1ab9261eaf7ba989494858.png" width="616" alt="">
 
@@ -2839,7 +2839,7 @@ s
 
 *汇编代码*：`.CODE` @[CT_CAL_PPT, p.451](attachment/CT_CAL_PPT.pdf#page=451)
 
-> **X2**(img): @[CT_CAL_PPT, p.451](attachment/CT_CAL_PPT.pdf#page=451)
+> **摘录**(图像): @[CT_CAL_PPT, p.451](attachment/CT_CAL_PPT.pdf#page=451)
 
 <img src="attachment/01ae8ad5342fc92968874b231ffc9dc4.png" width="398" alt="">
 
@@ -2849,7 +2849,7 @@ s
 
 ###### 活跃变量分析:
 
-> **Pre**: [[#CFG 的构建:]]
+> **前置**: [[#CFG 的构建:]]
 
 > **To**: @[CT_CAL_PPT, p.453](attachment/CT_CAL_PPT.pdf#page=453)
 
@@ -2877,7 +2877,7 @@ LiveOut(B) = All-OR LiveIn(S)
 
 <u>示例</u>: @[CT_CAL_PPT, p.459](attachment/CT_CAL_PPT.pdf#page=459) @[CT_CAL_PPT, p.463](attachment/CT_CAL_PPT.pdf#page=463)
 
-> **X2**(img): @[CT_CAL_PPT, p.459](attachment/CT_CAL_PPT.pdf#page=459)
+> **摘录**(图像): @[CT_CAL_PPT, p.459](attachment/CT_CAL_PPT.pdf#page=459)
 
 <img src="attachment/7e43b077fd0335f870d2b9425a847739.png" width="470" alt="">
 
@@ -2885,7 +2885,7 @@ LiveOut(B) = All-OR LiveIn(S)
 
 - `LiveIn()`: `USE()` 的肯定要用啊，仅 `DEF()` 不 `USE()` 的不用，后续 `LiveOut()` 用的肯定要用
 
-> **X2**(img): @[CT_CAL_PPT, p.465](attachment/CT_CAL_PPT.pdf#page=465)
+> **摘录**(图像): @[CT_CAL_PPT, p.465](attachment/CT_CAL_PPT.pdf#page=465)
 
 <img src="attachment/ef19b44e63138e66af7e506664f564a7.png" width="439" alt="">
 

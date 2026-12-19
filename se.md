@@ -29,7 +29,7 @@
 - **软件**是包含**程序**、**文档**、**数据**等的完整系统。
 - 程序是软件的组成部分，软件是程序的**工程化封装**。
 
-> **X2**(img): @(MISSING:`软件工程——理论与实践 - 毛新军 董威（作者稿本）.pdf`)
+> **摘录**(图像): @(MISSING:`软件工程——理论与实践 - 毛新军 董威（作者稿本）.pdf`)
 
 <img src="attachment/8227578b895906c690a4bc8bda39add8.png" width="459" alt="">
 
@@ -117,7 +117,7 @@
 
 <u>例题</u>: 软件质量要素的内涵(多说点/理解) @[[#T1-18:]]
 
-> **Sa**: 程序质量 @[[#程序的内部质量与外部质量:]]
+> **也见**: 程序质量 @[[#程序的内部质量与外部质量:]]
 
 > __*Back to*__... <!-- omn@backlinks:v2:861808c9fc5ddaec -->
 >
@@ -149,7 +149,7 @@
 	- 运行复杂
 - **缺陷的隐蔽性**
 
-> **Sa**: [[#软件工程的复杂性:]]
+> **也见**: [[#软件工程的复杂性:]]
 
 > __*Back to*__... <!-- omn@backlinks:v2:c071c47006a76f8e -->
 >
@@ -227,7 +227,7 @@
 - 方法**支持**过程
 - 三者共同**保证**软件质量
 
-> **X2**(img): @[XY-QWZ-PPT, p.157](attachment/XY-QWZ-PPT.pdf#page=157)
+> **摘录**(图像): @[XY-QWZ-PPT, p.157](attachment/XY-QWZ-PPT.pdf#page=157)
 
 <img src="attachment/65b068d8a63367b6a1b38fcafff5a85a.png" width="506" alt="">
 
@@ -305,7 +305,7 @@
 
 *阶段任务*：瀑布模型下的软件过程，各个阶段的任务
 
-> **X2**(img): @[XY-QWZ-PPT, p.213](attachment/XY-QWZ-PPT.pdf#page=213)
+> **摘录**(图像): @[XY-QWZ-PPT, p.213](attachment/XY-QWZ-PPT.pdf#page=213)
 
 <img src="attachment/4f32924057308a937196557064ba6e0f.png" width="277" alt="">
 
@@ -366,7 +366,7 @@
 
 ###### 传统软件过程模型对比与选用:
 
-> **X2**(img): @[XY-QWZ-PPT, p.224](attachment/XY-QWZ-PPT.pdf#page=224)
+> **摘录**(图像): @[XY-QWZ-PPT, p.224](attachment/XY-QWZ-PPT.pdf#page=224)
 
 ![](attachment/91f5117da6ed652c075bb3bc22a4c9d0.png)
 
@@ -460,7 +460,7 @@
 
 ### 需求工程基础
 
-> **X2**(img): @[XY-QWZ-PPT, p.349](attachment/XY-QWZ-PPT.pdf#page=349)
+> **摘录**(图像): @[XY-QWZ-PPT, p.349](attachment/XY-QWZ-PPT.pdf#page=349)
 
 <img src="attachment/a1b5799b6404bd6735985e02d8ee35fa.png" width="674" alt="">
 
@@ -468,7 +468,7 @@
 
 ###### 需求工程三要素:
 
-> **Sa**: @[[#软件工程的三要素:]]：软件工程的三要素和需求工程的三要素基本ji一样
+> **也见**: @[[#软件工程的三要素:]]：软件工程的三要素和需求工程的三要素基本ji一样
 
 > **To**: @[XY-QWZ-PPT, p.302](attachment/XY-QWZ-PPT.pdf#page=302)(不足)
 
@@ -513,7 +513,7 @@
 
 ###### 需求工程的一般过程:
 
-> **X2**(img): @[XY-QWZ-PPT, p.303](attachment/XY-QWZ-PPT.pdf#page=303)
+> **摘录**(图像): @[XY-QWZ-PPT, p.303](attachment/XY-QWZ-PPT.pdf#page=303)
 
 <img src="attachment/9fb18344bcdc6f06c712e5c995a1e89b.png" width="624" alt="">
 
@@ -576,7 +576,7 @@
 
 <u>例题</u>: 类和对象的区别 @[[#T4-16:]]
 
-> **Fre**: @[[#UML 类图 - 关系的画法:]]: 类间关系
+> **后续**: @[[#UML 类图 - 关系的画法:]]: 类间关系
 
 > __*Back to*__... <!-- omn@backlinks:v2:c071c47006a76f8e -->
 >
@@ -616,7 +616,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 面向对象和面向过程的对比:
 
-> **Co**: @[XY-QWZ-PPT, p.340](attachment/XY-QWZ-PPT.pdf#page=340)
+> **另见**: @[XY-QWZ-PPT, p.340](attachment/XY-QWZ-PPT.pdf#page=340)
 
 直接看题吧反正
 
@@ -648,7 +648,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 获取需求的过程:
 
-> **X2**(img): @[XY-QWZ-PPT, p.375](attachment/XY-QWZ-PPT.pdf#page=375)
+> **摘录**(图像): @[XY-QWZ-PPT, p.375](attachment/XY-QWZ-PPT.pdf#page=375)
 
 <img src="attachment/55b29878dcc990755f8e3459223ac730.png" width="619" alt="">
 
@@ -670,7 +670,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 > **To**: @[XY-QWZ-PPT, p.391](attachment/XY-QWZ-PPT.pdf#page=391) @[XY-QWZ-PPT, p.290](attachment/XY-QWZ-PPT.pdf#page=290)
 
-> **X2**(img): [XY-QWZ-PPT, p.293](attachment/XY-QWZ-PPT.pdf#page=293)
+> **摘录**(图像): [XY-QWZ-PPT, p.293](attachment/XY-QWZ-PPT.pdf#page=293)
 
 ![](attachment/c325640ff1760366bb02b7855caf7889.png)
 
@@ -703,7 +703,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 分析需求的过程:
 
-> **X2**(img): [XY-QWZ-PPT, p.440](attachment/XY-QWZ-PPT.pdf#page=440)
+> **摘录**(图像): [XY-QWZ-PPT, p.440](attachment/XY-QWZ-PPT.pdf#page=440)
 
 <img src="attachment/13e1f1bcf38b926ab843f5dfd57dff3d.png" width="651" alt="">
 
@@ -745,7 +745,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 > [!info] 分析和建立用例的交互模型
 > 
-> **Pre**: [[#UML 时序图:]]
+> **前置**: [[#UML 时序图:]]
 > 
 > *步骤*：
 > 
@@ -808,7 +808,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 分析和建立分析类模型:
 
-> **Pre**: 
+> **前置**: 
 > 
 > - @[[#UML 类图 - 类的画法:]]
 > - @[[#UML 类图 - 关系的画法:]]
@@ -937,7 +937,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 软件设计的一般过程:
 
-> **X2**(img): @[XY-QWZ-PPT, p.550](attachment/XY-QWZ-PPT.pdf#page=550)
+> **摘录**(图像): @[XY-QWZ-PPT, p.550](attachment/XY-QWZ-PPT.pdf#page=550)
 
 <img src="attachment/19953f8ed3f765eacb7afdd61616d9d9.png" width="624" alt="">
 
@@ -977,7 +977,7 @@ PPT 里没得，但作业里有，可能教材里有:
 - **软构建**
 - **子系统**
 
-> **X2**(img): @[XY-QWZ-PPT, p.559](attachment/XY-QWZ-PPT.pdf#page=559)
+> **摘录**(图像): @[XY-QWZ-PPT, p.559](attachment/XY-QWZ-PPT.pdf#page=559)
 
 <img src="attachment/f28939096525d7d1bd59309eb0157c1e.png" width="643" alt="">
 
@@ -999,7 +999,7 @@ PPT 里没得，但作业里有，可能教材里有:
 - **迭代设计**
 - **可追踪性**
 
-> **Sa**: 基本和软件工程的基本原则一致，具体解读不同 @[[#软件工程的原则:]]
+> **也见**: 基本和软件工程的基本原则一致，具体解读不同 @[[#软件工程的原则:]]
 
 <u>例题</u>:
 
@@ -1023,7 +1023,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 拆小模块能降低单个模块的实现成本，也会增加接口和集成开销。两项成本的合计决定合适的拆分粒度。
 
-> **X2**(img): @[XY-QWZ-PPT, p.571](attachment/XY-QWZ-PPT.pdf#page=571)
+> **摘录**(图像): @[XY-QWZ-PPT, p.571](attachment/XY-QWZ-PPT.pdf#page=571)
 
 <img src="attachment/a782f8306ad3902c2a6a5c60164604ad.png" width="520" alt="">
 
@@ -1052,7 +1052,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 *面向对象的设计*：
 
-> **X2**: @[XY-QWZ-PPT, p.582](attachment/XY-QWZ-PPT.pdf#page=582)
+> **摘录**: @[XY-QWZ-PPT, p.582](attachment/XY-QWZ-PPT.pdf#page=582)
 
 针对面向对象需求分析所得到的软件需求模型（如用例图、交互图、分析类图），对其进行**不断精化**（**而非转换**） ，获得软件系统的各类软件设计元素，如子系统、构件、设计类等，产生不同视角、不同抽象层次的软件设计模型 ，如软件体系结构图、用例设计交互图、设计类图、活动图等，形成软件系统完整和详尽的设计方
 
@@ -1151,7 +1151,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 <u>示例</u>: 空巢老人看护软件中，手机端和机器人端的部署约束，与监视、提醒和隐私要求一起决定初始架构。@[XY-QWZ-PPT, p.672-673](attachment/XY-QWZ-PPT.pdf#page=672)
 
-> **X2**(img): @[XY-QWZ-PPT, p.671](attachment/XY-QWZ-PPT.pdf#page=671)
+> **摘录**(图像): @[XY-QWZ-PPT, p.671](attachment/XY-QWZ-PPT.pdf#page=671)
 
 <img src="attachment/e03d65d5f8a56c3c1ac0326f0b19df59.png" width="610" alt="">
 
@@ -1194,7 +1194,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 - **Model**保存业务数据、执行业务规则。**View**从模型取数并展示。**Controller**接收界面事件、调用模型，再按结果选择视图。模型数据改变时，可通知视图重新取数。@[XY-QWZ-PPT, p.651-653](attachment/XY-QWZ-PPT.pdf#page=651)
 
-> **X2**(img): @[XY-QWZ-PPT, p.652](attachment/XY-QWZ-PPT.pdf#page=652)
+> **摘录**(图像): @[XY-QWZ-PPT, p.652](attachment/XY-QWZ-PPT.pdf#page=652)
 
 <img src="attachment/01eed737d3a1da845807f524af6a1186.png" width="570" alt="">
 
@@ -1241,12 +1241,12 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 体系结构设计一般过程:
 
-> **X2**(img): @[XY-QWZ-PPT, p.665](attachment/XY-QWZ-PPT.pdf#page=665)
+> **摘录**(图像): @[XY-QWZ-PPT, p.665](attachment/XY-QWZ-PPT.pdf#page=665)
 
 <img src="attachment/7e38bd49e97baa623d11ea20490872ac.png" width="628" alt="">
 
 - 设计初步的软件体系结构 @[XY-QWZ-PPT, p.667](attachment/XY-QWZ-PPT.pdf#page=667)
-  > **X2**(img): @[XY-QWZ-PPT, p.668](attachment/XY-QWZ-PPT.pdf#page=668)
+  > **摘录**(图像): @[XY-QWZ-PPT, p.668](attachment/XY-QWZ-PPT.pdf#page=668)
 
    <img src="attachment/7aea3658fe3979eefc53809650bb5ebf.png" width="434" alt="">
 - 重用可用的软件资源 @[XY-QWZ-PPT, p.674](attachment/XY-QWZ-PPT.pdf#page=674)
@@ -1266,7 +1266,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 精化软件体系结构 - 确定设计元素:
 
-> **Pre**: @[[#体系结构的三要素:|软件体系结构中的设计元素]]
+> **前置**: @[[#体系结构的三要素:|软件体系结构中的设计元素]]
 
 > **To**: @[XY-QWZ-PPT, p.675](attachment/XY-QWZ-PPT.pdf#page=675)
 
@@ -1321,7 +1321,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 详细设计的过程:
 
-> **X2**(img): @[XY-QWZ-PPT, p.702](attachment/XY-QWZ-PPT.pdf#page=702)
+> **摘录**(图像): @[XY-QWZ-PPT, p.702](attachment/XY-QWZ-PPT.pdf#page=702)
 
 <img src="attachment/31caa75f4e800e2c2aea77732357af4a.png" width="551" alt="">
 
@@ -1351,7 +1351,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 详细设计的 UML 选图:
 
-> **Pre**: 
+> **前置**: 
 > 
 > - @[[#UML 包图、构件图与部署图:]]
 > - @[[#UML 活动图]]
@@ -1379,7 +1379,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 分析类精化为设计类:
 
-> **Pre**:
+> **前置**:
 > 
 > - @[[#用例的交互模型 - 对象类:]]
 > - @[[#分析和建立分析类模型:]]
@@ -1402,11 +1402,11 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 用例实现的顺序图:
 
-> **Pre**: @[[#UML 时序图:]]
+> **前置**: @[[#UML 时序图:]]
 
 把角色、界面和参与实现的对象横向排开，自上而下画消息。调用写明操作、参数，**返回消息**用虚线指回调用方，标结果。创建消息指向新对象头部，生命线从创建处开始。重复处理用 `loop`，互斥分支用 `alt` 并写条件。@[XY-QWZ-PPT, p.446-450](attachment/XY-QWZ-PPT.pdf#page=446) @[XY-QWZ-PPT, p.727](attachment/XY-QWZ-PPT.pdf#page=727) @[XY-QWZ-PPT, p.733](attachment/XY-QWZ-PPT.pdf#page=733)
 
-> **X2**(img): @[XY-QWZ-PPT, p.733](attachment/XY-QWZ-PPT.pdf#page=733)
+> **摘录**(图像): @[XY-QWZ-PPT, p.733](attachment/XY-QWZ-PPT.pdf#page=733)
 
 <img src="attachment/2fdb4d82482fc3e0489914b64863a373.png" width="650" alt="">
 
@@ -1422,7 +1422,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 用例、顺序图与设计类图的一致性:
 
-> **Pre**:
+> **前置**:
 > 
 > - @[[#UML 用例图:]]
 > - @[[#用例实现的顺序图]]
@@ -1445,7 +1445,7 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 设计类的关系与多重性:
 
-> **Pre**: @[[#UML 类图 - 关系的画法:]]
+> **前置**: @[[#UML 类图 - 关系的画法:]]
 
 > **Ref**: @[XY-QWZ-PPT, p.761-765](attachment/XY-QWZ-PPT.pdf#page=761)
 
@@ -1657,13 +1657,13 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 程序流程图与控制流图:
 
-> **Pre**: @[[#程序流程图]]
+> **前置**: @[[#程序流程图]]
 
 > **Ref**: @[XY-QWZ-PPT, p.921-924](attachment/XY-QWZ-PPT.pdf#page=921)
 
 *从流程到图*：流程图在处理框中写动作，在菱形中写判断。控制流图（CFG）把无分支的连续语句合为一个**结点**，用有向**边**表示接下来可能执行的结点。复合判定按实际求值顺序拆开，保留短路、汇合和循环回边。
 
-> **X2**(img): @[XY-QWZ-PPT, p.923](attachment/XY-QWZ-PPT.pdf#page=923)
+> **摘录**(图像): @[XY-QWZ-PPT, p.923](attachment/XY-QWZ-PPT.pdf#page=923)
 
 <img src="attachment/ffaa8e4483fc2e6900c920b19c4753c7.png" width="510" alt="">
 
@@ -1727,7 +1727,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 2. 先选一条入口到出口的基准路径，再改变判定走向，逐条引入此前未走过的边。检查每条路径的条件能否同时满足。@[XY-QWZ-PPT, p.928-931](attachment/XY-QWZ-PPT.pdf#page=928)
 3. 基本路径测试覆盖一组线性独立路径。有循环时，走过一组基本路径还可以另测零次、一次及多次循环的边界行为。
 
-> **X2**(img): @[XY-QWZ-PPT, p.930](attachment/XY-QWZ-PPT.pdf#page=930)
+> **摘录**(图像): @[XY-QWZ-PPT, p.930](attachment/XY-QWZ-PPT.pdf#page=930)
 
 <img src="attachment/d7c1a89d5583a46a2f4ceacdd6a3672e.png" width="635" alt="">
 
@@ -1753,7 +1753,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 ###### 从基本路径反推测试数据:
 
-> **Pre**: @[[#路径覆盖与基本路径测试:]]
+> **前置**: @[[#路径覆盖与基本路径测试:]]
 >
 > **Ref**: @[XY-QWZ-PPT, p.928-931](attachment/XY-QWZ-PPT.pdf#page=928)
 
@@ -1836,7 +1836,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 ###### V 模型与测试级别:
 
-> **X2**(img): @[XY-QWZ-PPT, p.958-959](attachment/XY-QWZ-PPT.pdf#page=958)
+> **摘录**(图像): @[XY-QWZ-PPT, p.958-959](attachment/XY-QWZ-PPT.pdf#page=958)
 
 <img src="attachment/77f6c0764e30ab4a868913827a67cba1.png" width="565" alt="">
 
@@ -2236,7 +2236,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
    <img src="attachment/4f32924057308a937196557064ba6e0f.png" width="277" alt="">
 
-> **Sa**: @[[#T3-1:]]: 软件生命周期和软件过程模型的区别
+> **也见**: @[[#T3-1:]]: 软件生命周期和软件过程模型的区别
 
 > __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
 >
@@ -2312,14 +2312,14 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 > **To**: @[XY-QWZ-PPT, p.334](attachment/XY-QWZ-PPT.pdf#page=334)
 
-> **X2**(img): [XY-QWZ-PPT, p.336](attachment/XY-QWZ-PPT.pdf#page=336)
+> **摘录**(图像): [XY-QWZ-PPT, p.336](attachment/XY-QWZ-PPT.pdf#page=336)
 
 <img src="attachment/48c7de663eac75f6355d69b13464c19f.png" width="573" alt="">
 
 *各个软件过程活动中用到的图*:
 
 - 支持[[#第三章 需求分析|需求工程]]的UML图：
-  > **X2**(img): [XY-QWZ-PPT, p.443](attachment/XY-QWZ-PPT.pdf#page=443)
+  > **摘录**(图像): [XY-QWZ-PPT, p.443](attachment/XY-QWZ-PPT.pdf#page=443)
 
    <img src="attachment/754d891139af97c8ac61c2db11c92ee5.png" width="589" alt="">
 
@@ -2357,7 +2357,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 <u>示例</u>:
 
-> **X2**(img): @[XY-QWZ-PPT, p.420](attachment/XY-QWZ-PPT.pdf#page=420)
+> **摘录**(图像): @[XY-QWZ-PPT, p.420](attachment/XY-QWZ-PPT.pdf#page=420)
 
 <img src="attachment/18bfd17bc5d320ef8ad0ae9b2c2db831.png" width="537" alt="">
 
@@ -2418,7 +2418,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 <u>示例</u>:
 
-> **X2**(img): @[XY-QWZ-PPT, p.450](attachment/XY-QWZ-PPT.pdf#page=450)
+> **摘录**(图像): @[XY-QWZ-PPT, p.450](attachment/XY-QWZ-PPT.pdf#page=450)
 
 <img src="attachment/74072066d6e0cd69220e489c4c54b1b3.png" width="329" alt="">
 
@@ -2426,7 +2426,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 组合片段用于体现**控制流**，反正就是照着这张图中的那几个框画，其中 `loop`, `alt`, `opt`, `[<一些条件>]` 为固定的作图规则；注意 `alt` 块上下用一条虚线分开，下面还要有 `[else]`。
 
-> **X2**(img): @[神秘韩国网站](https://kio15978.tistory.com/69)
+> **摘录**(图像): @[神秘韩国网站](https://kio15978.tistory.com/69)
 
 <img src="attachment/a619f5d18cba90fca9b5ce54101f135d.png" width="532" alt="">
 
@@ -2489,7 +2489,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 <u>示例</u>:
 
-> **X2**(img): @[XY-QWZ-PPT, p.711](attachment/XY-QWZ-PPT.pdf#page=711)
+> **摘录**(图像): @[XY-QWZ-PPT, p.711](attachment/XY-QWZ-PPT.pdf#page=711)
 
 <img src="attachment/32d224698ed789753f32a141217da90d.png" width="650" alt="">
 
@@ -2521,7 +2521,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 按照下面这个框画，当没有属性或没有方法时需要留下一个里面是棍母的框（**不能少画一格**）
 
-> **X2**(img): [XY-QWZ-PPT, p.454](attachment/XY-QWZ-PPT.pdf#page=454)
+> **摘录**(图像): [XY-QWZ-PPT, p.454](attachment/XY-QWZ-PPT.pdf#page=454)
 
 <img src="attachment/f14ffe4e0125d3df296f5c47bf3a9aec.png" width="144" alt="">
 
@@ -2556,7 +2556,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 j
 ###### UML 类图 - 关系的画法:
 
-> **Pre**: @[[#UML 类图 - 类的画法:]]
+> **前置**: @[[#UML 类图 - 类的画法:]]
 
 *图元规则*：
 
@@ -2565,7 +2565,7 @@ j
 
 *类间关系*:
 
-> **X2**(img): @[XY-QWZ-PPT, p.464](attachment/XY-QWZ-PPT.pdf#page=464)
+> **摘录**(图像): @[XY-QWZ-PPT, p.464](attachment/XY-QWZ-PPT.pdf#page=464)
 
 <img src="attachment/6901a0c7287ae82bf21f098e1cc7e27d.png" width="644" alt="">
 
@@ -2618,7 +2618,7 @@ j
 
 *包*：
 
-> **X2**(img): @[XY-QWZ-PPT, p.625](attachment/XY-QWZ-PPT.pdf#page=625)
+> **摘录**(图像): @[XY-QWZ-PPT, p.625](attachment/XY-QWZ-PPT.pdf#page=625)
 
 <img src="attachment/0855d752a1b2a9dc3ca0c1b148c7ebc6.png" width="138" alt="">
 
@@ -2629,7 +2629,7 @@ j
 
 <u>示例</u>:
 
-> **X2**(img): @[XY-QWZ-PPT, p.627](attachment/XY-QWZ-PPT.pdf#page=627)
+> **摘录**(图像): @[XY-QWZ-PPT, p.627](attachment/XY-QWZ-PPT.pdf#page=627)
 
 <img src="attachment/02eec987f833b12473b8fed4f90ff10a.png" width="427" alt="">
 
@@ -2645,13 +2645,13 @@ j
 
 *绘制规则*：照着下面的图画
 
-> **X2**(img): @[XY-QWZ-PPT, p.630](attachment/XY-QWZ-PPT.pdf#page=630)
+> **摘录**(图像): @[XY-QWZ-PPT, p.630](attachment/XY-QWZ-PPT.pdf#page=630)
 
 <img src="attachment/d01b541d27d719d53b8d3c1902f7d0f4.png" width="595" alt="">
 
 <u>示例</u>:
 
-> **X2**(img): @[XY-QWZ-PPT, p.632](attachment/XY-QWZ-PPT.pdf#page=632)
+> **摘录**(图像): @[XY-QWZ-PPT, p.632](attachment/XY-QWZ-PPT.pdf#page=632)
 
 <img src="attachment/060c71de37b73fc51d01fea1a5680af7.png" width="502" alt="">
 
@@ -2668,7 +2668,7 @@ j
 
 <u>示例</u>:
 
-> **X2**(img): @[XY-QWZ-PPT, p.637](attachment/XY-QWZ-PPT.pdf#page=637)
+> **摘录**(图像): @[XY-QWZ-PPT, p.637](attachment/XY-QWZ-PPT.pdf#page=637)
 
 <img src="attachment/f5400fd55dea2e2c37fd424b8c2907f3.png" width="620" alt="">
 
@@ -2677,7 +2677,7 @@ j
 
 ###### 结构化需求建模和分析 - 数据流图:
 
-> **X2**(img): @[XY-QWZ-PPT, p.313](attachment/XY-QWZ-PPT.pdf#page=313)
+> **摘录**(图像): @[XY-QWZ-PPT, p.313](attachment/XY-QWZ-PPT.pdf#page=313)
 
 <img src="attachment/72ccc7a999b5892aeabf886e2cb072d1.png" width="518" alt="">
 
@@ -2697,7 +2697,7 @@ j
 
 *绘制方法*：
 
-> **X2**(img): @[XY-QWZ-PPT, p.713-714](attachment/XY-QWZ-PPT.pdf#page=713)
+> **摘录**(图像): @[XY-QWZ-PPT, p.713-714](attachment/XY-QWZ-PPT.pdf#page=713)
 
 <img src="attachment/9bbcc95acc290b9267ef8610cbfbaba0.png" width="598" alt="">
 <img src="attachment/687a1727ba3bba8258a4c64811df5d05.png" width="597" alt="">
@@ -2938,7 +2938,7 @@ j
 - **过程模型**明确各活动的任务、次序、输入和产出，便于安排人员、估算资源、检查进度和质量。
 - **缺少指导时**，各人按自己的理解推进，容易遗漏工作或重复劳动。例如接口尚未约定就分别编码，集成时才发现数据格式不一致，导致返工、延期和成本增加。
 
-> **Sa**: [[#T4-7:]]: 软件需求的意义
+> **也见**: [[#T4-7:]]: 软件需求的意义
 
 > __*Back to*__... <!-- omn@backlinks:v2:83b2ed54390f8411 -->
 >

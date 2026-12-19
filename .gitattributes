@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+*.png -text !eol
+*.pdf -text !eol

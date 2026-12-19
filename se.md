@@ -94,6 +94,8 @@
 
 > **To**: @[XY-QWZ-PPT, p.117](attachment/XY-QWZ-PPT.pdf#page=117)
 
+软件质量是指软件**满足给定需求的程度*
+
 - <u>运行性</u>
 	- 正确性
 	- 可靠性
@@ -119,8 +121,11 @@
 
 > **也见**: 程序质量 @[[#程序的内部质量与外部质量:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:861808c9fc5ddaec -->
+> **也见**: @[[#软件缺陷与质量保证:]]
+
+> __*Back to*__... <!-- omn@backlinks:v2:1cefb18ee41a564f -->
 >
+> - **See also**: @[[#软件需求的类别:]]
 > - **See also**(UD):
 >     - @[[#知识点索引:]]
 >     - @[[#提纲对应:]]
@@ -243,16 +248,47 @@
 
 ###### 软件工程的原则:
 
-> **To**: @[XY-QWZ-PPT, p.168](attachment/XY-QWZ-PPT.pdf#page=168)
+> **Ao**: @[XY-QWZ-PPT, p.168-177](attachment/XY-QWZ-PPT.pdf#page=168)
 
-- 抽象和建模
-- 模块化
-- 软件重用
-- 信息隐藏
-- 关注点分离
-- 分而治之
-- 双向追踪
-- 工具辅助
+*原则的阐述和意义*：
+
+- **抽象和建模** @[XY-QWZ-PPT, p.169](attachment/XY-QWZ-PPT.pdf#page=169)
+	- 提取出开发活动的**关键要素**， 丢掉不关心的要素
+	- 基于特定抽象，借助**建模语言**，建立**软件模型**
+	- 能加深对软件系统的**准确理解**
+- **模块化** @[XY-QWZ-PPT, p.170](attachment/XY-QWZ-PPT.pdf#page=170)
+	- 将软件系统分解成具有**独立功能的模块**
+	- 模块间通过**接口**调用和访问
+	- 模块内**高内聚**，模块间**低耦合**
+- **软件重用** @[XY-QWZ-PPT, p.171](attachment/XY-QWZ-PPT.pdf#page=171)
+	- 重视**利用已有的软件资源**来实现软件系统
+	- 重视**开发**出**可被再次利用**的软件资源
+	- 有利于**降本增效**，得到**高质量**软件产品
+- **信息隐藏** @[XY-QWZ-PPT, p.172](attachment/XY-QWZ-PPT.pdf#page=172)
+	- 模块内部信息**对外不可见**，模块间通过**接口交换信息**
+	- 模块设计只对外**提供可见接口**，**不提供内部实现**细节
+	- *优势*：
+		- 减少**错误传播**
+		- 提高模块**独立性**
+		- 支持模块**并行开发**
+- **关注点分离** @[XY-QWZ-PPT, p.173](attachment/XY-QWZ-PPT.pdf#page=173)
+	- 将若干**性质不同**的关注点**分离**开来
+	- 利用软件系统的**多面性**特点
+	- 在每一项开发活动中**聚焦**于某个关注点来**简化开发任务**
+	- 通过**整合多个不同视点**获得对软件系统更**清晰**、**系统**和**深入**的认知
+- **分而治之** @[XY-QWZ-PPT, p.174](attachment/XY-QWZ-PPT.pdf#page=174)
+	- 对**复杂软件系统**进行分解，形成一组**子系统**
+	- 有助于**简化开发**、**降低开发复杂度**、**提高开发效率**和**确保质量**
+- **双向追踪** @[XY-QWZ-PPT, p.175](attachment/XY-QWZ-PPT.pdf#page=175)
+	- 软件制品变化时追踪**变化的影响**（**正向**追踪）
+	- 同时追踪**变化的来源**（**反向**追踪）
+	- 有助于确保**软件制品的一致性**、发现**无意义变化**和确保**软件质量**
+- **工具辅助** @[XY-QWZ-PPT, p.176](attachment/XY-QWZ-PPT.pdf#page=176)
+	- **利用软件工具**来辅助软件开发和维护工作
+	- *优势*：
+		- **降低**开发者和维护者的**工作负担**
+		- **提高**软件开发和维护**效率**
+		- **提升**软件开发及软件制品的**质量**
 
 <u>例题</u>: **面向对象程序设计体现的软件工程原则**(多说点/理解) @[[#T2-10:]]
 
@@ -586,6 +622,8 @@
 
 ###### 面对对象的三要素:
 
+#Pending: 草了好像作业考的不是这个，面对对象软件工程就是软件工程三要素，反正写都写了不删了
+
 PPT 里没得，但作业里有，可能教材里有:
 
 - **类封装**
@@ -608,11 +646,9 @@ PPT 里没得，但作业里有，可能教材里有:
 
 <u>例题</u>: 面对对象的需求分析的认知 @[[#T4-18:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:13be3b0cdc72984e -->
+> __*Back to*__... <!-- omn@backlinks:v2:64a2c36abf432eb9 -->
 >
-> - **See also**(UD):
->     - @[[#提纲对应:]]
->     - @[[#需求工程的过程:]]
+> - **See also**(UD): @[[#需求工程的过程:]]
 
 ###### 面向对象和面向过程的对比:
 
@@ -674,15 +710,19 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ![](attachment/c325640ff1760366bb02b7855caf7889.png)
 
+> **也见**: 大概与非功能需求中的软件质量需求相关 @[[#软件质量的要素:]]
+
 <u>例题</u>:
 
 - 软件需求的形式和关注点区别（多说点） @[[#T4-3:]]
 - 分析利益相关方和非功能需求(理解) @[[#T5-2:]]
 - **不能用 UML 表述非功能需求, 非功能需求的表述方式**(拓展) @[[#T5-7:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+> __*Back to*__... <!-- omn@backlinks:v2:c071c47006a76f8e -->
 >
-> - **See also**(UD): @[[#知识点索引:]]
+> - **See also**(UD):
+>     - @[[#知识点索引:]]
+>     - @[[#提纲对应:]]
 
 ### 分析软件需求
 
@@ -761,17 +801,20 @@ PPT 里没得，但作业里有，可能教材里有:
 
 *三种类型的类*:
 
-- **边界类** `<<boundary>>` @[XY-QWZ-PPT, p.491](attachment/XY-QWZ-PPT.pdf#page=491)
-- **控制类** `<<controller>>` @[XY-QWZ-PPT, p.493](attachment/XY-QWZ-PPT.pdf#page=493)
-- **实体类** `<<entity>>` @[XY-QWZ-PPT, p.495](attachment/XY-QWZ-PPT.pdf#page=495)
+主要就是根据**用例图**来确定**时序图中有哪些对象**：
+
+- **边界类** `<<boundary>>`：与**外部执行者**进行通信的 @[XY-QWZ-PPT, p.491](attachment/XY-QWZ-PPT.pdf#page=491)
+- **控制类** `<<controller>>`：负责在边界类和实体类间进行**消息转发**的，自己不负责干活而主要是进行**任务的分解**并决定消息发给谁返回给谁 @[XY-QWZ-PPT, p.493](attachment/XY-QWZ-PPT.pdf#page=493)
+- **实体类** `<<entity>>`：负责**干活**（可体现为 *自消息*）并回传结果（体现为 *返回消息*）@[XY-QWZ-PPT, p.495](attachment/XY-QWZ-PPT.pdf#page=495)
+
+确定完后得到一个没有消息的时序图，待后续分析完善
 
 <u>示例</u>: @[XY-QWZ-PPT, p.496](attachment/XY-QWZ-PPT.pdf#page=496)
 
 <img src="attachment/8894ed9bd8061f1d07f213addda5671b.png" width="592" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:209d4f61d8465664 -->
+> __*Back to*__... <!-- omn@backlinks:v2:c071c47006a76f8e -->
 >
-> - **Further reading**: @[[#分析类精化为设计类:]]
 > - **See also**(UD):
 >     - @[[#知识点索引:]]
 >     - @[[#提纲对应:]]
@@ -780,15 +823,20 @@ PPT 里没得，但作业里有，可能教材里有:
 
 > **Ao**: @[XY-QWZ-PPT, p.497](attachment/XY-QWZ-PPT.pdf#page=497)
 
+根据上面分析出的**对象**来确定对象间的**消息**:
+
 - 确定消息**名称** @[XY-QWZ-PPT, p.498](attachment/XY-QWZ-PPT.pdf#page=498)
 - 确定消息**信息** @[XY-QWZ-PPT, p.499](attachment/XY-QWZ-PPT.pdf#page=499)
+
+分析完并按照时序图的规范绘制就完成了**交互模型**的分析
 
 <u>示例</u>: @[XY-QWZ-PPT, p.500](attachment/XY-QWZ-PPT.pdf#page=500)
 
 <img src="attachment/37001991a6d95c076ae608a80d82c7af.png" width="586" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:f67ce76ff61d933b -->
 >
+> - **Further reading**: @[[#分析类精化为设计类:]]
 > - **See also**(UD): @[[#提纲对应:]]
 
 ###### 用例的交互模型 - 交互图绘制:
@@ -799,10 +847,6 @@ PPT 里没得，但作业里有，可能教材里有:
 
 - 交互图（顺序图和通信图）描述对象间交互行为的方式 @[[#T6-6:]]
 - 确认订单的顺序图（应用题） @[[#T6-17:]]
-
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
->
-> - **See also**(UD): @[[#提纲对应:]]
 
 ---
 
@@ -815,9 +859,11 @@ PPT 里没得，但作业里有，可能教材里有:
 
 *步骤*：
 
+根据之前获取的**用例图**和**时序图**，通过下面的步骤确定一个简单的**类图**:
+
 1. **确定分析类** @[XY-QWZ-PPT, p.509](attachment/XY-QWZ-PPT.pdf#page=509)
 	- 用例模型中的**外部执行者**应该是分析类图中的类
-	- 在各个用例的**顺序图**，如果该图中出现了某个**对象**，那么该对象所对应的类属于分析类
+	- 上面得到的**时序图**中出现的**对象**所对应的类都属于分析类
 2. **确定分析类的职责** @[XY-QWZ-PPT, p.513](attachment/XY-QWZ-PPT.pdf#page=513)
 	- **接收的消息**与其承担的职责之间存在一一对应关系
 	- 可用类的**方法**名来表示分析类的职责
@@ -829,7 +875,8 @@ PPT 里没得，但作业里有，可能教材里有:
 <u>例题</u>:
 
 - 分析类的特点及与设计类的区别: @[[#T6-9:]]
-- 从顺序图导出分析类图（**应用题**） @[[#T6-17:]]
+- 购物系统从顺序图导出分析类图（**应用题**） @[[#T6-17:]]
+- 任务管理系统(**应用题**) @[[#Q3-1:]]
 
 > __*Back to*__... <!-- omn@backlinks:v2:209d4f61d8465664 -->
 >
@@ -841,6 +888,8 @@ PPT 里没得，但作业里有，可能教材里有:
 ---
 
 ###### 分析和建立状态模型(绘制状态图):
+
+> **前置**: @[[#UML 状态图:]]
 
 > **To**: @[XY-QWZ-PPT, p.522](attachment/XY-QWZ-PPT.pdf#page=522)
 
@@ -856,8 +905,8 @@ PPT 里没得，但作业里有，可能教材里有:
 
 > **Ao**: @[XY-QWZ-PPT, p.347](attachment/XY-QWZ-PPT.pdf#page=347)
 
-- 软件需求**确认**：站在**用户**和**客户**的角度，确保软件需求的**正确性**
-- 软件需求**验证**：站在**工程技术**视角，判断软件需求文档和模型是否**准确地刻画**了用户和客户的要求
+- 软件需求**确认**：站在**用户**和**客户**的角度，确保软件需求的**正确性** (是否与他们的期望相符)
+- 软件需求**验证**：站在**工程技术**视角，判断软件需求文档和模型是否**准确地刻画**了用户和客户的要求 (文档描述清楚没，建模建对了没)
 
 <u>例题</u>: 两者的区别 @[[#T4-25:]]
 
@@ -925,6 +974,7 @@ PPT 里没得，但作业里有，可能教材里有:
 	- 软件详细设计(活动) @[[#详细设计基础]]
 		- **过程** @[[#详细设计的过程:]]
 			1. 用例设计 @[[#用例设计]]
+				- **设计类** @[[#分析类精化为设计类:]]
 			2. 类设计 @[[#类设计]]
 			3. 数据设计 @[[#数据设计]]
 			4. 子系统设计 @[[#子系统设计]]
@@ -992,14 +1042,18 @@ PPT 里没得，但作业里有，可能教材里有:
 > **Ref**: @[XY-QWZ-PPT, p.563](attachment/XY-QWZ-PPT.pdf#page=563)
 
 - **抽象与逐步求精** @[XY-QWZ-PPT, p.564-567](attachment/XY-QWZ-PPT.pdf#page=564)
+	- 软件开发就是一个**从高层抽象到低层抽象逐步过渡**的过程
 - **模块化、高内聚、低耦合** @[XY-QWZ-PPT, p.568](attachment/XY-QWZ-PPT.pdf#page=568) @[[#模块的内聚度与耦合度:]]
+	- 软件设计涉及的模块包括**包**、**子系统**、**构件**、**类**、**方法**等等
 - **信息隐藏** @[XY-QWZ-PPT, p.572-573](attachment/XY-QWZ-PPT.pdf#page=572)
-- **多视点与关注点分离** @[XY-QWZ-PPT, p.574](attachment/XY-QWZ-PPT.pdf#page=574) @[XY-QWZ-PPT, p.616](attachment/XY-QWZ-PPT.pdf#page=616)
+	- 设计成**不需要这些信息的模块不可访问**
+- **多视点与关注点分离** @[XY-QWZ-PPT, p.574](attachment/XY-QWZ-PPT.pdf#page=574) 
 - **软件重用** @[XY-QWZ-PPT, p.575](attachment/XY-QWZ-PPT.pdf#page=575)
+	- 软件设计中支持软件重用的技术手段有**封装**、**接口**、**继承**、**多态**等
 - **迭代设计**
 - **可追踪性**
 
-> **也见**: 基本和软件工程的基本原则一致，具体解读不同 @[[#软件工程的原则:]]
+> **也见**: 相当于是软件工程的基本原则应用到软件设计中，具体解读不同 @[[#软件工程的原则:]]
 
 <u>例题</u>:
 
@@ -1025,14 +1079,13 @@ PPT 里没得，但作业里有，可能教材里有:
 
 > **摘录**(图像): @[XY-QWZ-PPT, p.571](attachment/XY-QWZ-PPT.pdf#page=571)
 
-<img src="attachment/a782f8306ad3902c2a6a5c60164604ad.png" width="520" alt="">
+<img src="attachment/a782f8306ad3902c2a6a5c60164604ad.png" width="462" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:3b6e15b2ce105f02 -->
+> __*Back to*__... <!-- omn@backlinks:v2:8ab34e67958fbe82 -->
 >
 > - **See also**(UD):
 >     - @[[#软件设计的基本原则:]]
 >     - @[[#知识点索引:]]
->     - @[[#提纲对应:]]
 
 #### 软件设计的方法
 
@@ -1092,8 +1145,8 @@ PPT 里没得，但作业里有，可能教材里有:
 
 - **构件**: 软件系统中的物理模块，具有特定的功能和精确定义的对外接口  
   @[XY-QWZ-PPT, p.605](attachment/XY-QWZ-PPT.pdf#page=605)
-- **连接子**: 表示软构件之间的连接和交互关系 
-  @[[file:D:/
+- **连接子**: 表示软构件之间的连接和交互关系   
+  @[XY-QWZ-PPT, p.609](attachment/XY-QWZ-PPT.pdf#page=609)
 - **约束**: 对软构件的布局及相互之间的交互进行必要的限制  
   @[XY-QWZ-PPT, p.615](attachment/XY-QWZ-PPT.pdf#page=615)
 
@@ -1110,9 +1163,9 @@ PPT 里没得，但作业里有，可能教材里有:
 	- 每个端口绑定了一组供给接口和/或需求接口
 	- 构件通过端口与外部世界交互
 
-> __*Back to*__... <!-- omn@backlinks:v2:56d4c53c81e7c4b9 -->
+> __*Back to*__... <!-- omn@backlinks:v2:02307f065ffbaeb9 -->
 >
-> - **Further reading**: @[[#精化软件体系结构 - 确定设计元素:]]
+> - **Further reading**: @[[#精化软件体系结构:]]
 > - **See also**(UD):
 >     - @[[#知识点索引:]]
 >     - @[[#提纲对应:]]
@@ -1120,19 +1173,27 @@ PPT 里没得，但作业里有，可能教材里有:
 
 ###### 体系结构的四种视图:
 
+> **前置**:
+> 
+> - @[[#UML 包图:]]
+> - @[[#UML 构件图:]]
+> - @[[#UML 部署图:]]
+
 > **To**: @[XY-QWZ-PPT, p.616](attachment/XY-QWZ-PPT.pdf#page=616)
 
 可从不同视角来理解、认识、表示和分析软件体系结构
 
 - **逻辑视图**: 包图、构件图 @[XY-QWZ-PPT, p.617-618](attachment/XY-QWZ-PPT.pdf#page=617)
-- **开发视图** @[XY-QWZ-PPT, p.619](attachment/XY-QWZ-PPT.pdf#page=619)
+- **开发视图**: 目录结构 @[XY-QWZ-PPT, p.619](attachment/XY-QWZ-PPT.pdf#page=619)
 - **部署视图**: 部署图 @[XY-QWZ-PPT, p.620](attachment/XY-QWZ-PPT.pdf#page=620)
-- **运行视图** @[XY-QWZ-PPT, p.621](attachment/XY-QWZ-PPT.pdf#page=621)
+  也叫**物理视图**
+- **运行视图**: 活动图、对象图 @[XY-QWZ-PPT, p.621](attachment/XY-QWZ-PPT.pdf#page=621)  
 
-> __*Back to*__... <!-- omn@backlinks:v2:a5bf4c807ee29566 -->
+> __*Back to*__... <!-- omn@backlinks:v2:35923e7368fc99b0 -->
 >
 > - **See also**(UD):
 >     - @[[#知识点索引:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 >     - @[[#软件体系结构四种视图(LINK):]]
 
 ##### 设计模式及体系结构风格
@@ -1163,8 +1224,8 @@ PPT 里没得，但作业里有，可能教材里有:
 
 > **Ref**: @[XY-QWZ-PPT, p.644-647](attachment/XY-QWZ-PPT.pdf#page=644)
 
-- 按抽象层次组织职责。典型三层是**表示层**、**业务层**、**基础服务或数据层**。在课件的严格分层模型里，上层向紧邻下层请求服务，下层返回结果，也可向上通知事件。
-- 层间约定稳定接口，就能替换某一层或在别处复用它。分层时用一次真实业务请求检验每层的职责。
+- 按抽象层次组织职责。典型三层是**表示层**、**业务层**、**基础服务或数据层**。上层向紧邻下层请求服务，下层返回结果，也可向上通知事件。
+- **层间约定稳定接口**，就能替换某一层或在别处复用它。分层时用一次真实业务请求检验每层的职责。
 
 <u>例题</u>: 门户的表示、业务与数据访问 @[[#T8-13:]]
 
@@ -1245,17 +1306,17 @@ PPT 里没得，但作业里有，可能教材里有:
 
 <img src="attachment/7e38bd49e97baa623d11ea20490872ac.png" width="628" alt="">
 
-- 设计初步的软件体系结构 @[XY-QWZ-PPT, p.667](attachment/XY-QWZ-PPT.pdf#page=667)
+- 设计**初步的软件体系结构**: 从[[#设计模式及体系结构风格|体系结构风格]]中确定**设计模式** @[XY-QWZ-PPT, p.667](attachment/XY-QWZ-PPT.pdf#page=667)
   > **摘录**(图像): @[XY-QWZ-PPT, p.668](attachment/XY-QWZ-PPT.pdf#page=668)
 
    <img src="attachment/7aea3658fe3979eefc53809650bb5ebf.png" width="434" alt="">
-- 重用可用的软件资源 @[XY-QWZ-PPT, p.674](attachment/XY-QWZ-PPT.pdf#page=674)
-- 精化软件体系结构 @[XY-QWZ-PPT, p.675](attachment/XY-QWZ-PPT.pdf#page=675) @[[#精化软件体系结构 - 确定设计元素]]
+- **重用**可用的软件资源 @[XY-QWZ-PPT, p.674](attachment/XY-QWZ-PPT.pdf#page=674)
+- **精化**软件体系结构 @[XY-QWZ-PPT, p.675](attachment/XY-QWZ-PPT.pdf#page=675) @[[#精化软件体系结构]]
 	- 选择软件体系结构所依赖的**公共基础设施**
-	- 确定软件体系结构中的**设计元素** ...
-- 设计部署模型 @[XY-QWZ-PPT, p.686](attachment/XY-QWZ-PPT.pdf#page=686)
-- 整合体系结构设计 @[XY-QWZ-PPT, p.687](attachment/XY-QWZ-PPT.pdf#page=687)
-- 软件体系结构评审与文档化 @[[#软件体系结构设计评审和输出:]]
+	- 确定软件体系结构中的**设计元素**
+- 设计**部署模型**: 画[[#UML 部署图:|部署图]] @[XY-QWZ-PPT, p.686](attachment/XY-QWZ-PPT.pdf#page=686)
+- **整合**体系结构设计 @[XY-QWZ-PPT, p.687](attachment/XY-QWZ-PPT.pdf#page=687)
+- 软件体系结构**评审与文档化** @[[#软件体系结构设计评审和输出:]]
 
 > __*Back to*__... <!-- omn@backlinks:v2:d3527b04ebd73527 -->
 >
@@ -1264,27 +1325,49 @@ PPT 里没得，但作业里有，可能教材里有:
 >     - @[[#提纲对应:]]
 >     - @[[#软件设计的过程:]]
 
-###### 精化软件体系结构 - 确定设计元素:
+###### 精化软件体系结构:
 
 > **前置**: @[[#体系结构的三要素:|软件体系结构中的设计元素]]
 
 > **To**: @[XY-QWZ-PPT, p.675](attachment/XY-QWZ-PPT.pdf#page=675)
 
-*确定设计元素*:
+精化软件体系结构包括：
 
-1. 确定子系统及其接口: @[XY-QWZ-PPT, p.680](attachment/XY-QWZ-PPT.pdf#page=680)  
-   每个子系统需要提供二类接口与外界进行交互:
-	- 服务请求接口
-	- 服务提供接口
-2. 确认构件及其接口: 将一些分析类的相似或相关职责封装为一个构件，通过接口向软件系统的其他部分提供功能和服务  
+- 选择**公共基础设施**
+- 确定**设计元素**(见下文)
+
+*选择公共基础设施*:
+
+> **To**: @[XY-QWZ-PPT, p.676](attachment/XY-QWZ-PPT.pdf#page=676)
+
+从[设计初步的软件体系结构](attachment/XY-QWZ-PPT.pdf#page=667)输出的**设计模式**（主要是**体系结构风格**）开始，确定软件需要依靠的**基础设施**：
+
+- 操作系统
+- 软件开发框架
+- 数据库管理系统
+- 消息中间件
+- ...
+
+*确定设计元素*: 从高层到底层，逐步确定每一个设计元素的接口
+
+ 从[[#分析软件需求]]输出的**分析类模型**(主要是**类图**)开始，对里面确定的类进行分组，并明确分组间的接口
+ 
+1. 确定**子系统及其接口**: 组织和归类之前得到的分析类，形成软件系统的若干**子系统** @[XY-QWZ-PPT, p.680](attachment/XY-QWZ-PPT.pdf#page=680)  
+   每个子系统需要提供二类接口与外界进行交互，我们要在这一步确定这些接口:
+	- 服务**请求接口**
+	- 服务**提供接口**
+2. 确认**构件及其接口**: 将一些分析类的相似或相关职责**封装为一个构件**，通过接口向软件系统的其他部分提供可复用的功能和服务  
    @[XY-QWZ-PPT, p.684](attachment/XY-QWZ-PPT.pdf#page=684)
-3. 确定关键设计类及其接口 @[XY-QWZ-PPT, p.685](attachment/XY-QWZ-PPT.pdf#page=685)
+3. 确定**关键设计类及其接口**: 设计重点关注的一些分析类的接口 @[XY-QWZ-PPT, p.685](attachment/XY-QWZ-PPT.pdf#page=685)
 
-> __*Back to*__... <!-- omn@backlinks:v2:c9c1622bc43bed59 -->
+定好这些**接口**后并经过评审后，我们就可以移步**详细设计**去设计每个设计元素的**内部实现**
+
+> __*Back to*__... <!-- omn@backlinks:v2:3b4ca6ad0ba84b9c -->
 >
 > - **See also**(UD):
 >     - @[[#体系结构设计一般过程:]]
 >     - @[[#提纲对应:]]
+> - **Further reading**: @[[#分析类精化为设计类:]]
 
 ###### 软件体系结构设计评审和输出:
 
@@ -1325,6 +1408,11 @@ PPT 里没得，但作业里有，可能教材里有:
 
 <img src="attachment/31caa75f4e800e2c2aea77732357af4a.png" width="551" alt="">
 
+1. **用例设计**：把分析类精化为设计类，用交互图(通信图或时序图)表达用例实现方案。@[[#分析类精化为设计类:]] @[XY-QWZ-PPT, p.726-731](attachment/XY-QWZ-PPT.pdf#page=726)
+2. **类设计**：确定可见范围、类间关系、属性、方法及实现算法。@[[#类的设计原则:]] @[[#设计类的属性与方法:]]
+3. **数据设计**：把需长期保存的对象映射到存储结构，设计访问操作。@[[#持久数据与访问操作:]] @[XY-QWZ-PPT, p.787](attachment/XY-QWZ-PPT.pdf#page=787)
+4. **子系统与构件设计**：依据接口分配内部职责，核对协作能否完成服务。@[[#子系统与构件的内部设计:]] @[XY-QWZ-PPT, p.800-803](attachment/XY-QWZ-PPT.pdf#page=800)
+
 > __*Back to*__... <!-- omn@backlinks:v2:d3527b04ebd73527 -->
 >
 > - **See also**(UD):
@@ -1344,10 +1432,6 @@ PPT 里没得，但作业里有，可能教材里有:
 - **子系统与构件设计**展开内部元素，检查它们能否协同提供对外承诺的服务。@[[#子系统与构件的内部设计:]]
 
 四项活动可以迭代。**输出**包括详细设计模型和软件详细设计规格说明书。@[XY-QWZ-PPT, p.702](attachment/XY-QWZ-PPT.pdf#page=702) @[XY-QWZ-PPT, p.819](attachment/XY-QWZ-PPT.pdf#page=819)
-
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
->
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### 详细设计的 UML 选图:
 
@@ -1369,22 +1453,51 @@ PPT 里没得，但作业里有，可能教材里有:
 - 按任务和抽象层次选择 UML 图 @[[#T7-13:]]
 - 从类结构、对象协作、算法和状态选图 @[[#T10-3:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:4deacff2f8c06cea -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 #### 详细设计的活动
 
+> **另见**: 下面一段中的例子 @[XY-QWZ-PPT, p.738](attachment/XY-QWZ-PPT.pdf#page=738)
+
+详细设计面向软件实现，主要就是把需求分析的产出全部细化并写成和系统中**在需求层面看不到的元素**交互的形式，比如时序图中 `query()` 这一消息被一个 `<<entity>>` 类对象接到后可能被细化成要发送消息给**像数据库这样的基础设施的对象**再干啥啥的才给你返回消息，而貌似作业里没有过多涉及具体的工程实施，到分析需求的产出那一步的笼统的图就没了（最多就是描述一个需求让你画活动图），所以可能不会考这么细，也不好考其实(要是没规定发挥空间太大，要是规定了那还考啥
+
+详细设计主要基于以下产物：
+
+- [[#获取软件需求|用例模型]]（**用例图**）
+- [[#用例的交互模型 - 消息传递:|用例交互模型]]（**时序图**）
+- 体系结构设计的输出，主要是[[#精化软件体系结构:]]中产出的确定了**设计元素接口**的[[#分析和建立分析类模型:|分析类模型]]（**类图**）
+- 还有体系结构设计规定的用户界面等
+
+继续细化，得到可以直接编码实现的模型和设计文档
+
 ##### 用例设计
+
+*用例设计的任务*：
+
+> **摘录**(图像): @[XY-QWZ-PPT, p.723](attachment/XY-QWZ-PPT.pdf#page=723)
+
+<img src="attachment/0379d9b141866fa374199d651a2b1c88.png" width="579" alt="">
+
+*用例设计的过程*：
+
+<img src="attachment/79dffbc7d874b825b5ab7ceb3e9a9404.png" width="453" alt="">
 
 ###### 分析类精化为设计类:
 
 > **前置**:
 > 
-> - @[[#用例的交互模型 - 对象类:]]
+> - @[[#获取软件需求]]
+> - @[[#用例的交互模型 - 消息传递:]]
 > - @[[#分析和建立分析类模型:]]
+> - @[[#精化软件体系结构:]]
 
-> **To**: @[XY-QWZ-PPT, p.721-727](attachment/XY-QWZ-PPT.pdf#page=721)
+> **Ref**: @[XY-QWZ-PPT, p.721-727](attachment/XY-QWZ-PPT.pdf#page=721)
+
+设计具体的每一个**用例的软件实现方案**:
 
 1. 从需求用例、交互图和分析类出发，引入体系结构与界面设计中已确定的元素，给每个参与者分配实现职责。
 2. 一项分析职责可以落成**一个对象的一项操作**、**一个对象的多项操作**，也可以由**多个对象协作**。用消息写清交接点。@[XY-QWZ-PPT, p.729-731](attachment/XY-QWZ-PPT.pdf#page=729)
@@ -1394,17 +1507,19 @@ PPT 里没得，但作业里有，可能教材里有:
 
 <u>例题</u>: **分析类的特点**（拓展）；与设计类的分工和区别（理解） @[[#T6-9:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:4d0df6d327fe32cf -->
+> __*Back to*__... <!-- omn@backlinks:v2:da57be1cf73ad6d3 -->
 >
 > - **See also**(UD):
+>     - @[[#详细设计的过程:]]
 >     - @[[#详细设计的任务与产物:]]
+>     - @[[#知识点索引:]]
 >     - @[[#提纲对应:]]
 
 ###### 用例实现的顺序图:
 
 > **前置**: @[[#UML 时序图:]]
 
-把角色、界面和参与实现的对象横向排开，自上而下画消息。调用写明操作、参数，**返回消息**用虚线指回调用方，标结果。创建消息指向新对象头部，生命线从创建处开始。重复处理用 `loop`，互斥分支用 `alt` 并写条件。@[XY-QWZ-PPT, p.446-450](attachment/XY-QWZ-PPT.pdf#page=446) @[XY-QWZ-PPT, p.727](attachment/XY-QWZ-PPT.pdf#page=727) @[XY-QWZ-PPT, p.733](attachment/XY-QWZ-PPT.pdf#page=733)
+把角色、界面和参与实现的对象横向排开，自上而下画消息。调用写明操作、参数，**返回消息**用虚线指回调用方，标结果 @[XY-QWZ-PPT, p.727](attachment/XY-QWZ-PPT.pdf#page=727) @[XY-QWZ-PPT, p.733](attachment/XY-QWZ-PPT.pdf#page=733)
 
 > **摘录**(图像): @[XY-QWZ-PPT, p.733](attachment/XY-QWZ-PPT.pdf#page=733)
 
@@ -1415,10 +1530,12 @@ PPT 里没得，但作业里有，可能教材里有:
 - 收银的创建、商品循环和返回消息 @[[#P(4)-2:]]
 - 教师开课的查重与创建分支 @[[#P(4)-3:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:9eb3325265751706 -->
+> __*Back to*__... <!-- omn@backlinks:v2:6a68d4adac48f2cb -->
 >
 > - **Further reading**: @[[#用例、顺序图与设计类图的一致性:]]
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 ###### 用例、顺序图与设计类图的一致性:
 
@@ -1427,7 +1544,7 @@ PPT 里没得，但作业里有，可能教材里有:
 > - @[[#UML 用例图:]]
 > - @[[#用例实现的顺序图]]
 
-> **Ref**: @[XY-QWZ-PPT, p.722-724](attachment/XY-QWZ-PPT.pdf#page=722) @[XY-QWZ-PPT, p.742-746](attachment/XY-QWZ-PPT.pdf#page=742)
+> **Ref**: @[XY-QWZ-PPT, p.744](attachment/XY-QWZ-PPT.pdf#page=744)
 
 先用**用例图**确定角色看得见的目标，再用**顺序图**落实实现该目标所需的消息。最后检查**类图**中每个接收对象都有对应的类，接收类有能处理该消息的操作，长期保存的对象关系也有表示。临时传入一个参数只能说明发生了使用。@[XY-QWZ-PPT, p.409-413](attachment/XY-QWZ-PPT.pdf#page=409) @[XY-QWZ-PPT, p.744](attachment/XY-QWZ-PPT.pdf#page=744) @[XY-QWZ-PPT, p.813](attachment/XY-QWZ-PPT.pdf#page=813)
 
@@ -1437,9 +1554,9 @@ PPT 里没得，但作业里有，可能教材里有:
 - 新闻系统的用户与管理员用例 @[[#P(3)-2:]]
 - 教务用例、课程成绩模型与跨图核对 @[[#P(4)-3:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:2023adbfb0e93886 -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD): @[[#UML 多视点建模及图表分类:]]
 
 ##### 类设计
 
@@ -1481,9 +1598,11 @@ PPT 里没得，但作业里有，可能教材里有:
 - 用打印服务说明封装与接口的作用 @[[#T2-10:]]
 - 设计原则怎样落实到代码 @[[#T10-5:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:4a50d64a8c72e1df -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#详细设计的过程:]]
+>     - @[[#提纲对应:]]
 
 ###### 设计类的属性与方法:
 
@@ -1493,11 +1612,14 @@ PPT 里没得，但作业里有，可能教材里有:
 - **方法**要写清名称、可见范围、参数及类型、返回类型、前后条件。复杂算法可配活动图，对生命周期复杂的对象配状态图。@[XY-QWZ-PPT, p.772-774](attachment/XY-QWZ-PPT.pdf#page=772) @[XY-QWZ-PPT, p.778-782](attachment/XY-QWZ-PPT.pdf#page=778)
 - 复核时从顺序图挑一条消息，在接收类上找同名操作，再核对参数、返回和可见性。找不到时，类图或交互图还要补。@[XY-QWZ-PPT, p.744](attachment/XY-QWZ-PPT.pdf#page=744)
 
-> __*Back to*__... <!-- omn@backlinks:v2:4d0df6d327fe32cf -->
+> __*Back to*__... <!-- omn@backlinks:v2:ee19368bf78d131a -->
 >
 > - **See also**(UD):
+>     - @[[#详细设计的过程:]]
 >     - @[[#详细设计的任务与产物:]]
 >     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
+>     - @[[#UML 活动图:]]
 
 ##### 数据设计
 
@@ -1511,11 +1633,14 @@ PPT 里没得，但作业里有，可能教材里有:
 
 <u>示例</u>: 航空公司、银行的统计记录如何通过键和结算记录关联。@[XY-QWZ-PPT, p.788](attachment/XY-QWZ-PPT.pdf#page=788)
 
-> __*Back to*__... <!-- omn@backlinks:v2:4d0df6d327fe32cf -->
+> __*Back to*__... <!-- omn@backlinks:v2:ee19368bf78d131a -->
 >
 > - **See also**(UD):
+>     - @[[#详细设计的过程:]]
 >     - @[[#详细设计的任务与产物:]]
 >     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
+>     - @[[#UML 活动图:]]
 
 ##### 子系统设计
 
@@ -1531,11 +1656,14 @@ PPT 里没得，但作业里有，可能教材里有:
 
 <u>示例</u>: RobotController 的内部协作及由此得到的设计类图。@[XY-QWZ-PPT, p.810-814](attachment/XY-QWZ-PPT.pdf#page=810)
 
-> __*Back to*__... <!-- omn@backlinks:v2:4d0df6d327fe32cf -->
+> __*Back to*__... <!-- omn@backlinks:v2:ee19368bf78d131a -->
 >
 > - **See also**(UD):
+>     - @[[#详细设计的过程:]]
 >     - @[[#详细设计的任务与产物:]]
 >     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
+>     - @[[#UML 活动图:]]
 
 ##### 详细设计评审
 
@@ -1546,10 +1674,6 @@ PPT 里没得，但作业里有，可能教材里有:
 - **整合**把架构、界面、用例、类、子系统和数据模型汇入设计规格说明书。**验证**沿需求追踪，检查正确性、充分性、可实施性以及各张图是否一致。@[XY-QWZ-PPT, p.820-822](attachment/XY-QWZ-PPT.pdf#page=820)
 - **谁来看**。客户与需求人员核对需求，程序员检查能否据此编码，测试人员看能否导出测试。设计人员修订，质量保证和配置管理人员分别检查质量、管理版本。@[XY-QWZ-PPT, p.823](attachment/XY-QWZ-PPT.pdf#page=823)
 - **怎样收尾**。阅读和汇报设计，记录问题，共同确认修改结果，再纳入配置。重点核对文档规范、需求覆盖、图文一致性和质量属性。@[XY-QWZ-PPT, p.824-826](attachment/XY-QWZ-PPT.pdf#page=824)
-
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
->
-> - **See also**(UD): @[[#提纲对应:]]
 
 ### 软件设计的输出和评审
 
@@ -1565,59 +1689,187 @@ PPT 里没得，但作业里有，可能教材里有:
 
 *概念*：
 
-- 软件质量
-- 软件测试
-	- 任务 @[XY-QWZ-PPT, p.887](attachment/XY-QWZ-PPT.pdf#page=887)
-	- 目的 @[XY-QWZ-PPT, p.889](attachment/XY-QWZ-PPT.pdf#page=889)
-	- 步骤 @[XY-QWZ-PPT, p.891](attachment/XY-QWZ-PPT.pdf#page=891)
-- 软件质量保障  @[[#软件缺陷与质量保证:]]
-  SQA
-- 测试用例 @[[#测试用例与预期结果:]]
-- 程序流程图 @[[#程序流程图:]]
-- 控制流图
-- 白盒测试 @[[#白盒测试]]
-- 黑盒测试 @[[#黑盒测试]]
-- 灰盒测试
-- V 模型 @[[#V 模型与测试级别:]]
-- 测试级别 @[[#V 模型与测试级别:]]
-- <u>测试策略</u>
+- **软件测试基础**
+	- **软件测试**(概念)
+		- 定义 @[XY-QWZ-PPT, p.880](attachment/XY-QWZ-PPT.pdf#page=880) @[XY-QWZ-PPT, p.897](attachment/XY-QWZ-PPT.pdf#page=897)
+		- 原理 @[XY-QWZ-PPT, p.883](attachment/XY-QWZ-PPT.pdf#page=883)
+		- 任务 @[XY-QWZ-PPT, p.887](attachment/XY-QWZ-PPT.pdf#page=887)
+		- 目的 @[XY-QWZ-PPT, p.889](attachment/XY-QWZ-PPT.pdf#page=889) @[XY-QWZ-PPT, p.903](attachment/XY-QWZ-PPT.pdf#page=903)
+		- 原则 @[XY-QWZ-PPT, p.904](attachment/XY-QWZ-PPT.pdf#page=904)
+		- 步骤 @[XY-QWZ-PPT, p.891](attachment/XY-QWZ-PPT.pdf#page=891)
+			1. 明确待测试对象
+			2. 设计测试用例
+			3. 运行代码和测试用例
+			4. 分析运行结果
+	- **软件质量** @[[#软件质量的要素:]] @[XY-QWZ-PPT, p.876](attachment/XY-QWZ-PPT.pdf#page=876)
+	- **软件质量保障**  @[[#软件缺陷与质量保证:]]
+	  SQA
+	- **测试用例** @[XY-QWZ-PPT, p.885](attachment/XY-QWZ-PPT.pdf#page=885)
+		- 输入数据
+		- 前置条件
+		- 执行步骤
+		- 预期输出
+	- 软件缺陷 @[XY-QWZ-PPT, p.898](attachment/XY-QWZ-PPT.pdf#page=898)
+	- 验证 @[XY-QWZ-PPT, p.899](attachment/XY-QWZ-PPT.pdf#page=899)
+	- 确认 @[XY-QWZ-PPT, p.899](attachment/XY-QWZ-PPT.pdf#page=899)
+	- 软件调试 @[XY-QWZ-PPT, p.901](attachment/XY-QWZ-PPT.pdf#page=901)
+	- <u>主要测试方法</u>: @[XY-QWZ-PPT, p.905](attachment/XY-QWZ-PPT.pdf#page=905)
+		- 白盒测试(概念) @[XY-QWZ-PPT, p.907-908](attachment/XY-QWZ-PPT.pdf#page=907) @[[#白盒测试]]  
+		  结构测试  
+		  逻辑驱动测试
+		- 黑盒测试(概念) @[XY-QWZ-PPT, p.933](attachment/XY-QWZ-PPT.pdf#page=933) @[[#黑盒测试]]
+		- 灰盒测试
+- **[[#白盒测试]]**
+	- 逻辑覆盖 @[[#逻辑覆盖概念区分:]]
+		- **语句覆盖** @[XY-QWZ-PPT, p.916](attachment/XY-QWZ-PPT.pdf#page=916)
+		- **分支覆盖** @[XY-QWZ-PPT, p.918](attachment/XY-QWZ-PPT.pdf#page=918)  
+		  判定覆盖
+		- **条件覆盖** @[XY-QWZ-PPT, p.919](attachment/XY-QWZ-PPT.pdf#page=919)
+		- **条件组合覆盖** @[XY-QWZ-PPT, p.920](attachment/XY-QWZ-PPT.pdf#page=920)
+	- 控制流图覆盖测试
+		- 控制流图覆盖测试(概念) @[XY-QWZ-PPT, p.922](attachment/XY-QWZ-PPT.pdf#page=922)
+		- 单条件嵌套 @[XY-QWZ-PPT, p.923](attachment/XY-QWZ-PPT.pdf#page=923)
+		- 节点覆盖 @[XY-QWZ-PPT, p.924](attachment/XY-QWZ-PPT.pdf#page=924)
+		- 边覆盖 @[XY-QWZ-PPT, p.924](attachment/XY-QWZ-PPT.pdf#page=924)
+		- 路径覆盖测试 @[XY-QWZ-PPT, p.925](attachment/XY-QWZ-PPT.pdf#page=925)
+		- **基本路径测试** @[[#基本路径测试]] @[XY-QWZ-PPT, p.926](attachment/XY-QWZ-PPT.pdf#page=926)
+		- **环路复杂度** $V(G)=E-N+2$ @[XY-QWZ-PPT, p.927](attachment/XY-QWZ-PPT.pdf#page=927)  
+		  环形复杂度
+		- 独立路径 @[XY-QWZ-PPT, p.927](attachment/XY-QWZ-PPT.pdf#page=927)
+- **[[#黑盒测试]]**
+	- **等价类划分** @[[#黑盒测试的等价类划分:]]
+	- **边界值分析** @[[#黑盒测试的边界值分析:]]
+- **测试策略**
+	- 测试策略(概念) @[XY-QWZ-PPT, p.957](attachment/XY-QWZ-PPT.pdf#page=957)
+		- 基本步骤 @[XY-QWZ-PPT, p.965](attachment/XY-QWZ-PPT.pdf#page=965)
+	- **V 模型** @[[#V 模型与测试级别:]]
+	- <u>测试种类</u>
+		- 回归测试 @[XY-QWZ-PPT, p.960](attachment/XY-QWZ-PPT.pdf#page=960)
+		- 自动化测试 @[XY-QWZ-PPT, p.962](attachment/XY-QWZ-PPT.pdf#page=962)
+		- 单元测试 @[XY-QWZ-PPT, p.967](attachment/XY-QWZ-PPT.pdf#page=967)
+		- 集成测试 @[XY-QWZ-PPT, p.978](attachment/XY-QWZ-PPT.pdf#page=978)
+			- 驱动
+			- 桩
+		- 冒烟测试 @[XY-QWZ-PPT, p.985](attachment/XY-QWZ-PPT.pdf#page=985)
+		- 系统测试 @[XY-QWZ-PPT, p.987](attachment/XY-QWZ-PPT.pdf#page=987) @[XY-QWZ-PPT, p.989](attachment/XY-QWZ-PPT.pdf#page=989)
+			- 压力测试 @[XY-QWZ-PPT, p.992](attachment/XY-QWZ-PPT.pdf#page=992)
+			- 性能测试 @[XY-QWZ-PPT, p.991](attachment/XY-QWZ-PPT.pdf#page=991)
+			- 功能测试 @[XY-QWZ-PPT, p.990](attachment/XY-QWZ-PPT.pdf#page=990)
+			- 恢复测试 @[XY-QWZ-PPT, p.993](attachment/XY-QWZ-PPT.pdf#page=993)
+			- 安全测试 @[XY-QWZ-PPT, p.994](attachment/XY-QWZ-PPT.pdf#page=994)
+			- ...
+		- 验收测试 @[XY-QWZ-PPT, p.995](attachment/XY-QWZ-PPT.pdf#page=995)
+			- $\alpha$ 测试 @[XY-QWZ-PPT, p.1000](attachment/XY-QWZ-PPT.pdf#page=1000)
+			- $\beta$ 测试 @[XY-QWZ-PPT, p.1001](attachment/XY-QWZ-PPT.pdf#page=1001)
+	- 测试级别 @[[#V 模型与测试级别:]]
+
+###### 软件测试名词分类辨析:
+
+*分类*：
+
+一个具体的“测试”可以从以下几个方面来归类，四个维度是相互独立的，同一个具体的"测试"可以同时属于多个分类：
+
+- **测试方法**（按照对程序内部实现的了解程度分类）：
+	- 白盒测试
+	- 黑盒测试
+	- 灰盒测试
+- **测试级别**（按照测试对象和范围分类）：
 	- 单元测试
 	- 集成测试
-	- 冒烟测试
 	- 系统测试
 	- 验收测试
+- **测试类型**（按照测试目的分类）：
 	- 回归测试
+	- 冒烟测试
+- **测试执行方式**（按照测试执行手段分类）：
+	- 手动测试
+	- 自动化测试
 
-### 软件质量保障
+课程中其他测试比如“压力测试”、“恢复测试”、“$\alpha$ 测试” 均为系统测试或验收测试下的细分小类
+
+*联系*：
+
+- **自动化测试-回归测试**: 因为每次改动都要重新手工测太麻烦，一般会直接写嗯本在每次改动后重新跑一遍就行 @[XY-QWZ-PPT, p.963](attachment/XY-QWZ-PPT.pdf#page=963)
+- **单元测试-白盒测试** @[XY-QWZ-PPT, p.975](attachment/XY-QWZ-PPT.pdf#page=975)
+- **系统测试-黑盒测试** 系统测试及验收测试的测试级别较高，常不关心内部实现 @[XY-QWZ-PPT, p.987](attachment/XY-QWZ-PPT.pdf#page=987)
+
+<u>示例</u>:
+
+> 开发者修改了计算折扣的函数后，使用 `pytest` 自动执行该函数的单元测试，通过覆盖其内部条件分支并检查输出结果，确认修改没有破坏原有功能。
+
+这是一个“**自动化白盒回归单元测试**”:
+
+- "自动化"：用 `pytest` 而不是手动测试
+- "白盒"：使用了**分支覆盖**技术，说明他了解内部逻辑
+- "回归"：目的是“修改了......确认修改**没有破坏原有功能**”
+- "单元测试"：在一个**函数（模块）层面**进行的测试，测试级别低
+
+###### 逻辑覆盖概念区分:
+
+<u>示例</u>:
+
+假设有以下伪代码:
+
+```c
+if (A && B)
+    S1;
+S2;
+```
+
+其中 `A`、`B` 是两个**基本条件**，`A && B` 是一个**判定**。
+
+| 测试用例 | A   | B   | 判定结果 | 执行语句  |
+| ---- | --- | --- | ---- | ----- |
+| T1   | 真   | 真   | 真    | S1、S2 |
+| T2   | 真   | 假   | 假    | S2    |
+| T3   | 假   | 真   | 假    | S2    |
+| T4   | 假   | 假   | 假    | S2    |
+
+- **语句覆盖**：T1 即可（覆盖 S1、S2）
+- **分支覆盖**：T1、T2 即可。虽然 A 始终为真，但**整个判定**已经取遍真假（覆盖这整个判定的两个分支）
+- **条件覆盖**：T2、T3 即可。虽然整个判定始终为假，但 A、B **各自**都取遍了真假（覆盖各个判定的分支）
+- **条件组合覆盖**：T1、T2、T3、T4 全部需要（覆盖各个判定的真值组合）
+
+因此，需要注意**分支覆盖与条件覆盖互不包含**。
+
+*讲解释*：
+
+> **Ref**: @[XY-QWZ-PPT, p.910](attachment/XY-QWZ-PPT.pdf#page=910)
+
+- **语句覆盖**：**每个语句**都至少执行一次，条件判断的结果无直接影响
+- **分支覆盖**：语句覆盖的范围基础上**每个判断语句这一整体**的"是/否"都被覆盖
+  > e.g. `if ( A && B)` 中 `A && B` 算作一个整体
+- **条件覆盖**：语句覆盖的范围基础上**每个基本判断语句**的"是/否"都被覆盖
+  > e.g. `if ( A && B)` 中 `A` 和 `B` 都算作一个基本判断语句
+- **条件组合覆盖**：每个基本判断语句的所有可能的条件取值组合至少执行一次（列真值表）
+
+*覆盖的强度关系*：
+
+```ascii
+     条件组合覆盖
+     ↙        ↘
+分支覆盖      条件覆盖
+    ↓
+语句覆盖
+```
+
+<u>示例</u>:
+
+> **To**: @[XY-QWZ-PPT, p.911](attachment/XY-QWZ-PPT.pdf#page=911)
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 软件缺陷与质量保证:
-
-- 软件质量保障 @[XY-QWZ-PPT, p.877](attachment/XY-QWZ-PPT.pdf#page=877)
-
-> **To**: @[XY-QWZ-PPT, p.865](attachment/XY-QWZ-PPT.pdf#page=865) @[XY-QWZ-PPT, p.869-881](attachment/XY-QWZ-PPT.pdf#page=869)
 
 - **缺陷**可以起于需求遗漏、设计错误或编码错误。执行经过相关逻辑并满足触发条件时，缺陷可能表现为用户看得见的**失效**。@[XY-QWZ-PPT, p.867-873](attachment/XY-QWZ-PPT.pdf#page=867)
 - **软件质量**既看功能、性能是否满足要求，也看可维护性、易用性等属性和约定的开发标准。**质量保证** 贯穿开发过程，通过评审、监督和审计取得符合要求的证据。@[XY-QWZ-PPT, p.876-879](attachment/XY-QWZ-PPT.pdf#page=876)
 - **动态测试**让程序处理选定输入，观察结果。未发现差异，只能说明本次用例下的行为符合预期。缺陷会聚集，反复使用相同用例也可能漏掉新的错误。@[XY-QWZ-PPT, p.880](attachment/XY-QWZ-PPT.pdf#page=880) @[XY-QWZ-PPT, p.889-890](attachment/XY-QWZ-PPT.pdf#page=889) @[XY-QWZ-PPT, p.903-904](attachment/XY-QWZ-PPT.pdf#page=903)
 
-> __*Back to*__... <!-- omn@backlinks:v2:c071c47006a76f8e -->
+> __*Back to*__... <!-- omn@backlinks:v2:b3c5572931821484 -->
 >
-> - **See also**(UD):
->     - @[[#知识点索引:]]
->     - @[[#提纲对应:]]
-
-###### 测试用例与预期结果:
-
-> **Ref**: @[XY-QWZ-PPT, p.883-887](attachment/XY-QWZ-PPT.pdf#page=883)
-
-*用例四要素*：**输入数据、前置条件、执行步骤、预期输出**。预期输出由需求或设计给出，可以是返回值、提示信息、数据库记录，也可以是状态变化。
-
-*测试步骤*：确定待测对象 → 设计用例和预期结果 → 在指定条件下执行 → 比较实际结果，记录差异与复现条件。@[XY-QWZ-PPT, p.891-892](attachment/XY-QWZ-PPT.pdf#page=891) @[XY-QWZ-PPT, p.902](attachment/XY-QWZ-PPT.pdf#page=902)
-
-<u>示例</u>: 测试“未注册账号不能登录”时，先确认账号确实不存在，再提交输入并检查反馈。同一组账号和密码在不同数据库状态下可以有不同的预期。@[XY-QWZ-PPT, p.886](attachment/XY-QWZ-PPT.pdf#page=886)
-
-> __*Back to*__... <!-- omn@backlinks:v2:c071c47006a76f8e -->
->
+> - **See also**: @[[#软件质量的要素:]]
 > - **See also**(UD):
 >     - @[[#知识点索引:]]
 >     - @[[#提纲对应:]]
@@ -1632,17 +1884,6 @@ PPT 里没得，但作业里有，可能教材里有:
 >
 > - **See also**(UD): @[[#提纲对应:]]
 
-### 软件测试技术
-
-- 软件测试 @[XY-QWZ-PPT, p.897](attachment/XY-QWZ-PPT.pdf#page=897)
-- 软件缺陷 @[XY-QWZ-PPT, p.898](attachment/XY-QWZ-PPT.pdf#page=898)
-- 验证、确认 @[XY-QWZ-PPT, p.899](attachment/XY-QWZ-PPT.pdf#page=899)
-- 质量、可靠性 @[XY-QWZ-PPT, p.900](attachment/XY-QWZ-PPT.pdf#page=900)
-- 测试、调试 @[XY-QWZ-PPT, p.901](attachment/XY-QWZ-PPT.pdf#page=901)
-- 测试用例 @[XY-QWZ-PPT, p.902](attachment/XY-QWZ-PPT.pdf#page=902)
-- 白盒测试 @[XY-QWZ-PPT, p.907](attachment/XY-QWZ-PPT.pdf#page=907)
-- 语句覆盖 @[XY-QWZ-PPT, p.910](attachment/XY-QWZ-PPT.pdf#page=910)
-
 ###### 黑盒、白盒与灰盒测试:
 
 > **Ref**: @[XY-QWZ-PPT, p.905-909](attachment/XY-QWZ-PPT.pdf#page=905) @[XY-QWZ-PPT, p.933-935](attachment/XY-QWZ-PPT.pdf#page=933)
@@ -1655,7 +1896,7 @@ PPT 里没得，但作业里有，可能教材里有:
 >
 > - **See also**(UD): @[[#提纲对应:]]
 
-###### 程序流程图与控制流图:
+###### 程序流程图与 CFG:
 
 > **前置**: @[[#程序流程图]]
 
@@ -1676,12 +1917,13 @@ PPT 里没得，但作业里有，可能教材里有:
 - 三数取最大值的流程图 @[[#Asgn. (5) 应用题 1#（1）程序流程图:|应用题 1（1）]]
 - 按短路规则展开数组筛选的控制流 @[[#Asgn. (5) 应用题 3#（1）控制流图:|应用题 3（1）]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:1e5dafee7532cfbd -->
+> __*Back to*__... <!-- omn@backlinks:v2:5c436bcbeeff2367 -->
 >
 > - **See also**(UD):
 >     - @[[#白盒测试的逻辑覆盖:]]
 >     - @[[#提纲对应:]]
-
+>     - @[[#UML 多视点建模及图表分类:]]
+	
 #### 白盒测试
 
 ###### 白盒测试的逻辑覆盖:
@@ -1692,7 +1934,7 @@ PPT 里没得，但作业里有，可能教材里有:
 - **分支覆盖（判定覆盖）**要求每个判定的真、假出口都走过。**条件覆盖**要求判定内每个基本条件在实际求值时都取到真和假。多个条件合成一个判定时，两种要求检查的对象不同。
 - **条件组合覆盖**检查同一判定中基本条件的可行取值组合。对短路表达式，还要记录实际执行了哪些比较。
 
-*题设应用（三数取最大值）*：按 @[[#程序流程图与控制流图:]] 的算法，令 $D_1$ 为 `b>max`、$D_2$ 为 `c>max`。
+*题设应用（三数取最大值）*：按 @[[#程序流程图与 CFG]] 的算法，令 $D_1$ 为 `b>max`、$D_2$ 为 `c>max`。
 
 | 用例 | $(a,b,c)$ | $D_1$ | $D_2$ | 预期最大值 |
 | --- | --- | --- | --- | ---: |
@@ -1709,52 +1951,46 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 - 三数取最大值的分支覆盖 @[[#Asgn. (5) 应用题 1#（3）分支覆盖:|应用题 1（3）]]
 - 三数取最大值的条件覆盖 @[[#Asgn. (5) 应用题 1#（4）条件覆盖:|应用题 1（4）]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:25919b8c97b882c1 -->
+> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
 >
-> - **See also**(UD):
->     - @[[#路径覆盖与基本路径测试:]]
->     - @[[#提纲对应:]]
+> - **See also**(UD): @[[#提纲对应:]]
 
-###### 路径覆盖与基本路径测试:
+###### 基本路径测试:
 
 > **Ref**: @[XY-QWZ-PPT, p.924-931](attachment/XY-QWZ-PPT.pdf#page=924)
-
-**结点覆盖**看每个可达结点，**边覆盖**看每条可达边。**路径覆盖**要求从入口到出口的每条可行路径都执行过。三数取最大值有两个依次执行的二元判定，真真、真假、假真、假假均可达，需要上一个 Point 中的四组输入。@[[#白盒测试的逻辑覆盖:]]
-
 *基本路径的选法*：
 
-1. 画 CFG。对一个连通、单入口单出口的控制流图，**环形复杂度** $V(G)=E-N+2$，其中 $E$ 是边数，$N$ 是结点数。只有二元判定时，也可用判定结点数加一复核。@[XY-QWZ-PPT, p.926-927](attachment/XY-QWZ-PPT.pdf#page=926)
-2. 先选一条入口到出口的基准路径，再改变判定走向，逐条引入此前未走过的边。检查每条路径的条件能否同时满足。@[XY-QWZ-PPT, p.928-931](attachment/XY-QWZ-PPT.pdf#page=928)
-3. 基本路径测试覆盖一组线性独立路径。有循环时，走过一组基本路径还可以另测零次、一次及多次循环的边界行为。
+1. *初始化*：画 CFG 并计算 **环路复杂度**
+   $$V(G)=E-N+2$$
+   ($E$ 是边数，$N$ 是结点数)
+2. *循环*：先随便选一条**入口到出口**的路线，记为基准路径，再**回溯改变判定走向**，逐条引入此前未走过的边
+3. 重复构造这样的路径**直到得到 $V(G)$ 条独立路径**时结束  
+   （环路复杂度时确保程序中每个可执行语句至少执行一次所必需的测试用例数目的上界）
+
+基本路径测试的结果会被用于设计测试用例 @[XY-QWZ-PPT, p.931](attachment/XY-QWZ-PPT.pdf#page=931)
+
+<u>例题</u>:
 
 > **摘录**(图像): @[XY-QWZ-PPT, p.930](attachment/XY-QWZ-PPT.pdf#page=930)
 
-<img src="attachment/d7c1a89d5583a46a2f4ceacdd6a3672e.png" width="635" alt="">
-
-*题设应用（数组求和）*：按作业区的短路拆法，$E=13$、$N=10$，故 $V(G)=5$。四个判定是循环、下界、上界和最终阈值。以下是一组可执行的基本路径。
-
-| 路径 | 结点序列 | 区分这条路径的行为 |
-| --- | --- | --- |
-| P1 | 1→2→7→9→10 | 空数组，和未超过目标 |
-| P2 | 1→2→7→8→10 | 空数组，和超过目标 |
-| P3 | 1→2→3→6→2→7→9→10 | 下界判断失败，跳过上界判断 |
-| P4 | 1→2→3→4→6→2→7→9→10 | 通过下界判断，上界判断失败 |
-| P5 | 1→2→3→4→5→6→2→7→9→10 | 范围内元素被累加 |
+<img src="attachment/d7c1a89d5583a46a2f4ceacdd6a3672e.png" width="588" alt="">
 
 <u>例题</u>:
 
 - 三数取最大值的四条可行路径 @[[#Asgn. (5) 应用题 1#（5）路径覆盖:|应用题 1（5）]]
 - 求和程序的环形复杂度与路径基 @[[#Asgn. (5) 应用题 3#（2）基本路径集合:|应用题 3（2）]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:70550db100080232 -->
+> __*Back to*__... <!-- omn@backlinks:v2:caa77608d0400e0e -->
 >
 > - **Further reading**: @[[#从基本路径反推测试数据:]]
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#知识点索引:]]
+>     - @[[#提纲对应:]]
 
 ###### 从基本路径反推测试数据:
 
-> **前置**: @[[#路径覆盖与基本路径测试:]]
->
+> **前置**: @[[#基本路径测试]]
+
 > **Ref**: @[XY-QWZ-PPT, p.928-931](attachment/XY-QWZ-PPT.pdf#page=928)
 
 沿路径写出每次判断必须成立的条件，再选能同时满足它们的最短输入。**预期结果**要独立算出，包括返回值和可观察的输出。
@@ -1779,49 +2015,77 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 ###### 黑盒测试的等价类划分:
 
-> **To**: @[XY-QWZ-PPT, p.936-943](attachment/XY-QWZ-PPT.pdf#page=936)
+*划分*：
 
-*划分方法*：按规格把预期处理方式相同的输入归为一类，给各类编号并选代表值。范围、枚举、格式、布尔条件都能成为划分依据。正常用例可同时覆盖多个有效类，检查非法输入时一次只引入一种违规，便于定位。@[XY-QWZ-PPT, p.938-947](attachment/XY-QWZ-PPT.pdf#page=938)
+> **Ao**: @[XY-QWZ-PPT, p.937](attachment/XY-QWZ-PPT.pdf#page=937) @[XY-QWZ-PPT, p.943](attachment/XY-QWZ-PPT.pdf#page=943)
 
-*题设应用（合同资格）*：年龄 $a$ 和工龄 $y$ 都取整数，资格规则是 $y≥20$ **或** $50≤a<60$。题面已排除非法输入，表里的“无效”仅指该项资格条件未满足。
+1. 按照链接中的划分原则将题述的规则表述为多组**有效等价类**和**无效等价类**，范围、枚举、格式、布尔条件都能成为划分依据。
+2. 列表并给这些组编号
+3. 设计测试用例：
+	- *有效*：设计一个新的测试用例，**尽可能多地覆盖尚未被覆盖的有效等价类**，重复这一步， 直到所有的有效等价类都被覆盖为止
+	- *无效*：设计一个新的测试用例，**仅覆盖一个尚未被覆盖的无效等价类**，重复这一步，直到所有的无效等价类都被覆盖为止
 
-| 输入条件 | 满足该项条件 | 未满足该项条件 |
-| --- | --- | --- |
-| 年龄 | A1：$50≤a<60$ | A2：$a<50$，A3：$a≥60$ |
-| 工龄 | W1：$y≥20$ | W2：$y<20$ |
+<u>示例</u>:
 
-只有 W2 与 A2、或 W2 与 A3 搭配时才输出“不符合条件”。其余组合均输出“已签订合同”。
+> **To**: @[XY-QWZ-PPT, p.944](attachment/XY-QWZ-PPT.pdf#page=944)
 
 <u>例题</u>: 合同资格的年龄类与工龄类 @[[#Asgn. (5) 应用题 2#（1）等价类划分:|应用题 2（1）]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:0f3f06e3ce431b69 -->
+> __*Back to*__... <!-- omn@backlinks:v2:c071c47006a76f8e -->
 >
 > - **See also**(UD):
->     - @[[#黑盒测试的边界值分析:]]
+>     - @[[#知识点索引:]]
 >     - @[[#提纲对应:]]
 
 ###### 黑盒测试的边界值分析:
 
 > **Ref**: @[XY-QWZ-PPT, p.948-954](attachment/XY-QWZ-PPT.pdf#page=948)
 
-*取值方法*：先写出边界是否包含，再按输入的最小步长取值。课件把端点叫**上点**，区间内部的代表叫**内点**。**离点**紧邻上点，在闭端取区间外一侧，在开端取区间内一侧。用例须给出预期结果。
+测试用例的取值范围常在一个数轴上表示，规定一个 *步长* （两个取值间的最小距离）和 *区间*（测试用例的合法范围），根据区间的类型不同，设计测试用例的规则也不同：
 
-*题设应用（合同资格）*：测试年龄边界时，固定工龄 19，让年龄决定结果。测试工龄边界时，固定年龄 49，让工龄决定结果。两个资格条件同时成立的用例可再检查“或”的含义。@[[#黑盒测试的等价类划分:]]
+- **单侧边界**: 只规定合法输入的最小/最大值
+- **区间范围**：规定一个合法输入区间
 
-| 工龄 $y$ | 年龄 $a$ | 预期输出 | 覆盖类 |
-| ---: | ---: | --- | --- |
-| 19 | 49 | 不符合条件 | W2、A2 |
-| 19 | 50、51、59（各一次） | 已签订合同 | W2、A1 |
-| 19 | 60、61（各一次） | 不符合条件 | W2、A3 |
-| 20、21（各一次） | 49 | 已签订合同 | W1、A2 |
-| 20 | 60 | 已签订合同 | W1、A3 |
-| 20 | 55 | 已签订合同 | W1、A1 |
+*单侧边界*: 
+
+根据区间开闭选择测试用例：
+
+- *开区间*：选择**边界点**、边界点**加一个步长**的点和边界点**减一个步长**的点
+  > e.g. @[XY-QWZ-PPT, p.949](attachment/XY-QWZ-PPT.pdf#page=949)
+- *闭区间*：选择**边界点**、向边界点范围**内移动一个步长**的点
+  > e.g. @[XY-QWZ-PPT, p.950](attachment/XY-QWZ-PPT.pdf#page=950)
+
+*区间范围*: @[XY-QWZ-PPT, p.951](attachment/XY-QWZ-PPT.pdf#page=951)
+
+规定如下概念
+
+- **上点**: 数轴上的端点
+- **内点**: 一个区间内部的点
+- **离点**: 紧邻上点的点，根据区间开闭决定
+	- 在**闭端**取**区间外一侧**
+	- 在**开端**取**区间内一侧**
+
+然后测试用例设计为：
+
+- 取**两端的上点**
+- 取**两端的离点**
+- 随便取一个**内点**
+
+<u>示例</u>:
+
+> **To**: 
+> 
+> - @[XY-QWZ-PPT, p.952](attachment/XY-QWZ-PPT.pdf#page=952)
+> - @[XY-QWZ-PPT, p.953](attachment/XY-QWZ-PPT.pdf#page=953)
+> - @[XY-QWZ-PPT, p.954](attachment/XY-QWZ-PPT.pdf#page=954)
 
 <u>例题</u>: 合同资格的边界及预期输出 @[[#Asgn. (5) 应用题 2#（2）测试用例:|应用题 2（2）]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:c071c47006a76f8e -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#知识点索引:]]
+>     - @[[#提纲对应:]]
 
 ### 软件测试策略
 
@@ -1834,6 +2098,12 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 	- $\alpha$ 测试 @[XY-QWZ-PPT, p.1000](attachment/XY-QWZ-PPT.pdf#page=1000) 
 	- $\beta$ 测试
 
+*基本步骤*：
+
+> **摘录**(图像): @[XY-QWZ-PPT, p.965](attachment/XY-QWZ-PPT.pdf#page=965)
+
+<img src="attachment/067ec3219e612af499612813cc1f2705.png" width="532" alt="">
+
 ###### V 模型与测试级别:
 
 > **摘录**(图像): @[XY-QWZ-PPT, p.958-959](attachment/XY-QWZ-PPT.pdf#page=958)
@@ -1845,12 +2115,13 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 *测试策略*：在资源约束下确定目标、级别、用例、环境和进度。准备阶段评审用例，执行阶段记录结果与问题，返工后安排复测和回归。@[XY-QWZ-PPT, p.957](attachment/XY-QWZ-PPT.pdf#page=957) @[XY-QWZ-PPT, p.964-965](attachment/XY-QWZ-PPT.pdf#page=964)
 
-> __*Back to*__... <!-- omn@backlinks:v2:b4c78b21a9c14ad4 -->
+> __*Back to*__... <!-- omn@backlinks:v2:bcd798d9d4ef1518 -->
 >
 > - **See also**(UD):
 >     - @[[#知识点索引:]]
 >     - @[[#提纲对应:]]
 >     - @[[#软件实现的过程:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 ###### 单元测试与驱动、桩:
 
@@ -2024,6 +2295,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 		- 软件详细设计(活动) @[[#详细设计基础]]
 			- **过程** @[[#详细设计的过程:]]
 				1. 用例设计 @[[#用例设计]]
+					- **设计类** @[[#分析类精化为设计类:]]
 				2. 类设计 @[[#类设计]]
 				3. 数据设计 @[[#数据设计]]
 				4. 子系统设计 @[[#子系统设计]]
@@ -2031,28 +2303,79 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 	4. **[[#软件设计的输出和评审]]**
 5. **[[软工-不考的章#第五章 软件实现|编码实现]]**
 6. **[[#第六章 软件测试|软件测试]]**
-	- 软件质量
-	- 软件测试
-		- 任务 @[XY-QWZ-PPT, p.887](attachment/XY-QWZ-PPT.pdf#page=887)
-		- 目的 @[XY-QWZ-PPT, p.889](attachment/XY-QWZ-PPT.pdf#page=889)
-		- 步骤 @[XY-QWZ-PPT, p.891](attachment/XY-QWZ-PPT.pdf#page=891)
-	- 软件质量保障  @[[#软件缺陷与质量保证:]]  
-	  SQA
-	- 测试用例 @[[#测试用例与预期结果:]]
-	- 程序流程图 @[[#程序流程图:]]
-	- 控制流图
-	- 白盒测试 @[[#白盒测试]]
-	- 黑盒测试 @[[#黑盒测试]]
-	- 灰盒测试
-	- V 模型 @[[#V 模型与测试级别:]]
-	- 测试级别 @[[#V 模型与测试级别:]]
-	- <u>测试策略</u>
-		- 单元测试
-		- 集成测试
-		- 冒烟测试
-		- 系统测试
-		- 验收测试
-		- 回归测试
+	- **软件测试基础**
+		- **软件测试**(概念)
+			- 定义 @[XY-QWZ-PPT, p.880](attachment/XY-QWZ-PPT.pdf#page=880) @[XY-QWZ-PPT, p.897](attachment/XY-QWZ-PPT.pdf#page=897)
+			- 原理 @[XY-QWZ-PPT, p.883](attachment/XY-QWZ-PPT.pdf#page=883)
+			- 任务 @[XY-QWZ-PPT, p.887](attachment/XY-QWZ-PPT.pdf#page=887)
+			- 目的 @[XY-QWZ-PPT, p.889](attachment/XY-QWZ-PPT.pdf#page=889) @[XY-QWZ-PPT, p.903](attachment/XY-QWZ-PPT.pdf#page=903)
+			- 原则 @[XY-QWZ-PPT, p.904](attachment/XY-QWZ-PPT.pdf#page=904)
+			- 步骤 @[XY-QWZ-PPT, p.891](attachment/XY-QWZ-PPT.pdf#page=891)
+				1. 明确待测试对象
+				2. 设计测试用例
+				3. 运行代码和测试用例
+				4. 分析运行结果
+		- **软件质量** @[[#软件质量的要素:]] @[XY-QWZ-PPT, p.876](attachment/XY-QWZ-PPT.pdf#page=876)
+		- **软件质量保障**  @[[#软件缺陷与质量保证:]]
+		  SQA
+		- **测试用例** @[XY-QWZ-PPT, p.885](attachment/XY-QWZ-PPT.pdf#page=885)
+			- 输入数据
+			- 前置条件
+			- 执行步骤
+			- 预期输出
+		- 软件缺陷 @[XY-QWZ-PPT, p.898](attachment/XY-QWZ-PPT.pdf#page=898)
+		- 验证 @[XY-QWZ-PPT, p.899](attachment/XY-QWZ-PPT.pdf#page=899)
+		- 确认 @[XY-QWZ-PPT, p.899](attachment/XY-QWZ-PPT.pdf#page=899)
+		- 软件调试 @[XY-QWZ-PPT, p.901](attachment/XY-QWZ-PPT.pdf#page=901)
+		- <u>主要测试方法</u>: @[XY-QWZ-PPT, p.905](attachment/XY-QWZ-PPT.pdf#page=905)
+			- 白盒测试(概念) @[XY-QWZ-PPT, p.907-908](attachment/XY-QWZ-PPT.pdf#page=907) @[[#白盒测试]]  
+			  结构测试  
+			  逻辑驱动测试
+			- 黑盒测试(概念) @[XY-QWZ-PPT, p.933](attachment/XY-QWZ-PPT.pdf#page=933) @[[#黑盒测试]]
+			- 灰盒测试
+	- **[[#白盒测试]]**
+		- 逻辑覆盖 @[[#逻辑覆盖概念区分:]]
+			- **语句覆盖** @[XY-QWZ-PPT, p.916](attachment/XY-QWZ-PPT.pdf#page=916)
+			- **分支覆盖** @[XY-QWZ-PPT, p.918](attachment/XY-QWZ-PPT.pdf#page=918)  
+			  判定覆盖
+			- **条件覆盖** @[XY-QWZ-PPT, p.919](attachment/XY-QWZ-PPT.pdf#page=919)
+			- **条件组合覆盖** @[XY-QWZ-PPT, p.920](attachment/XY-QWZ-PPT.pdf#page=920)
+		- 控制流图覆盖测试
+			- 控制流图覆盖测试(概念) @[XY-QWZ-PPT, p.922](attachment/XY-QWZ-PPT.pdf#page=922)
+			- 单条件嵌套 @[XY-QWZ-PPT, p.923](attachment/XY-QWZ-PPT.pdf#page=923)
+			- 节点覆盖 @[XY-QWZ-PPT, p.924](attachment/XY-QWZ-PPT.pdf#page=924)
+			- 边覆盖 @[XY-QWZ-PPT, p.924](attachment/XY-QWZ-PPT.pdf#page=924)
+			- 路径覆盖测试 @[XY-QWZ-PPT, p.925](attachment/XY-QWZ-PPT.pdf#page=925)
+			- **基本路径测试** @[[#基本路径测试]] @[XY-QWZ-PPT, p.926](attachment/XY-QWZ-PPT.pdf#page=926)
+			- **环路复杂度** $V(G)=E-N+2$ @[XY-QWZ-PPT, p.927](attachment/XY-QWZ-PPT.pdf#page=927)  
+			  环形复杂度
+			- 独立路径 @[XY-QWZ-PPT, p.927](attachment/XY-QWZ-PPT.pdf#page=927)
+	- **[[#黑盒测试]]**
+		- **等价类划分** @[[#黑盒测试的等价类划分:]]
+		- **边界值分析** @[[#黑盒测试的边界值分析:]]
+	- **测试策略**
+		- 测试策略(概念) @[XY-QWZ-PPT, p.957](attachment/XY-QWZ-PPT.pdf#page=957)
+			- 基本步骤 @[XY-QWZ-PPT, p.965](attachment/XY-QWZ-PPT.pdf#page=965)
+		- **V 模型** @[[#V 模型与测试级别:]]
+		- <u>测试种类</u>
+			- 回归测试 @[XY-QWZ-PPT, p.960](attachment/XY-QWZ-PPT.pdf#page=960)
+			- 自动化测试 @[XY-QWZ-PPT, p.962](attachment/XY-QWZ-PPT.pdf#page=962)
+			- 单元测试 @[XY-QWZ-PPT, p.967](attachment/XY-QWZ-PPT.pdf#page=967)
+			- 集成测试 @[XY-QWZ-PPT, p.978](attachment/XY-QWZ-PPT.pdf#page=978)
+				- 驱动
+				- 桩
+			- 冒烟测试 @[XY-QWZ-PPT, p.985](attachment/XY-QWZ-PPT.pdf#page=985)
+			- 系统测试 @[XY-QWZ-PPT, p.987](attachment/XY-QWZ-PPT.pdf#page=987) @[XY-QWZ-PPT, p.989](attachment/XY-QWZ-PPT.pdf#page=989)
+				- 压力测试 @[XY-QWZ-PPT, p.992](attachment/XY-QWZ-PPT.pdf#page=992)
+				- 性能测试 @[XY-QWZ-PPT, p.991](attachment/XY-QWZ-PPT.pdf#page=991)
+				- 功能测试 @[XY-QWZ-PPT, p.990](attachment/XY-QWZ-PPT.pdf#page=990)
+				- 恢复测试 @[XY-QWZ-PPT, p.993](attachment/XY-QWZ-PPT.pdf#page=993)
+				- 安全测试 @[XY-QWZ-PPT, p.994](attachment/XY-QWZ-PPT.pdf#page=994)
+				- ...
+			- 验收测试 @[XY-QWZ-PPT, p.995](attachment/XY-QWZ-PPT.pdf#page=995)
+				- $\alpha$ 测试 @[XY-QWZ-PPT, p.1000](attachment/XY-QWZ-PPT.pdf#page=1000)
+				- $\beta$ 测试 @[XY-QWZ-PPT, p.1001](attachment/XY-QWZ-PPT.pdf#page=1001)
+		- 测试级别 @[[#V 模型与测试级别:]]
 
 ###### 提纲对应:
 
@@ -2070,23 +2393,23 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 1. **[[#第一章 软件工程概述|软件工程概述]]**
 	- **软件**
-		- *概念*：@[[#软件的构成:]] @[[#T1-13:|T1-13 程序与软件]]
+		- *概念*：@[[#软件的构成:]]
 		- *特点*：@[[#软件的本质和特点]] @[[#T1-22:]] 
 	- **软件危机**
 		- *概念与表现*：@[[#软件危机:]]
 		- *产生原因*：@[[#软件危机:]]
 	- **软件工程**
 		- *概念*：@[[#软件工程的认识:]]
-		- *构成要素*：@[[#软件工程的三要素:]] @[[#T2-8:]]
+		- *构成要素*：@[[#软件工程的三要素:]]
 		- *目标*：在成本、进度等约束下满足用户要求，保证软件质量。@[[#T2-9:]]
-		- *原则*：@[[#软件工程的原则:]] @[[#T2-10:]]
+		- *原则*：@[[#软件工程的原则:]]
 	- **开源软件**(补充)
 		- *概念*：**源代码可自由获取和传播**，**开源许可证**规定使用、修改和传播的权利。相关 @[[#群体化软件开发:]] @[XY-QWZ-PPT, p.107](attachment/XY-QWZ-PPT.pdf#page=107)
 		- *应用*：操作系统 Linux、数据库 MySQL、开发工具 Eclipse 等。可复用现有开源软件来实现子系统或构件 @[XY-QWZ-PPT, p.108](attachment/XY-QWZ-PPT.pdf#page=108) @[XY-QWZ-PPT, p.674](attachment/XY-QWZ-PPT.pdf#page=674)
 	- **软件创作与软件生产**：创作靠经验和技能创新，生产靠分工、计划、规范和评审保证交付。软件开发兼有两者。@[XY-QWZ-PPT, p.166](attachment/XY-QWZ-PPT.pdf#page=166) @[XY-QWZ-PPT, p.264](attachment/XY-QWZ-PPT.pdf#page=264) @[XY-QWZ-PPT, p.838](attachment/XY-QWZ-PPT.pdf#page=838)
 2. **[[#第二章 软件过程|软件过程]]**
-	- **软件生命周期** @[[#软件开发的全过程:]] @[[#T3-1:]]
-	- **软件过程**：开发、维护软件及管理项目的一系列有序活动。@[[#软件开发的全过程:]] @[[#T3-1:]]
+	- **软件生命周期** @[[#软件开发的全过程:]]
+	- **软件过程**：开发、维护软件及管理项目的一系列有序活动。@[[#软件开发的全过程:]]
 	- **软件过程模型**：规定活动、输入输出及活动间的逻辑关系。@[[#T3-1:]] @[[#T3-3:]] @[XY-QWZ-PPT, p.199](attachment/XY-QWZ-PPT.pdf#page=199)
 	- <u>常见过程模型的优缺点与选用</u>：@[[#传统软件过程模型对比与选用:]] @[[#Q1:]]
 		- **瀑布**：阶段和交付物明确，便于管理。难适应需求变化，较晚才能得到可运行的软件。@[[#瀑布模型的软件过程:]] @[XY-QWZ-PPT, p.212-213](attachment/XY-QWZ-PPT.pdf#page=212)
@@ -2097,64 +2420,64 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 	- **敏捷开发方法**
 		- *价值观与准则*：人和交互、可运行软件、客户合作、响应变化。@[[#敏捷方法:]]
 		- *实践*：极限编程、测试驱动开发、Scrum。@[[#敏捷方法:]]
-		- *与重型开发的区别* @[[#重型开发与敏捷开发的对比:]] @[[#T3-8:]]
+		- *与重型开发的区别* @[[#重型开发与敏捷开发的对比:]]
 3. **[[#第三章 需求分析|需求分析]]**
-	- **需求分析的概念**：明确系统须具备的功能、性能和运行环境，精化初步需求，建立模型并消除需求缺陷。@[[#分析软件需求的任务:]] @[[#T6-3:]]
+	- **需求分析的概念** @[[#需求工程]]
 	- **需求分析的过程**：获取、分析、文档化、确认和验证四项活动，需求管理贯穿全程。@[[#需求工程的一般过程:]]  
-		1. **[[#获取软件需求|需求获取]]**：识别利益相关方，导出或构思初步需求。@[[#识别软件的利益相关方:]] @[[#获取需求的过程:]] @[XY-QWZ-PPT, p.356](attachment/XY-QWZ-PPT.pdf#page=356)
-		2. **[[#分析软件需求|分析需求]]**(需求提炼)：确定优先级，精化需求并建模，查找遗漏和冲突 @[[#分析软件需求的任务:]] @[[#软件需求优先级:]] @[[#分析需求的过程:]]
-		3. **文档化需求**(需求描述)：把模型、功能性及非功能性需求写入需求规格说明书（SRS）。@[[#需求工程的输出制品:]] @[[#T6-13:]] @[XY-QWZ-PPT, p.344](attachment/XY-QWZ-PPT.pdf#page=344)
-		4. **[[#需求工程的输出和评审|需求验证]]**：通过评审、原型等确认需求符合用户意图，验证文档和模型是否准确、一致、完整。@[[#需求的确认与验证:]] @[[#T4-25:]] @[XY-QWZ-PPT, p.531-533](attachment/XY-QWZ-PPT.pdf#page=531)
-	- **面向对象的需求分析**：划定边界、建立用例模型，分析交互，导出分析类，汇总模型并评审。@[[#面对对象的需求分析步骤]] @[[#UML 多视点建模及图表分类]] @[[#分析需求的过程:]] @[[#软件需求三大模型]]
+		1. **[[#获取软件需求|需求获取]]**：识别利益相关方，导出或构思初步需求 @[[#获取需求的过程:]]
+			- @[[#识别软件的利益相关方:]]
+			- @[[#软件需求的类别:]]
+		2. **[[#分析软件需求|分析需求]]**(需求提炼)：确定优先级，精化需求并建模，查找遗漏和冲突
+			- @[[#分析软件需求的任务:]]
+			- @[[#分析需求的过程:]]
+			- @[[#软件需求优先级:]]
+		3. **文档化需求**(需求描述)：把模型、功能性及非功能性需求写入需求规格说明书 @[[#需求工程的输出制品:]] @[XY-QWZ-PPT, p.344](attachment/XY-QWZ-PPT.pdf#page=344) #Pending 
+		4. **[[#需求工程的输出和评审|需求验证]]**：通过评审、原型等确认需求符合用户意图，验证文档和模型是否准确、一致、完整。@[[#需求的确认与验证:]] @[XY-QWZ-PPT, p.531-533](attachment/XY-QWZ-PPT.pdf#page=531) #Pending 
+	- **面向对象的需求分析**：其实本来教的就是面对对象的需求分析，这里主要强调其中运用的面对对象的方法:
 		- *用例模型*（功能视角）
-			- **用例图**：找执行者和目标，画系统边界、用例、关联，区分包含、扩展和泛化。@[[#UML 用例图:]] @[[#P(3)-1:]] @[[#Q2-1:]]
+			- **用例图**: [[#获取软件需求]]阶段的输出之一，后续需求分析的基础 @[[#UML 用例图:]]
 		- *结构模型*（领域概念及关系）
-			- **识别分析类**：从用例和交互图中的对象找边界类、控制类、实体类。@[[#用例的交互模型 - 对象类:]] @[XY-QWZ-PPT, p.490-496](attachment/XY-QWZ-PPT.pdf#page=490) @[XY-QWZ-PPT, p.508-512](attachment/XY-QWZ-PPT.pdf#page=508)
-			- **由需求画分析类图**：由接收的消息定职责、由需保存的信息定属性、由对象交互定类间关系，再汇总成图。@[[#分析和建立分析类模型:]] [[#Q3-1:]]
-		- *行为模型*（对象交互、状态变化及活动流程）@[[#UML 多视点建模及图表分类:]] @[XY-QWZ-PPT, p.442-443](attachment/XY-QWZ-PPT.pdf#page=442) @(MISSING:`SWE_Combo_PPT.pdf`)
-			- **交互图**：顺序图按时间组织消息，通信图突出对象间的连接。先找参与对象，再定消息、参数和次序。@[[#用例的交互模型 - 消息传递:]] @[[#用例的交互模型 - 交互图绘制:]] @[XY-QWZ-PPT, p.445](attachment/XY-QWZ-PPT.pdf#page=445) @[XY-QWZ-PPT, p.489](attachment/XY-QWZ-PPT.pdf#page=489)
-			- **顺序图**（时序图）：从左到右排执行者、边界、控制和实体对象，沿生命线自上而下画调用和返回。@[[#UML 时序图:]] @[XY-QWZ-PPT, p.446-451](attachment/XY-QWZ-PPT.pdf#page=446) @[[#T6-17:]] @[[#Q3-2:]]
-			- **状态图**：选状态变化明显的对象，按事件、条件和动作连出状态迁移。@[[#分析和建立状态模型(绘制状态图):]] @[[#UML 状态图:]]
-			- **活动图**：从开始结点到结束结点，用控制流连接活动。@[[#UML 活动图:]] @[[#P(3)-3:]]
-				- *泳道划分*：按负责的对象或线程分道，把活动放到执行者所在泳道，再按流程跨道连线。@[[#UML 活动图:]] @[[#Q2-2:]]
-				- *分支及汇合*（Decision / Merge）：菱形。分支条件互斥且完备，只走一条，汇合处无需等待其他路径。@[[#UML 活动图:]] @[XY-QWZ-PPT, p.710](attachment/XY-QWZ-PPT.pdf#page=710) @(MISSING:`SWE_Combo_PPT.pdf`)
-				- *分叉及合并*（Fork / Join）：粗条。分叉后并行执行，合并处等待各路完成再继续。合编课件称菱形出口为“合并”、并行同步为“汇合”，按图符区分。@[[#UML 活动图:]] @[XY-QWZ-PPT, p.710](attachment/XY-QWZ-PPT.pdf#page=710)
+			- **识别分析类**: 建立分析类图的前置 @[[#用例的交互模型 - 对象类:]]
+			- **分析类图** @[[#分析和建立分析类模型:]] 
+		- *行为模型*（对象交互、状态变化及活动流程）
+			- **时序图** @[[#用例的交互模型 - 消息传递]]
+			- **状态图** @[[#分析和建立状态模型(绘制状态图):]]
+			- **活动图**: (其实课件里是到[[#详细设计]]才用到，用来描述类的方法的实现) @[[#UML 活动图:]]
 4. **[[#第四章 软件设计|软件设计]]**
-	- **系统设计的两个层次**：体系结构设计（概要设计）定全局结构和接口，详细设计细化到可编码 @[[#软件设计的一般过程:]]
-	- **软件设计的基本原则**：@[[#软件设计的基本原则:]] @[[#模块的内聚度与耦合度:]] @[[#T7-7:]]
+	- **系统设计的两个层次**：*体系结构设计* 和 *详细设计* @[[#软件设计的一般过程:]]
+	- **软件设计的基本原则**：@[[#软件设计的基本原则:]]
 	1. **[[#概要设计]]**
-		- *风格与选用*：按业务组织、数据流向、交互方式和质量要求选。@[[#体系结构风格对比选用]]
+		- *过程* @[[#体系结构设计一般过程:]]
+		- *任务*：划分子系统、构件和关键类的职责，确定协作关系和物理部署。@[XY-QWZ-PPT, p.660](attachment/XY-QWZ-PPT.pdf#page=660)
+		- *目标*：满足软件需求，兼顾可扩展性、可伸缩性和可维护性。@[XY-QWZ-PPT, p.662](attachment/XY-QWZ-PPT.pdf#page=662)
+		- *要求*：正确性、充分性、优化性、简单性 @[[#软件设计的质量要求:]] @[[#软件体系结构设计评审和输出:]] @[XY-QWZ-PPT, p.661](attachment/XY-QWZ-PPT.pdf#page=661) @[XY-QWZ-PPT, p.664](attachment/XY-QWZ-PPT.pdf#page=664) @[XY-QWZ-PPT, p.690](attachment/XY-QWZ-PPT.pdf#page=690)
+		- *原则*：高层抽象和组织、模块化、信息隐藏、软件重用、多视点分离。@[XY-QWZ-PPT, p.666](attachment/XY-QWZ-PPT.pdf#page=666)
+		- *风格与选用*：@[[#体系结构风格对比选用]]
 			- **分层**：分开表示、业务与数据访问。@[[#分层体系结构:]]
 			- **管道与过滤器**：数据经一系列相对独立的加工步骤。@[[#管道与过滤器:]]
 			- **MVC**：分离模型、视图和控制器，支持同一模型的多种表示。@[[#MVC 体系结构:]]
 			- **SOA**：服务提供者发布服务，使用者查找并调用服务。@[[#SOA 与服务注册:]]
 			- **消息总线**：构件经总线交换消息，减少相互依赖。@[[#消息总线:]]
-		- *任务*：划分子系统、构件和关键类的职责，确定协作关系和物理部署。@[XY-QWZ-PPT, p.660](attachment/XY-QWZ-PPT.pdf#page=660)
-		- *目标*：满足软件需求，兼顾可扩展性、可伸缩性和可维护性。@[XY-QWZ-PPT, p.660](attachment/XY-QWZ-PPT.pdf#page=660)
-		- *要求*：满足功能、质量及开发约束，给详细设计提供接口与行为约束。评审时检查满足性、优化性、可扩展性、可追踪性和详尽程度。@[[#软件设计的质量要求:]] @[[#软件体系结构设计评审和输出:]] @[XY-QWZ-PPT, p.661](attachment/XY-QWZ-PPT.pdf#page=661) @[XY-QWZ-PPT, p.664](attachment/XY-QWZ-PPT.pdf#page=664) @[XY-QWZ-PPT, p.690](attachment/XY-QWZ-PPT.pdf#page=690)
-		- *原则*：高层抽象和组织、模块化、信息隐藏、软件重用、多视点分离。@[XY-QWZ-PPT, p.666](attachment/XY-QWZ-PPT.pdf#page=666)
 	2. **[[#详细设计]]**
-		- *体系结构设计*：初步设计 → 重用软件资产 → 精化体系结构 → 设计部署模型 → 整合、文档化和评审。@[[#体系结构设计一般过程:]] @[[#软件体系结构设计评审和输出:]] @[XY-QWZ-PPT, p.690-691](attachment/XY-QWZ-PPT.pdf#page=690)
-		- *详细设计*：以下四项活动可反复迭代，最后整合、文档化和评审。@[[#详细设计的过程:]] @[[#详细设计的任务与产物:]] @[[#详细设计的整合与评审:]]
-			1. **用例设计**：把分析类精化为设计类，用交互图表达用例实现方案。@[[#分析类精化为设计类:]] @[XY-QWZ-PPT, p.726-731](attachment/XY-QWZ-PPT.pdf#page=726)
+		- *详细设计的过程*：大概率主要是考**名字和顺序**再加上点笼统的内容 @[[#详细设计的过程:]]
+			1. **用例设计**：把分析类精化为设计类，用交互图(通信图或时序图)表达用例实现方案。@[[#分析类精化为设计类:]] @[XY-QWZ-PPT, p.726-731](attachment/XY-QWZ-PPT.pdf#page=726)
 			2. **类设计**：确定可见范围、类间关系、属性、方法及实现算法。@[[#类的设计原则:]] @[[#设计类的属性与方法:]]
 			3. **数据设计**：把需长期保存的对象映射到存储结构，设计访问操作。@[[#持久数据与访问操作:]] @[XY-QWZ-PPT, p.787](attachment/XY-QWZ-PPT.pdf#page=787)
 			4. **子系统与构件设计**：依据接口分配内部职责，核对协作能否完成服务。@[[#子系统与构件的内部设计:]] @[XY-QWZ-PPT, p.800-803](attachment/XY-QWZ-PPT.pdf#page=800)
-	- <u>系统设计的四个方面</u>：
-		1. **体系结构设计**：定构件、连接件和约束，明确职责分配、协作及部署。@[[#体系结构的三要素:]] @[[#精化软件体系结构 - 确定设计元素:]] @[XY-QWZ-PPT, p.603-604](attachment/XY-QWZ-PPT.pdf#page=603) @[XY-QWZ-PPT, p.686](attachment/XY-QWZ-PPT.pdf#page=686)
+	- <u>系统设计的四个方面</u>：(课件版本对不上，没有这样的表述，下面是AI胡乱找的）
+		1. **体系结构设计**：定构件、连接件和约束，明确职责分配、协作及部署。@[[#体系结构的三要素:]] @[[#精化软件体系结构]] @[XY-QWZ-PPT, p.603-604](attachment/XY-QWZ-PPT.pdf#page=603) @[XY-QWZ-PPT, p.686](attachment/XY-QWZ-PPT.pdf#page=686)
 		2. **数据设计**：确定持久数据、存储方式、表与键的映射及增删改查操作。@[[#持久数据与访问操作:]]
 		3. **接口设计**
-			- *构件及外部系统接口*：明确供给接口、需求接口和端口，约定操作的参数、返回值和前后条件。@[[#精化软件体系结构 - 确定设计元素:]] @[[#设计类的属性与方法:]] @[XY-QWZ-PPT, p.610](attachment/XY-QWZ-PPT.pdf#page=610) @[XY-QWZ-PPT, p.682](attachment/XY-QWZ-PPT.pdf#page=682)
+			- *构件及外部系统接口*：明确供给接口、需求接口和端口，约定操作的参数、返回值和前后条件。@[[#精化软件体系结构]] @[[#设计类的属性与方法:]] @[XY-QWZ-PPT, p.610](attachment/XY-QWZ-PPT.pdf#page=610) @[XY-QWZ-PPT, p.682](attachment/XY-QWZ-PPT.pdf#page=682)
 			- *用户界面*：明确用户如何操作系统、系统如何反馈，保持交互一致。@[[#软件设计的一般过程:]] @(MISSING:`SWE_Combo_PPT.pdf`)
 		4. **构件设计**：分解内部子构件和类，设计协作、数据与算法，实现对外接口规定的服务。@[[#子系统与构件的内部设计:]] @[XY-QWZ-PPT, p.800-803](attachment/XY-QWZ-PPT.pdf#page=800)
 	- <u>UML 作图</u>：@[[#详细设计的 UML 选图:]]
-		- **包图**：归组相关元素，画包的嵌套与依赖，依赖箭头指向被依赖的包。@[[#UML 包图]]
-		- **类图**：分栏写类名、属性、方法，标可见性和类型。区分关联、聚合、组合、依赖、实现和泛化，标关联端的多重性。@[[#UML 类图 - 类的画法:]] @[[#UML 类图 - 关系的画法:]] @[[#设计类的关系与多重性:]] @[XY-QWZ-PPT, p.453-457](attachment/XY-QWZ-PPT.pdf#page=453) @[[#P(4)-1:]]
-		- **顺序图**：把分析对象替换为设计对象，补全生命线、调用、返回及循环。@[[#用例实现的顺序图:]] @[XY-QWZ-PPT, p.732-733](attachment/XY-QWZ-PPT.pdf#page=732) @[[#P(4)-2:]]
-		- *用例图、顺序图与类图的一致性*：用例流程能在顺序图中走通，消息在接收类中有对应操作，调用关系有相应的类间关系支持。@[[#用例、顺序图与设计类图的一致性:]] @[[#P(4)-3:]]
-6. **[[#第六章 软件测试|软件测试]]**
+		- **包图** @[[#UML 包图]]
+		- **类图** @[[#UML 类图 - 类的画法:]] @[[#UML 类图 - 关系的画法:]] @[[#设计类的关系与多重性:]]
+		- **顺序图** @[[#用例实现的顺序图:]] @[XY-QWZ-PPT, p.732-733](attachment/XY-QWZ-PPT.pdf#page=732)
+5. **[[#第六章 软件测试|软件测试]]**
 	- **软件质量**
-		- *概念*：软件满足给定需求的程度。@[[#软件质量的要素:]]
+		- *概念*：软件满足给定需求的程度 @[[#软件质量的要素:]]
 		- *三个关键点*：满足明示的功能和性能要求，遵循规定的开发标准，符合易用性、可维护性等专业上的隐含要求。@[[#软件缺陷与质量保证:]]
 	- **测试策略与 V 模型**：左侧开发阶段的产物给右侧相应级别的测试提供依据。@[[#V 模型与测试级别:]]
 		- *详细设计 ↔ 单元测试*：检查模块接口、局部数据结构、路径、错误处理和边界。驱动模拟调用者，桩模拟被调用者。@[[#单元测试与驱动、桩:]]
@@ -2169,19 +2492,19 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 		- *调试与测试*：测试发现缺陷，调试查明原因、定位和修复缺陷。@[[#验证、确认与调试:]]
 		- *测试用例*：输入数据、前置条件、测试步骤、预期结果。@[[#测试用例与预期结果:]] @[XY-QWZ-PPT, p.885](attachment/XY-QWZ-PPT.pdf#page=885)
 	- **白盒测试**：依据程序内部逻辑选用例，按覆盖要求核对执行情况。@[[#黑盒、白盒与灰盒测试:]] @[XY-QWZ-PPT, p.907-910](attachment/XY-QWZ-PPT.pdf#page=907)
-		- *语句覆盖*：每条可执行语句至少执行一次。@[[#白盒测试的逻辑覆盖:]] @[[#Asgn. (5) 应用题 1#（2）语句覆盖:]]
-		- *分支覆盖*（判定覆盖）：每个判定的真、假分支都走到。@[[#白盒测试的逻辑覆盖:]] @[XY-QWZ-PPT, p.918](attachment/XY-QWZ-PPT.pdf#page=918) @[[#Asgn. (5) 应用题 1#（3）分支覆盖:]]
-		- *条件覆盖*：每个判定中的每个基本条件都取过真、假。@[[#白盒测试的逻辑覆盖:]] @[XY-QWZ-PPT, p.919](attachment/XY-QWZ-PPT.pdf#page=919) @[[#Asgn. (5) 应用题 1#（4）条件覆盖:]]
+		- *语句覆盖*：每条可执行语句至少执行一次。@[[#白盒测试的逻辑覆盖:]]
+		- *分支覆盖*（判定覆盖）：每个判定的真、假分支都走到。@[[#白盒测试的逻辑覆盖:]] @[XY-QWZ-PPT, p.918](attachment/XY-QWZ-PPT.pdf#page=918)
+		- *条件覆盖*：每个判定中的每个基本条件都取过真、假。@[[#白盒测试的逻辑覆盖:]] @[XY-QWZ-PPT, p.919](attachment/XY-QWZ-PPT.pdf#page=919)
 		- *条件组合覆盖*：同一判定内所有可行的基本条件取值组合都至少出现一次。@[[#白盒测试的逻辑覆盖:]] @[XY-QWZ-PPT, p.920](attachment/XY-QWZ-PPT.pdf#page=920)
-		- *路径覆盖*：走遍所有可行的执行路径。@[[#路径覆盖与基本路径测试:]] @[XY-QWZ-PPT, p.925](attachment/XY-QWZ-PPT.pdf#page=925) @[[#Asgn. (5) 应用题 1#（5）路径覆盖:]]
-		- *基本路径测试*：画控制流图 → 求环路复杂度 → 列独立路径 → 反推输入和预期结果。@[[#程序流程图与控制流图:]] @[[#从基本路径反推测试数据:]] @[XY-QWZ-PPT, p.922-924](attachment/XY-QWZ-PPT.pdf#page=922) @[XY-QWZ-PPT, p.926-931](attachment/XY-QWZ-PPT.pdf#page=926) @[[#Asgn. (5) 应用题 3]]
+		- *路径覆盖*：走遍所有可行的执行路径。@[[#基本路径测试]] @[XY-QWZ-PPT, p.925](attachment/XY-QWZ-PPT.pdf#page=925)
+		- *基本路径测试*：画控制流图 → 求环路复杂度 → 列独立路径 → 反推输入和预期结果。@[[#程序流程图与 CFG]] @[[#从基本路径反推测试数据:]] @[XY-QWZ-PPT, p.922-924](attachment/XY-QWZ-PPT.pdf#page=922) @[XY-QWZ-PPT, p.926-931](attachment/XY-QWZ-PPT.pdf#page=926) @[[#Asgn. (5) 应用题 3]]
 	- **黑盒测试**：按规格从输入、输出和可观察行为选用例。@[[#黑盒、白盒与灰盒测试:]]
-		- *等价类划分*：按规格划分有效等价类与无效等价类，每类选代表值。合同题中的“不符合资格”也是合法输入可能产生的结果。@[[#黑盒测试的等价类划分:]] @[[#Asgn. (5) 应用题 2#（1）等价类划分:]]
+		- *等价类划分*：按规格划分有效等价类与无效等价类，每类选代表值。合同题中的“不符合资格”也是合法输入可能产生的结果。@[[#黑盒测试的等价类划分:]]
 		- *测试用例设计*：列等价类表并编号。每例尽量覆盖多个未测有效类，每个无效用例只覆盖一个未测无效类，写出预期结果。@[[#黑盒测试的等价类划分:]] @[XY-QWZ-PPT, p.943](attachment/XY-QWZ-PPT.pdf#page=943) @[XY-QWZ-PPT, p.944-947](attachment/XY-QWZ-PPT.pdf#page=944)
-		- *边界值分析*：@[[#黑盒测试的边界值分析:]] @[[#Asgn. (5) 应用题 2#（2）测试用例:]]
+		- *边界值分析*：@[[#黑盒测试的边界值分析:]]
 			- **单侧边界**：闭端点取边界及两侧各一步，开端点取边界及向内一步。@[[#黑盒测试的边界值分析:]] @[XY-QWZ-PPT, p.949-950](attachment/XY-QWZ-PPT.pdf#page=949)
 			- **区间边界**：取上点、内点和离点。上点在边界，闭端的离点在外侧，开端的离点在内侧。@[[#黑盒测试的边界值分析:]] @[XY-QWZ-PPT, p.951-954](attachment/XY-QWZ-PPT.pdf#page=951)
-7. **[[软工-不考的章#第五章 软件实现|软件实现]]**
+6. **[[软工-不考的章#第五章 软件实现|软件实现]]**
 	- **概念与工作内容**
 		- *概念*：依据设计模型编程，测试和修正代码，将可执行程序部署到目标计算机。@[[软工-不考的章#软件实现的输入、工作与输出:]]
 		- *主要工作*：编码 → 单元测试 → 发现问题后调试、复测。实现中暴露的设计问题要反馈给设计人员。@[[#软件实现的过程:]] @[[软工-不考的章#软件实现与设计、测试的分工:]] @[XY-QWZ-PPT, p.836](attachment/XY-QWZ-PPT.pdf#page=836)
@@ -2194,7 +2517,7 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 	- **编程习惯**：统一命名与缩进，简化表达式和嵌套，写必要的注释，处理异常，保持代码与设计一致。@[[软工-不考的章#高质量代码的编写原则:]] @[[软工-不考的章#编码风格与注释:]] @(MISSING:`SWE_Combo_PPT.pdf`)
 	- **软件缺陷**：需求遗漏、设计错误和编码错误都可能引入缺陷，触发后可能表现为失效。@[[#软件缺陷与质量保证:]] @[XY-QWZ-PPT, p.898](attachment/XY-QWZ-PPT.pdf#page=898)
 	- **软件调试**：根据失败用例复现问题、查因定位、修改代码，再复测并做回归测试。@[[软工-不考的章#软件实现的输入、工作与输出:]] @[[#验证、确认与调试:]] @[[#回归测试与自动化:]]
-8. **[[软工-不考的章#第八章 软件项目管理|项目管理]]**
+7. **[[软工-不考的章#第八章 软件项目管理|项目管理]]**
 	- **软件项目管理**
 		- *概念*：度量、分析、规划、组织和控制项目，使其按成本、进度和质量要求完成。@[[软工-不考的章#软件项目管理的对象与目标:]] @[XY-QWZ-PPT, p.1018](attachment/XY-QWZ-PPT.pdf#page=1018)
 		- *对象*：过程（怎么做）、人员（谁来做）、产品（交付什么）。@[[软工-不考的章#软件项目管理的对象与目标:]] @[XY-QWZ-PPT, p.1019-1021](attachment/XY-QWZ-PPT.pdf#page=1019)
@@ -2252,6 +2575,8 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
    <img src="attachment/55b29878dcc990755f8e3459223ac730.png" width="619" alt="">
 2. 需求分析的过程 @[[#分析需求的过程]]
    <img src="attachment/13e1f1bcf38b926ab843f5dfd57dff3d.png" width="651" alt="">
+	- 分析和建立软件需求的步骤 @[XY-QWZ-PPT, p.488](attachment/XY-QWZ-PPT.pdf#page=488)
+	  <img src="attachment/030d87eb78ae34ef3e26b9e6f47a5264.png" width="536" alt="">
 
 *额外*：面对对象需求分析的步骤 @[[#面对对象的需求分析步骤:]]
 
@@ -2275,10 +2600,14 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 - 软件测试（V模型）: @[[#V 模型与测试级别:]]
   <img src="attachment/77f6c0764e30ab4a868913827a67cba1.png" width="565" alt="">
+- 软件测试策略基本步骤: @[[#软件测试策略]]
+  <img src="attachment/067ec3219e612af499612813cc1f2705.png" width="532" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:4deacff2f8c06cea -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 ### 各种要素
 
@@ -2310,7 +2639,9 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 *UML 图形按视点分类*：
 
-> **To**: @[XY-QWZ-PPT, p.334](attachment/XY-QWZ-PPT.pdf#page=334)
+> **To**: @[XY-QWZ-PPT, p.334](attachment/XY-QWZ-PPT.pdf#page=334) @[XY-QWZ-PPT, p.442-443](attachment/XY-QWZ-PPT.pdf#page=442) 
+
+链接的课件为各个视点的意义
 
 > **摘录**(图像): [XY-QWZ-PPT, p.336](attachment/XY-QWZ-PPT.pdf#page=336)
 
@@ -2318,18 +2649,33 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 *各个软件过程活动中用到的图*:
 
-- 支持[[#第三章 需求分析|需求工程]]的UML图：
-  > **摘录**(图像): [XY-QWZ-PPT, p.443](attachment/XY-QWZ-PPT.pdf#page=443)
+1. 支持[[#第三章 需求分析|需求工程]]的UML图：
+	1. 支持[[#获取软件需求]]的是 **用例图** @[[#UML 用例图:]]
+	2. 支持[[#分析软件需求]]的UML图：
+		1. 支持分析和建立用例的交互模型的是 **通信图**/**时序图** @[[#UML 时序图:]]
+		2. 支持分析和建立分析类模型的是 **类图** @[[#UML 类图 - 类的画法:]] @[[#UML 类图 - 关系的画法:]]
+		3. 支持分析和建立状态模型的是 **状态图** @[[#UML 状态图:]]
+2. 支持[[#软件设计|软件设计]]的UML图:
+	1. [[#概要设计]]（体系结构设计）主要是以下几种: @[[#体系结构的四种视图:]]
+		1. 逻辑视图用 **包图** 画子系统划分和包间依赖，用 **构件图** 画构件的接口和依赖关系。@[[#UML 包图]] @[[#UML 构件图:]]
+		2. 开发视图用源码的 **包和目录结构** 展示代码如何组织。
+		3. 部署视图用 **部署图** 画运行节点、通信路径和软件工件的部署位置。@[[#UML 部署图:]]
+		4. 运行视图可用 **活动图** 画并发与同步，用 **对象图** 画某一时刻的实例及其连接。@[[#UML 活动图:]] @[[#UML 对象图:]]
+	2. [[#详细设计]]按具体任务选图: @[[#详细设计的 UML 选图:]]
+		1. [[#用例设计]]从需求阶段的 **用例图** 和 **交互图** 出发，画用例实现的 **顺序图**（时序图），再从消息调用导出 **设计类图**。@[[#用例实现的顺序图:]]
+		2. [[#类设计]]用 **类图** 细化属性、方法和类间关系，用 **活动图** 画方法的算法。对象的状态变化复杂时，再画 **状态图**。@[[#设计类的属性与方法:]]
+		3. [[#数据设计]]用 **类图** 画持久数据的结构和关联，用 **活动图** 画数据的增删改查及校验流程。@[[#持久数据与访问操作:]]
+		4. [[#子系统与构件的内部设计:|子系统和构件设计]]用 **交互图**（顺序图或通信图）画内部协作，用 **设计类图** 明确各元素的职责，必要时补 **状态图** 和 **活动图**。
+	3. [[#详细设计评审]]对照 **用例图、顺序图和设计类图**，检查用例流程能否走通、每条调用消息在接收类中是否有对应的方法。@[[#用例、顺序图与设计类图的一致性:]]
+3. [[#软件实现的过程:|软件实现与测试]]沿用需求和设计阶段的图。
+	1. **编码**时按 **设计类图** 写类和方法，按 **顺序图** 落实对象间的调用，按 **活动图** 实现方法内部的逻辑
+	2. 按[[#V 模型与测试级别:|V 模型]]选**测试**依据
+		- **单元测试**可对照 **类图、活动图**
+		- **集成测试**可对照 **构件图** 检查接口
+		- **系统测试**可从 **用例图** 和用例描述提取场景
+		- **验收测试**依据用户需求和验收标准
 
-   <img src="attachment/754d891139af97c8ac61c2db11c92ee5.png" width="589" alt="">
-
-	- **用例图** @[[#UML 用例图:]]
-	- ...
-- 支持软件设计的UML图
-
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
->
-> - **See also**(UD): @[[#提纲对应:]]
+*另见[[#非 UML]]图*。结构化需求分析用 **[[#结构化需求建模和分析 - 数据流图:|数据流图]]** 画数据流动和加工，程序设计用 **[[#程序流程图:|程序流程图]]** 画算法，白盒测试用 **[[#程序流程图与 CFG|控制流图]]**（CFG）分析独立路径。
 
 ##### 用例及行为视点
 
@@ -2376,18 +2722,23 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 - **语义上的关联性与 `<<include>>`**：不要用一个 "管理xxx" 的大用例把 CRUD 用例给 `<<include>>` 了，因为增删改查都是独立的动作，并没有说每次都要先 “管理xxx” 才做
 - 由于我们有 "*前置条件*" 这一概念，很多时候用 `<<include>>` 强调显而易见的动作前提。题目特意表述成“干嘛干嘛前**要**干啥”的时候就要写 `[干啥] ---<<include>>---> [干嘛干嘛]`
   > e.g. “增加”，“删除”等用例前一般假设执行者已经“登录”
-- **箭头方向**别画反
-- `<<generalize>>` 箭头要用空心的
+- 绘图注意事项：
+	- **箭头方向**别画反
+	- `<<include>>` 和 `<<extend>>` 都是虚线加线条箭头
+	- `<<generalize>>` 要用**实线加空心箭头**
 	
 <u>例题</u>:
 
 - **能否用用例图描述非功能需求**（拓展） @[[#T5-7:]]
+- 购物系统（**应用题**，三种关系都用到了） @[[#Q2-1:]]
 - 图书管理系统 (**应用题**) @[[#P(3)-1:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:9eb3325265751706 -->
+> __*Back to*__... <!-- omn@backlinks:v2:6a68d4adac48f2cb -->
 >
 > - **Further reading**: @[[#用例、顺序图与设计类图的一致性:]]
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 ###### UML 时序图:
 
@@ -2434,11 +2785,12 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 - **顺序图和通信图如何描述对象间交互方式**（拓展）@[[#T6-6:]]
 - 确认订单的支付消息（**应用题**） @[[#T6-17:]]
+- 商品信息录入（**应用题**）@[[#Q3-2:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:5791892d19bcfb8e -->
+> __*Back to*__... <!-- omn@backlinks:v2:31c16e87822474c9 -->
 >
 > - **Further reading**: @[[#用例实现的顺序图:]]
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD): @[[#UML 多视点建模及图表分类:]]
 
 ###### UML 状态图:
 
@@ -2462,9 +2814,10 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 <img src="attachment/06eb104b6557eebbfcd0d4156089de83.png" width="676" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:a7ad0540c13d228a -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **Further reading**: @[[#分析和建立状态模型(绘制状态图):]]
+> - **See also**(UD): @[[#UML 多视点建模及图表分类:]]
 
 ###### UML 活动图:
 
@@ -2485,7 +2838,18 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 	- **不写内容的斜正方形**用于单纯给几个活动当一个出口的落脚点
 	  > e.g. 
 	  > <img src="attachment/849bde614080186133e7389b4331a60d.png" width="236" alt="">
+	
+	决策点的分支和汇合要相互对应
 - 用边把这些点连起来，上面写 `[<条件>]` 表示从一个决策点出来在何条件下走这一边
+
+*分叉/合并 与 分支/汇合*:
+
+课件里好像没得，但反正就是这么画的，意义不同
+
+- **分支及汇合**：菱形。分支条件互斥且完备，只走一条，汇合处无需等待其他路径
+- **分叉及合并**：粗条。分叉后并行执行，合并处等待各路完成再继续。合编课件称菱形出口为“合并”、并行同步为“汇合”，按图符区分
+
+  <img src="attachment/291f246aaf3cf365187e6e55dadca038.svg" width="310" alt="">
 
 <u>示例</u>:
 
@@ -2493,16 +2857,28 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 <img src="attachment/32d224698ed789753f32a141217da90d.png" width="650" alt="">
 
+*在详细设计中的使用*：
+
+| 详细设计活动   | 笔记对应小点            | 课件页码              |
+| -------- | ----------------- | ----------------- |
+| 用例设计     | @[[#用例设计]]         | p.722             |
+| 类设计      | @[[#设计类的属性与方法:]]   | p.773、782         |
+| 数据设计     | @[[#持久数据与访问操作:]]   | p.797             |
+| 子系统和构件设计 | @[[#子系统与构件的内部设计:]] | p.800、802、815–816 |
+
 <u>例题</u>:
 
 - 新闻浏览和后台管理的两张活动图 @[[#P(3)-2:]]
 - 学生下载课件的登录分支与泳道 @[[#P(3)-3:]]
 - 停车收费的角色分工和计费分支 @[[#P(3)-4:]]
+- 考试系统（**应用题**）@[[#Q2-2:]]
 
-> __*Back to*__... <!-- omn@backlinks:v2:b326476e7211df5d -->
+> __*Back to*__... <!-- omn@backlinks:v2:574257b131d7e813 -->
 >
 > - **Further reading**: @[[#详细设计的 UML 选图:]]
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 ##### 部署及结构视点
 
@@ -2547,12 +2923,14 @@ T1 会执行两次更新，已满足语句覆盖。T1 和 T4 让两个判定分�
 
 例题在 Further reading 里找
 
-> __*Back to*__... <!-- omn@backlinks:v2:286188cf2c9b8acf -->
+> __*Back to*__... <!-- omn@backlinks:v2:2d951431fa99777a -->
 >
 > - **Further reading**:
 >     - @[[#分析和建立分析类模型:]]
 >     - @[[#UML 类图 - 关系的画法:]]
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 j
 ###### UML 类图 - 关系的画法:
 
@@ -2591,13 +2969,15 @@ j
 
 更多例题见 Further reading
 
-> __*Back to*__... <!-- omn@backlinks:v2:42c994547cb6cd7d -->
+> __*Back to*__... <!-- omn@backlinks:v2:631940e654fcd6af -->
 >
 > - **Prerequite**: @[[#面对对象的核心概念:]]
 > - **Further reading**:
 >     - @[[#分析和建立分析类模型:]]
 >     - @[[#设计类的关系与多重性:]]
-> - **See also**(UD): @[[#提纲对应:]]
+> - **See also**(UD):
+>     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 ###### UML 对象图:
 
@@ -2610,7 +2990,11 @@ j
 - 对象名称 `<对象名>: <类名>`
 - 其他和类图基本一样
 
-###### UML 包图
+> __*Back to*__... <!-- omn@backlinks:v2:2023adbfb0e93886 -->
+>
+> - **See also**(UD): @[[#UML 多视点建模及图表分类:]]
+
+###### UML 包图:
 
 > **To**: @[XY-QWZ-PPT, p.624-627](attachment/XY-QWZ-PPT.pdf#page=624)
 
@@ -2633,9 +3017,12 @@ j
 
 <img src="attachment/02eec987f833b12473b8fed4f90ff10a.png" width="427" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:15dfa14afd09d2f8 -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **Further reading**: @[[#体系结构的四种视图:]]
+> - **See also**(UD):
+>     - @[[#提纲对应:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 ###### UML 构件图:
 
@@ -2655,6 +3042,11 @@ j
 
 <img src="attachment/060c71de37b73fc51d01fea1a5680af7.png" width="502" alt="">
 
+> __*Back to*__... <!-- omn@backlinks:v2:96ea1a02100fc11f -->
+>
+> - **Further reading**: @[[#体系结构的四种视图:]]
+> - **See also**(UD): @[[#UML 多视点建模及图表分类:]]
+
 ###### UML 部署图:
 
 > **To**: @[XY-QWZ-PPT, p.634-639](attachment/XY-QWZ-PPT.pdf#page=634)
@@ -2672,6 +3064,13 @@ j
 
 <img src="attachment/f5400fd55dea2e2c37fd424b8c2907f3.png" width="620" alt="">
 
+> __*Back to*__... <!-- omn@backlinks:v2:5f56329027f12baa -->
+>
+> - **Further reading**: @[[#体系结构的四种视图:]]
+> - **See also**(UD):
+>     - @[[#体系结构设计一般过程:]]
+>     - @[[#UML 多视点建模及图表分类:]]
+
 
 #### 非 UML
 
@@ -2687,9 +3086,11 @@ j
 
 <img src="attachment/8ef0b8fe7cf71567077954cbd496aae3.png" width="428" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+> __*Back to*__... <!-- omn@backlinks:v2:8a80dd6c55e995da -->
 >
-> - **See also**(UD): @[[#知识点索引:]]
+> - **See also**(UD):
+>     - @[[#知识点索引:]]
+>     - @[[#UML 多视点建模及图表分类:]]
 
 ###### 程序流程图:
 
@@ -2704,10 +3105,10 @@ j
 
 <u>示例</u>: 流程图的三个基本结构 @[XY-QWZ-PPT, p.716-718](attachment/XY-QWZ-PPT.pdf#page=716)
 
-> __*Back to*__... <!-- omn@backlinks:v2:a6988c1b3dfb1e40 -->
+> __*Back to*__... <!-- omn@backlinks:v2:6964eefd65271203 -->
 >
-> - **Further reading**: @[[#程序流程图与控制流图:]]
-> - **See also**(UD): @[[#知识点索引:]]
+> - **Further reading**: @[[#程序流程图与 CFG:]]
+> - **See also**(UD): @[[#UML 多视点建模及图表分类:]]
 
 ###### 软件体系结构四种视图(LINK):
 
@@ -2779,10 +3180,9 @@ j
 
 <u>示例</u>：购票软件中，查询余票的程序处理车次和席位数据，需求文档描述查询规则，使用说明指导用户操作。程序是软件中可执行的部分。
 
-> __*Back to*__... <!-- omn@backlinks:v2:b394bee03d18373d -->
+> __*Back to*__... <!-- omn@backlinks:v2:be9ba026585f1f97 -->
 >
 > - **Related knowledge**: @[[#软件的构成:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### T1-18:
 
@@ -2833,22 +3233,27 @@ j
 
 > 2-8：软件工程三要素之间有什么关系？请说明面向对象软件工程三个构成要素的具体内涵。
 
-*三要素的关系*：**过程**规定做什么、先后次序以及应交付的制品。**方法**回答每项工作怎样做，为过程提供技术支持。**工具**辅助执行过程和运用方法。三者共同保证软件质量。@[XY-QWZ-PPT, p.157-160](attachment/XY-QWZ-PPT.pdf#page=157)
+*三要素的关系*：
+
+> **Ref**: @[XY-QWZ-PPT, p.157-160](attachment/XY-QWZ-PPT.pdf#page=157)
+
+- **过程**规定做什么、先后次序以及应交付的制品
+- **方法**回答每项工作怎样做，为过程提供技术支持
+- **工具**辅助执行过程和运用方法。三者共同保证软件质量
 
 *面向对象软件工程中的三要素*：以开发购票系统为例。
 
-| 要素     | 具体体现                                                    |
-| ------ | ------------------------------------------------------- |
-| **过程** | 每轮选定一组用例，完成面向对象分析、设计、编码和测试，交付可运行的版本                     |
-| **方法** | 由“提交订单”识别订单、车票等对象，用 UML 类图描述结构，用顺序图描述对象如何协作，再将类和操作落实为代码 |
-| **工具** | 用 PlantUML 绘制模型，用 Eclipse 编写和调试程序，用 JUnit 测试订单类         |
+| 要素     | 具体体现                                                        |
+| ------ | ----------------------------------------------------------- |
+| **过程** | 每轮选定一组用例，完成**面向对象分析、设计、编码和测试**，交付可运行的版本                     |
+| **方法** | 由“提交订单”识别订单、车票等对象，用 **UML** 类图描述结构，用顺序图描述对象如何协作，再将类和操作落实为代码 |
+| **工具** | 用 **PlantUML** 绘制模型，用 Eclipse 编写和调试程序，用 JUnit 测试订单类         |
 
-> __*Back to*__... <!-- omn@backlinks:v2:fa037af3632969b2 -->
+> __*Back to*__... <!-- omn@backlinks:v2:0705f3b2907a9f41 -->
 >
 > - **Related knowledge**:
 >     - @[[#软件工程的三要素:]]
 >     - @[[#面对对象的三要素:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### T2-9:
 
@@ -2878,12 +3283,11 @@ j
 - **双向追踪**。关联购票用例、订单类和测试用例。修改需求时可以定位实现代码，发现缺陷时也可以回查需求。
 - **工具辅助**。借助开发环境重命名方法并同步更新引用，用自动化测试检查修改结果。
 
-> __*Back to*__... <!-- omn@backlinks:v2:e662204cef363aa6 -->
+> __*Back to*__... <!-- omn@backlinks:v2:42a5726c812770ea -->
 >
 > - **Related knowledge**:
 >     - @[[#软件工程的原则:]]
 >     - @[[#类的设计原则:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ### 作业2（软件过程）
 
@@ -2971,12 +3375,11 @@ j
 
 *轻重之别*：主要看过程控制、文档及其维护的工作量。敏捷仍需要计划、文档和质量检查。
 
-> __*Back to*__... <!-- omn@backlinks:v2:baf4a2261a65d266 -->
+> __*Back to*__... <!-- omn@backlinks:v2:bfacc76fa0b1dc5c -->
 >
 > - **Related knowledge**:
 >     - @[[#敏捷方法:]]
 >     - @[[#重型开发与敏捷开发的对比:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### T3-11:
 
@@ -3243,10 +3646,9 @@ A10 须等 A5、A6、A9 全部结束才能开始。各分支可并行时，**关
 
 例如旅客确认“退票后原路退款”符合其期望，再由工程师核对需求规格说明书、交互模型及后续实现是否都遵循这一规则。@[XY-QWZ-PPT, p.347](attachment/XY-QWZ-PPT.pdf#page=347)
 
-> __*Back to*__... <!-- omn@backlinks:v2:bff7a5382fbd0f17 -->
+> __*Back to*__... <!-- omn@backlinks:v2:4c6f5022e49220b6 -->
 >
 > - **Related knowledge**: @[[#需求的确认与验证:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 #### Chap5 (Chap3-2) Asgn.
 
@@ -3386,10 +3788,9 @@ A10 须等 A5、A6、A9 全部结束才能开始。各分支可并行时，**关
 - **分析**以获取的结果为输入，弄清需求细节及相互关系。例如明确允许退票的时限、手续费、退款路径及失败处理。
 - 二者可**反复迭代**。分析时若发现规则缺失或冲突，还要回到利益相关方处补充获取、协商并确认。
 
-> __*Back to*__... <!-- omn@backlinks:v2:413394d5e76b2a9d -->
+> __*Back to*__... <!-- omn@backlinks:v2:30318232fcc967f0 -->
 >
 > - **Related knowledge**: @[[#分析软件需求的任务:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### T6-5:
 
@@ -3454,10 +3855,9 @@ A10 须等 A5、A6、A9 全部结束才能开始。各分支可并行时，**关
 
 *相互关系*：获取阶段形成原型、用例模型和初步需求文档。分析阶段精化用例，补充交互、分析类和状态模型，并把模型纳入规格说明书。原型便于用户试用和确认，原型、模型和文档对同一需求的描述应相互一致。@[XY-QWZ-PPT, p.426](attachment/XY-QWZ-PPT.pdf#page=426) @[XY-QWZ-PPT, p.527](attachment/XY-QWZ-PPT.pdf#page=527)
 
-> __*Back to*__... <!-- omn@backlinks:v2:8670464413a7b0b4 -->
+> __*Back to*__... <!-- omn@backlinks:v2:33356b4bc1779216 -->
 >
 > - **Related knowledge**: @[[#需求工程的输出制品:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### T6-14:
 
@@ -3573,13 +3973,12 @@ class 支付方 <<actor>> {
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:5c5161a30b0b05fd -->
+> __*Back to*__... <!-- omn@backlinks:v2:c65c131d04583e68 -->
 >
 > - **Related knowledge**:
 >     - @[[#用例的交互模型 - 交互图绘制:]]
 >     - @[[#分析和建立分析类模型:]]
 >     - @[[#UML 时序图:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 #### Asgn. (3) 应用题
 
@@ -3637,12 +4036,11 @@ GiveBack <.. Fine : <<extend>> [超期]
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:90451d72b57d9b79 -->
+> __*Back to*__... <!-- omn@backlinks:v2:a2e84af7a88dc2ab -->
 >
 > - **Related knowledge**:
 >     - @[[#用例、顺序图与设计类图的一致性:]]
 >     - @[[#UML 用例图:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### P(3)-2:
 
@@ -3769,9 +4167,8 @@ stop
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:3402100403ae5c1d -->
+> __*Back to*__... <!-- omn@backlinks:v2:68391f4a4c7ba60a -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
 > - **Related knowledge**: @[[#UML 活动图:]]
 
 ###### P(3)-4:
@@ -3861,10 +4258,9 @@ endif
 
 选择方案时还要**权衡**质量、成本与进度。课件将权衡列为设计时要考虑的因素。@[XY-QWZ-PPT, p.562](attachment/XY-QWZ-PPT.pdf#page=562)
 
-> __*Back to*__... <!-- omn@backlinks:v2:65adf8efcfccfe29 -->
+> __*Back to*__... <!-- omn@backlinks:v2:1bb8d9816a9343de -->
 >
 > - **Related knowledge**: @[[#软件设计的基本原则:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### T7-13:
 
@@ -4088,10 +4484,9 @@ end note
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:86e76b9c368ccb77 -->
+> __*Back to*__... <!-- omn@backlinks:v2:556743b132fa79bf -->
 >
 > - **Related knowledge**: @[[#设计类的关系与多重性:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### P(4)-2:
 
@@ -4140,10 +4535,9 @@ UI --> Cashier : 显示销售结果
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:1ac5bcb64b14d0ec -->
+> __*Back to*__... <!-- omn@backlinks:v2:4cdf58a81e8720e6 -->
 >
 > - **Related knowledge**: @[[#用例实现的顺序图:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### P(4)-3:
 
@@ -4337,12 +4731,11 @@ end
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:4d9ec45b5c2b08e0 -->
+> __*Back to*__... <!-- omn@backlinks:v2:546a07ee28a890d1 -->
 >
 > - **Related knowledge**:
 >     - @[[#用例实现的顺序图:]]
 >     - @[[#用例、顺序图与设计类图的一致性:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ### 作业5（软件测试）
 
@@ -4393,45 +4786,41 @@ stop
 | T3 | (2,1,3) | 假 | 真 | 3 |
 | T4 | (3,2,1) | 假 | 假 | 3 |
 
-> __*Back to*__... <!-- omn@backlinks:v2:e5322f8fa9ef4542 -->
+> __*Back to*__... <!-- omn@backlinks:v2:8c5520abe96bfe2a -->
 >
-> - **Related knowledge**: @[[#程序流程图与控制流图:]]
+> - **Related knowledge**: @[[#程序流程图与 CFG:]]
 
 ###### （2）语句覆盖:
 
 选取 **T1**。`max` 依次取 1、2、3，两条更新语句均执行，所有可执行语句至少执行一次。
 
-> __*Back to*__... <!-- omn@backlinks:v2:e9ae37c0d6f87daf -->
+> __*Back to*__... <!-- omn@backlinks:v2:35a0249c92d65ce0 -->
 >
 > - **Related knowledge**: @[[#白盒测试的逻辑覆盖:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### （3）分支覆盖:
 
 选取 **T1、T4**。T1 走两个判定的真分支，T4 走两个判定的假分支，覆盖全部四个分支。
 
-> __*Back to*__... <!-- omn@backlinks:v2:e9ae37c0d6f87daf -->
+> __*Back to*__... <!-- omn@backlinks:v2:35a0249c92d65ce0 -->
 >
 > - **Related knowledge**: @[[#白盒测试的逻辑覆盖:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### （4）条件覆盖:
 
 选取 **T1、T4**。本题每个判定都只有一个基本条件，`b > max` 和 `c > max` 均实际取过真、假，故上述分支覆盖用例也满足条件覆盖。
 
-> __*Back to*__... <!-- omn@backlinks:v2:e9ae37c0d6f87daf -->
+> __*Back to*__... <!-- omn@backlinks:v2:35a0249c92d65ce0 -->
 >
 > - **Related knowledge**: @[[#白盒测试的逻辑覆盖:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### （5）路径覆盖:
 
 选取 **T1、T2、T3、T4**，分别覆盖真真、真假、假真、假假四条可行路径。只用 T1、T4 会漏掉中间两条。
 
-> __*Back to*__... <!-- omn@backlinks:v2:9f2c663702b6615e -->
+> __*Back to*__... <!-- omn@backlinks:v2:0e76ee5143863666 -->
 >
-> - **Related knowledge**: @[[#路径覆盖与基本路径测试:]]
-> - **See also**(UD): @[[#提纲对应:]]
+> - **Related knowledge**: @[[#基本路径测试:]]
 
 #### Asgn. (5) 应用题 2
 
@@ -4471,10 +4860,9 @@ $$
 | 年龄 $a$ | A1：$50\le a<60$ | A2：$a<50$，A3：$a\ge60$ |
 | 工龄 $y$ | W1：$y\ge20$ | W2：$y<20$ |
 
-> __*Back to*__... <!-- omn@backlinks:v2:ee3ef0b92b432db0 -->
+> __*Back to*__... <!-- omn@backlinks:v2:749b85d21c9d0238 -->
 >
 > - **Related knowledge**: @[[#黑盒测试的等价类划分:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 ###### （2）测试用例:
 
@@ -4496,10 +4884,9 @@ $$
 | 20 | 60 | 已签订合同 | W1、A3 |
 | 20 | 55 | 已签订合同 | W1、A1 |
 
-> __*Back to*__... <!-- omn@backlinks:v2:891a153e60074508 -->
+> __*Back to*__... <!-- omn@backlinks:v2:b21c33615d761e3a -->
 >
 > - **Related knowledge**: @[[#黑盒测试的边界值分析:]]
-> - **See also**(UD): @[[#提纲对应:]]
 
 #### Asgn. (5) 应用题 3
 
@@ -4566,9 +4953,9 @@ n9 --> n10
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:e5322f8fa9ef4542 -->
+> __*Back to*__... <!-- omn@backlinks:v2:8c5520abe96bfe2a -->
 >
-> - **Related knowledge**: @[[#程序流程图与控制流图:]]
+> - **Related knowledge**: @[[#程序流程图与 CFG:]]
 
 ###### （2）基本路径集合:
 
@@ -4588,9 +4975,9 @@ $$
 | P4 | 1→2→3→4→6→2→7→9→10 | 4→6，上界判断为假 |
 | P5 | 1→2→3→4→5→6→2→7→9→10 | 4→5，元素在开区间内，参与累加 |
 
-> __*Back to*__... <!-- omn@backlinks:v2:3de73c58a85f1b7d -->
+> __*Back to*__... <!-- omn@backlinks:v2:0e76ee5143863666 -->
 >
-> - **Related knowledge**: @[[#路径覆盖与基本路径测试:]]
+> - **Related knowledge**: @[[#基本路径测试:]]
 
 ###### （3）测试用例:
 
@@ -4669,8 +5056,8 @@ U -- View
 U -- Selected
 Selected ..> View : <<include>>
 U -- All
-Selected --|> Checkout
-All --|> Checkout
+Selected --|> Checkout: <<generalize>>
+All --|> Checkout: <<generalize>>
 Checkout ..> Total : <<include>>
 Total <.. Discount : <<extend>>
 Checkout ..> Method : <<include>>
@@ -4684,9 +5071,9 @@ Admin -- Config
 - **扩展**。用户选择加购时扩展“查阅商品”，商品满足打折条件时扩展“计算总价”。
 - **泛化**。两种结账用例的空心三角均指向一般用例“结账”。
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:27f7f691e61e554c -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **Related knowledge**: @[[#UML 用例图:]]
 
 ###### Q2-2:
 
@@ -4723,9 +5110,9 @@ stop
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:68391f4a4c7ba60a -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **Related knowledge**: @[[#UML 活动图:]]
 
 ### 课堂作业 03
 
@@ -4809,9 +5196,9 @@ class 任务管理界面 <<boundary>> {
 
 *操作约束*：界面通过控制器访问数据。控制器先检查权限，只有通过时才更新任务状态，并记录处理结果、反馈给界面。图中“若干任务”按至少 1 项理解，若允许先建空项目，任务端改为 `0..*`。
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:d140848c64faf830 -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **Related knowledge**: @[[#分析和建立分析类模型:]]
 
 ###### Q3-2:
 
@@ -4860,6 +5247,6 @@ end
 @enduml
 ```
 
-> __*Back to*__... <!-- omn@backlinks:v2:8f207d5e42d19b04 -->
+> __*Back to*__... <!-- omn@backlinks:v2:24ea5bd9e2b0285c -->
 >
-> - **See also**(UD): @[[#提纲对应:]]
+> - **Related knowledge**: @[[#UML 时序图:]]

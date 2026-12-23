@@ -1,0 +1,19 @@
+{
+  "keepChord": true,
+  "height": 27,
+  "arrowDepth": 10,
+  "items": {
+    "powerline:branch": {
+      "visible": true,
+      "colour": {
+        "rule": "positional"
+      }
+    }
+  },
+  "order": {
+    "left": [],
+    "right": []
+  },
+  "definitions": {},
+  "swatches": {}
+}

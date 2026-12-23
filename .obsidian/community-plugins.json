@@ -36,5 +36,7 @@
   "obsidian-markdown-export-plugin",
   "localtemp-ext-pdf-wikilinks",
   "local-pdf-page-links",
-  "spacekeys"
+  "spacekeys",
+  "powerline",
+  "obsidian-git"
 ]

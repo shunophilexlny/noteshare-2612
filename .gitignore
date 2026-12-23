@@ -5,6 +5,7 @@
 /.obsidian/vault-stats.json
 /.obsidian/plugins/obsidian-quiet-outline/markdown-states.json
 /.obsidian/plugins/various-complements/histories.json
+/.obsidian/plugins/obsidian-mindmap-nextgen/data.json
 
 # Keep the live Iconic configuration and exclude its rotating backups
 /.obsidian/plugins/iconic/data.json.backup*

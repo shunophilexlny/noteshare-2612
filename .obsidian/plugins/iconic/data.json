@@ -42,6 +42,9 @@
     "attachment": {
       "color": "orange"
     },
+    "ca.md": {
+      "icon": "lucide-book"
+    },
     "ct.md": {
       "icon": "lucide-book"
     },

@@ -5,7 +5,7 @@
 - [x] chap1
 - [x] chap2
 - [ ] chap3(pending review)
-- [ ] chap4
+- [ ] chap4(pending full content)
 - [ ] chap5
 - [ ] sum
 - [ ] questions
@@ -1730,3 +1730,547 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 - 超流水：超流水的度指一个时钟周期内能发射指令的次数
 - 超标量超流水处理技术：[CA_LQQ_PPT_Binder, p.461](attachment/CA_LQQ_PPT_Binder.pdf#page=461) 
 - 流水线冒险
+
+## 第四章 存储子系统
+
+*概念*：
+
+1. **[[#存储子系统概述]]**
+2. **[[#半导体存储原理和主存的组织]]**
+3. **[[#磁表面存储器 Pending]]**
+4. **[[#计算机三级存储体系]]**
+- 本章小结 @[CA_LQQ_PPT_Binder, p.581](attachment/CA_LQQ_PPT_Binder.pdf#page=581)
+
+### 存储子系统概述
+
+*概念*：
+
+- 瓶颈问题 @[CA_LQQ_PPT_Binder, p.470](attachment/CA_LQQ_PPT_Binder.pdf#page=470)
+- **三级存储结构** @[[#三级存储器对比:]] 
+	- 外储存器(**外存**) @[CA_LQQ_PPT_Binder, p.472](attachment/CA_LQQ_PPT_Binder.pdf#page=472)
+	- 主存储器(**主存**, **内存**) @[CA_LQQ_PPT_Binder, p.473](attachment/CA_LQQ_PPT_Binder.pdf#page=473)
+	- 高速缓存(**Cache**) @[CA_LQQ_PPT_Binder, p.474](attachment/CA_LQQ_PPT_Binder.pdf#page=474)
+- <u>存储器分类</u>:
+	- <u>按存储介质</u>:
+		- 半导体存储器 @[CA_LQQ_PPT_Binder, p.475](attachment/CA_LQQ_PPT_Binder.pdf#page=475) @[[#半导体存储原理和主存的组织]]
+		- 磁表面存储器 @[CA_LQQ_PPT_Binder, p.476](attachment/CA_LQQ_PPT_Binder.pdf#page=476)
+		- 光盘存储器 @[CA_LQQ_PPT_Binder, p.477](attachment/CA_LQQ_PPT_Binder.pdf#page=477)
+	- <u>按访问方式</u>:
+		- RAM @[CA_LQQ_PPT_Binder, p.478](attachment/CA_LQQ_PPT_Binder.pdf#page=478)
+			- <u>RAM 读写特性分类</u>: @[CA_LQQ_PPT_Binder, p.479](attachment/CA_LQQ_PPT_Binder.pdf#page=479)
+				- RWM
+					- SDR
+					- DDR
+				- ROM
+					- 固存
+					- PROM
+					- EPROM
+					- EEPROM
+					- 闪存
+		- SAM @[CA_LQQ_PPT_Binder, p.480](attachment/CA_LQQ_PPT_Binder.pdf#page=480)
+		- DAM @[CA_LQQ_PPT_Binder, p.481](attachment/CA_LQQ_PPT_Binder.pdf#page=481)
+- <u>存储器技术指标</u> @[CA_LQQ_PPT_Binder, p.482](attachment/CA_LQQ_PPT_Binder.pdf#page=482)
+	- 存取时间(访问时间) $\mathrm{T_{A}}$
+	- 存取周期 $\mathrm{T_{M}}$
+	- 数据传输率 DTR
+	- SAM 指标 @[CA_LQQ_PPT_Binder, p.483](attachment/CA_LQQ_PPT_Binder.pdf#page=483)
+	- DAM 指标 @[CA_LQQ_PPT_Binder, p.483](attachment/CA_LQQ_PPT_Binder.pdf#page=483)
+
+*知识点*：
+
+- 程序与数据只有进入**主存**才能真正运行，外存储器用作后援 @[CA_LQQ_PPT_Binder, p.472](attachment/CA_LQQ_PPT_Binder.pdf#page=472)
+- <u>存储介质和应用范围</u>：
+	- **半导体**存储器主要作**主存**和**高速缓存** @[CA_LQQ_PPT_Binder, p.475](attachment/CA_LQQ_PPT_Binder.pdf#page=475)
+	- **磁表面**存储器和**光盘**存储器主要作**外存** @[CA_LQQ_PPT_Binder, p.476-477](attachment/CA_LQQ_PPT_Binder.pdf#page=476)
+- *访问方式*:
+	- **主存**和**高速缓存**都是 **RAM** @[CA_LQQ_PPT_Binder, p.478](attachment/CA_LQQ_PPT_Binder.pdf#page=478)
+	- **磁带**等为 **SAM** @[CA_LQQ_PPT_Binder, p.480](attachment/CA_LQQ_PPT_Binder.pdf#page=480)
+
+###### 三级存储器对比:
+
+*三级存储结构*：
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.471](attachment/CA_LQQ_PPT_Binder.pdf#page=471)
+
+<img src="attachment/59a977ee6cc7cb12da83f9a24877f243.png" width="245" alt="">
+
+> **Sa**: @[[#计算机三级存储体系]]
+
+*特性对比*：
+
+> **Ref**: @[CA_LQQ_PPT_Binder, p.471](attachment/CA_LQQ_PPT_Binder.pdf#page=471)
+
+| 存储器             | 存取速度 | 容量  | 单位容量成本 |
+| --------------- | :--: | :-: | :----: |
+| 外存储器（**外存**）    |  较慢  | 很大  |   低    |
+| 主存储器（**主存**）    |  较快  | 有限  |   —    |
+| 高速缓存（**Cache**） |  最快  | 很小  |   高    |
+
+### 半导体存储原理和主存的组织
+
+*概念*：
+
+- <u>存储层次</u>: @[[#存储层次:]]
+	1. 存储元
+	2. 存储单元
+	3. 存储芯片
+	4. 存储器
+- <u>按信息存储原理分类</u>: @[CA_LQQ_PPT_Binder, p.485](attachment/CA_LQQ_PPT_Binder.pdf#page=485)
+	- 静态存储器 **SRAM** （静态MOS型）
+	- 动态存储器 **DRAM** （动态MOS型）
+- 存储芯片 $n\mathrm{K}\times m \mathrm{b}$ (记号) @[[#存储芯片规格]]
+- <u>SRAM</u>:
+	- 六管单元电路存储元 @[CA_LQQ_PPT_Binder, p.486](attachment/CA_LQQ_PPT_Binder.pdf#page=486)
+	- <u>存储芯片</u>: #Pending 
+		- **SRAM 2114** @[[#SRAM 2114:]]
+		- SRAM 6264 @[CA_LQQ_PPT_Binder, p.488](attachment/CA_LQQ_PPT_Binder.pdf#page=488)
+- <u>DRAM</u>: @[CA_LQQ_PPT_Binder, p.489](attachment/CA_LQQ_PPT_Binder.pdf#page=489)
+	- DRAM 存储原理 @[CA_LQQ_PPT_Binder, p.489](attachment/CA_LQQ_PPT_Binder.pdf#page=489)
+	- 刷新 @[CA_LQQ_PPT_Binder, p.489](attachment/CA_LQQ_PPT_Binder.pdf#page=489)
+	- 四管单元电路存储元 @[CA_LQQ_PPT_Binder, p.490](attachment/CA_LQQ_PPT_Binder.pdf#page=490) #Pending 
+		- 写 @[CA_LQQ_PPT_Binder, p.491](attachment/CA_LQQ_PPT_Binder.pdf#page=491)
+		- 读 @[CA_LQQ_PPT_Binder, p.493](attachment/CA_LQQ_PPT_Binder.pdf#page=493)
+		- 保持 @[CA_LQQ_PPT_Binder, p.495](attachment/CA_LQQ_PPT_Binder.pdf#page=495)
+	- 单管单元 @[CA_LQQ_PPT_Binder, p.496](attachment/CA_LQQ_PPT_Binder.pdf#page=496) #Pending 
+		- 单管单元的工作 @[CA_LQQ_PPT_Binder, p.497](attachment/CA_LQQ_PPT_Binder.pdf#page=497)
+	- DRAM 2164 @[CA_LQQ_PPT_Binder, p.498](attachment/CA_LQQ_PPT_Binder.pdf#page=498) #Pending 
+- 逻辑设计 @[[#确定芯片排列]] @[CA_LQQ_PPT_Binder, p.503](attachment/CA_LQQ_PPT_Binder.pdf#page=503)
+	- 片选地址译码 @[CA_LQQ_PPT_Binder, p.511](attachment/CA_LQQ_PPT_Binder.pdf#page=511)
+	- <u>片选译码电路</u>
+		- 基本逻辑门 @[CA_LQQ_PPT_Binder, p.517](attachment/CA_LQQ_PPT_Binder.pdf#page=517)
+		- **74LS138 译码器** (3-8 译码器) @[[#74LS138:]]
+		- 74LS139 译码器 (2-4 译码器) @[CA_LQQ_PPT_Binder, p.513](attachment/CA_LQQ_PPT_Binder.pdf#page=513)
+	- <u>片选译码方式</u> @[CA_LQQ_PPT_Binder, p.514](attachment/CA_LQQ_PPT_Binder.pdf#page=514)
+		- **全地址译码** @[[#全地址译码设计:]]
+		- **部分地址译码** @[[#部分地址译码设计:]]
+		- 线译码 @[CA_LQQ_PPT_Binder, p.515](attachment/CA_LQQ_PPT_Binder.pdf#page=515)
+- 动态存储器的刷新 @[CA_LQQ_PPT_Binder, p.538](attachment/CA_LQQ_PPT_Binder.pdf#page=538)
+	- **刷新**
+	- **重写**
+	- 按行刷新 @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
+		- 最大刷新间隔
+		- 刷新周期
+	- <u>刷新周期安排</u>
+		- 集中刷新 @[CA_LQQ_PPT_Binder, p.540](attachment/CA_LQQ_PPT_Binder.pdf#page=540)
+		- 分散刷新 @[CA_LQQ_PPT_Binder, p.541](attachment/CA_LQQ_PPT_Binder.pdf#page=541)
+		- 异步刷新 @[CA_LQQ_PPT_Binder, p.541](attachment/CA_LQQ_PPT_Binder.pdf#page=541)
+			- 异步刷新间隔计算 @[CA_LQQ_PPT_Binder, p.542](attachment/CA_LQQ_PPT_Binder.pdf#page=542)
+- 主存储器的校验 @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
+	- 冗余校验
+	- **奇偶校验** @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
+		- 奇校验
+		- 偶校验
+	- 偶校验逻辑电路 @[CA_LQQ_PPT_Binder, p.545](attachment/CA_LQQ_PPT_Binder.pdf#page=545)
+
+*知识点*：
+
+- 全译码与部分译码的比较 @[CA_LQQ_PPT_Binder, p.534](attachment/CA_LQQ_PPT_Binder.pdf#page=534)
+
+#### 存储器基础
+
+###### 容量单位与编址方式:
+
+*数据单位*：
+
+- **比特**((二进制) 位) $\mathrm{b}$: 只可以为 `0` 和 `1` 的东西
+- **字节**(半字) $\mathrm{B}$: 八个比特为一字节 $(8\mathrm{b=1\mathrm{B}})$
+- **字**: 一般两个字节为一字 $(2\mathrm{B}=1\,字)$
+
+所以编址方式中：
+
+- **按字编址**: 将存储器拆分成一个个“**字**”(16b, 2B)，每个“字”有自己的地址，则一个地址 ${16}$ 位
+- **按字节编址**: 将存储器拆分成一个个“**字节**”(8b, 1B)，每个“字节”有自己的地址，则一个地址 ${8}$ 位
+
+*容量单位*：记住常用的容量单位分别的 $2^{n}$B **字节数**
+
+> **Ref**: [CA_LQQ_PPT_Binder, p.48](attachment/CA_LQQ_PPT_Binder.pdf#page=48) 
+
+- 1B=8b
+- **1KB**=1024B=$2^{10}$B
+- **1MB**=1024KB=$2^{20}$B
+- **1GB**=1024MB=$2^{30}$B
+- ...TB,PB,EB
+
+*常用容量转换*：
+
+- `0400H`=$1\mathrm{KB}=2^{10}$ $\dashrightarrow$ `A9~A0`
+- `0800H`=$2\mathrm{KB}=2^{11}$ $\dashrightarrow$ `A10~A0`
+- `0C00H`=$3\mathrm{KB}$
+- `1000H`=$4\mathrm{KB}=2^{12}$ $\dashrightarrow$ `A11~A0`
+- $8\mathrm{KB}=2^{13}$ $\dashrightarrow$ `A12~A0`
+- $16\mathrm{KB}=2^{14}$ $\dashrightarrow$ `A13~A0`
+- ...
+
+###### 存储层次:
+
+> **Ref**:
+> 
+> - 存储元、存储单元 @[CA_LQQ_PPT_Binder, p.485](attachment/CA_LQQ_PPT_Binder.pdf#page=485)
+> - SRAM 2114 @[CA_LQQ_PPT_Binder, p.487](attachment/CA_LQQ_PPT_Binder.pdf#page=487)
+
+从小到大排列存储实体：
+
+| 层次   | 含义                | 以 SRAM 2114 ($1\mathrm{K}\times 4\mathrm{b}$)为例 |
+| ---- | ----------------- | ----------------------------------------------- |
+| 存储元  | 存储 1 位二进制信息的基本电路  | 一个六管单元电路                                        |
+| 存储单元 | 具有独立地址的一组存储元      | 一个地址对应 4 个存储元 (4b)                              |
+| 存储芯片 | 存储单元阵列及译码、读写控制等电路 | 1024 个存储单元 (1K)                                 |
+| 存储器  | 由一片或多片存储芯片及相关电路构成 | 多片 2114 扩展组成主存                                  |
+
+###### 数据线和地址线:
+
+*线*：
+
+- **地址线** `Ax`：向芯片输入地址，指定要读写的**存储单元**
+  > e.g., 地址总线为 `A114~A0`，则地址有 115 位，可以选中 $2^{115}$ 个不同的存储单元
+- **数据线** `Dx`：在芯片与外部之间传送**数据**
+  > e.g., 数据总线为 `D67~D13`，则一次可以传送 55 位的数据
+
+其中：
+
+- CPU 提供**地址总线**和**数据总线**用于操作存储器的数据
+- 存储器提供**地址端口**和**数据端口**用于接入这些总线被操
+
+*操作*：
+
+规定以下记号：
+
+- 地址线上的地址为 $A$
+- 该地址对应的存储单元中的内容记为 $M[A]$
+- 数据线上的数据记为 $D$
+
+芯片被选中后，由读写控制信号决定数据的传送方向。
+
+- **读**：$M[A]\rightarrow D$，把地址为 $A$ 的存储单元中的数据送到数据线上。
+- **写**：$D\rightarrow M[A]$，把数据线上的数据写入地址为 $A$ 的存储单元，覆盖原来的内容。
+
+<u>示例</u>: 以 SRAM 2114（$1\mathrm K\times4\mathrm b$）为例，现选中芯片，`A9~A0 = 0000000001` 选中片内地址 `001H`，假设其中原来存的 4b 数据是 `1010`。
+
+- **读**：芯片在 `D3~D0` 上输出 `1010`，单元内容不变。
+- **写**：若外部在 `D3~D0` 上送入 `0110`，则写完后再读 `001H`，得到的就是 `0110`。
+
+###### 存储芯片规格:
+
+*规格记号的意味*：
+
+$n\mathrm{K}\times m \mathrm{b}$ 或 $n\mathrm{K}\times m$ 表示存储芯片的**总容量**（**字数 × 字长（位数）**）
+
+- $n\mathrm K$：存储单元的数量，即可寻址的单元数。
+- $m \mathrm{b}$：每个存储单元存储的二进制位数，即一次读写的数据位数。
+
+注意总容量按 KB (前字节)计算时公式为 $\dfrac{n\times m}{8}$（规格里是 Kb @[[#容量单位与编址方式]]）
+
+<u>示例</u>:
+
+| 存储芯片      | 规格                              | 存储单元数 | 数据线数 |   总容量 |
+| --------- | ------------------------------- | ----: | ---: | ----: |
+| SRAM 2114 | $1\mathrm K\times4 \mathrm{b}$  |  1024 |    4 | 512 B |
+| SRAM 6264 | $8\mathrm K\times8 \mathrm{b}$  |  8192 |    8 |  8 KB |
+| DRAM 2164 | $64\mathrm K\times1 \mathrm{b}$ | 65536 |   1  |  8 KB |
+
+*与数据线和地址线的关系*：
+
+> **Pre**: @[[#数据线和地址线:]]
+
+- **地址位数**：$\log_2(n\times1024)$  
+  **字数**对应的是**地址线**。字数越多，也就是存储单元越多，需要用来区分存储单元的地址位数越多。
+- **数据位宽**：$m$  
+  **字长**对应的是**数据线**。字长越长，也就是每个存储单元存的数据越长，需要操作这些数据的总线位数越多
+
+<u>示例</u>: $1\mathrm{K}\times 4 \mathrm{b}$
+
+10 根地址线 (`A9~A0`) 选中 001H 这一行，4 根数据线 D3~D0 同时输出 1010。
+
+```txt
+                             D3  D2  D1  D0    每个单元 4 位 (4b)
+                           ┌───┬───┬───┬───┐
+                     000H  │ 0 │ 1 │ 1 │ 0 │  ┐
+                           ├───┼───┼───┼───┤  │
+A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K)
+                           ├───┼───┼───┼───┤  │
+                      ...  │ ⋮ │ ⋮  │ ⋮ │ ⋮  │  │
+                           ├───┼───┼───┼───┤  │
+                     3FFH  │ 1 │ 1 │ 0 │ 0 │  ┘
+                           └───┴───┴───┴───┘
+```
+
+以 `0` 为基开始编址也是后面题目给出的地址都是啥啥 `FFH` 的原因
+
+###### SRAM 2114:
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.487](attachment/CA_LQQ_PPT_Binder.pdf#page=487)
+
+<img src="attachment/3595e312a67268f162ba4f7d63011d2b.png" width="305" alt="">
+
+- 地址端 `A9~A0`
+- 数据端 `D3~D0`
+- 控制端: 都是低电平有效（比如在上图 `10` 号端口输入 `0` 则写使能；可以理解为输入 $\mathrm{WE}=0$ 则有 $\overline{\mathrm{WE}}=1$ $\dashrightarrow$ `1` 激活这个端口的功能）
+	- 片选 $\mathrm{\overline{CS}}$
+	- 写使能 $\mathrm{\overline{WE}}$
+- 电源相关 VCC GND
+
+###### 74LS138:
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.512](attachment/CA_LQQ_PPT_Binder.pdf#page=512)
+
+<img src="attachment/2f01aad90f8fbeb7762b4507655e1c40.png" width="687" alt="">
+
+- **使能端**：译码器**仅在 `G1 /G2A /G2B = 100` 时正常工作**
+- **输入端**：输入越大，`0` 处在的位置从 $\overline{Y_{0}}$ 到 $\overline{Y_{7}}$ 移动 ($\overline{Y_{输入值}}=0$)
+
+#### 全地址译码的主存逻辑设计
+
+*设计流程*：
+
+1. 计算**芯片数量**(如何排列) @[[#确定芯片排列:]]
+2. 确定**片内地址**和**片选地址分配** @[[#确定地址总线分配:]]
+3. 根据**译码电路**要求不同**确定片选逻辑** @[[#确定全地址译码电路逻辑:]]
+4. CPU **连线**
+
+###### 确定芯片排列:
+
+> **Pre**:
+> 
+> - @[[#容量单位与编址方式:]]
+> - @[[#存储芯片规格:]]
+> - @[[#SRAM 2114:]]
+
+*计算芯片数*：
+
+> **Ref**: @[CA_LQQ_PPT_Binder, p.505](attachment/CA_LQQ_PPT_Binder.pdf#page=505)  
+
+给定固定规格 $n_{0}\mathrm{K}\times m_{0} \mathrm{b}$ 的芯片，要求组成更大规格 $n_{1}\mathrm{K}\times m_{1} \mathrm{b}$ 的存储器。根据 $n, m$ 的大小分别进行扩展：
+
+- **位扩展**: 扩展位数(字长)，各芯片的**数据端口相拼接**，满足位数要求
+   $$ \text{(所需片数) }m=\frac{m_{1}}{m_{0}} $$
+   > e.g., 比如通过将 $m=2$ 片**字长**（位数）为 $m_{0}=4$ 的 2114 ($1\mathrm{K}\times4 \mathrm{b}$) SRAM 芯片的数据线 (四位 `D3~D0`) 拼起来，可以得到八位数据线 `D7~D0`
+- **字扩展**：扩展存储单元数(字数)，若干芯片组成**连续地址空间的存储器**，满足字数要求
+   $$ \text{(所需组数) }n=\frac{n_{1}}{n_{0}} $$
+   > e.g., 每组用 2 片 2114（$1\mathrm{K}\times 4 \mathrm{b}$）做位扩展，得到 $1\mathrm{K}\times 8 \mathrm{b}$。取 $n=4$ 组，**共用**数据线 `D7~D0` 和片内地址线 `A9~A0`，用 `A11`、`A10` 译码，每次只选通一组。这样**字数**从 $1\mathrm{K}$ 扩展到 $4\mathrm{K}$，**字长**仍为 8 位，共需 $4\times 2=8$ 片。
+
+这两种拓展可以按**任意先后顺序进行**：  
+
+- 先扩展位数，再扩展单元数
+- 先扩展单元数，再扩展位数
+
+怎么来都差球不多，最后排列的**结果都是一样的**
+
+<u>示例</u>: $2\mathrm{K}\times 4\mathrm{b}$ 扩展至 $8\mathrm{KB}$ 存储器
+
+```txt
+             高4位         低4位
+            D7~D4         D3~D0
+
+第 0 组     [ 2K×4 ]      [ 2K×4 ]    2KB
+第 1 组     [ 2K×4 ]      [ 2K×4 ]    2KB
+第 2 组     [ 2K×4 ]      [ 2K×4 ]    2KB
+第 3 组     [ 2K×4 ]      [ 2K×4 ]    2KB
+
+合计 8KB
+```
+
+<u>例题</u>:
+
+- 同种芯片组合 @[CA_LQQ_PPT_Binder, p.505](attachment/CA_LQQ_PPT_Binder.pdf#page=505)
+
+###### 确定地址总线分配:
+
+给定 CPU 提供的**地址总线** `Ax~Ay`，要求将总线的每一位正确分配到选用的存储芯片的地址端口上。根据以下步骤确定：
+
+1. 根据**最大的**芯片的规格 $n_{0}\mathrm{K}\times m_{0} \mathrm{b}$，计算出每片芯片的**片内单元选择需要的位数**为
+   $$ (\text{片内地址})a=\log_{2}(1024\cdot n_{0}) $$
+   然后**每个芯片**的地址端都连选出来这些地址线
+   > e.g., 每片 2114 的规格为 $1\mathrm{K}\times 4 \mathrm{b}$，即 $n_0=1$，片内有 $1\times 1024=2^{10}$ 个存储单元，故 $a=\log_2(1024n_0)=10$。将 CPU 的低 10 位地址线 `A9~A0` 分别接到**全部 8 片** 2114 的同名地址端。
+2. 根据题意判断：
+	- 如果题目明说了是**全地址译码**且给出了**地址范围**，那就直接下一步 @[[#确定译码电路逻辑:]]
+	- 如果题目**没有明说译码方式**：  
+		1. 根据排列的组数 $n=\dfrac{n_{1}}{n_{0}}$，计算出需要**分给片选的地址线位数*至少*为**
+		   $$ (\text{片选})c=\log_{2}n $$
+		   （$n$ 需要按 $2^{k}$ 向上取整）  
+		2. 从低位开始，在剩余的地址总线中选出 $c$ 位按真值表组合直接确定每一组片选信号 $\mathrm{\overline{CS}}$ 的连接
+
+<u>例题</u>:
+
+- 没有明说译码方式 @[CA_LQQ_PPT_Binder, p.506](attachment/CA_LQQ_PPT_Binder.pdf#page=506)
+
+###### 确定全地址译码电路逻辑:
+
+这一步的任务是：确定译码方式后，根据题目要求的译码电路确定具体的**片选端口 $\mathrm{\overline{CS}}$ 连接**。一般需要确定以下题目提供的信号线的接线：
+
+- **读写信号** $\mathrm{\overline{MEMR}}$、$\mathrm{\overline{MEMW}}$
+- **剩余的地址总线**
+
+*地址范围转换*：
+
+**全地址译码**需要先将给出的十六进制**地址范围转成二进制**
+
+<u>示例</u>:
+
+```txt
+3E000H~3FFFFH
+
+3E000H = 0011 1110 0000 0000 0000
+3FFFFH = 0011 1111 1111 1111 1111
+```
+
+*使用译码器*：
+
+反正一般都是考 [[#74LS138:|74KS138]] 这个 3-8 译码器，需要知道它里面端口的含义。下面据此确定片选地址分配
+
+- **输入端**：`CBA`  
+  从**低位刨三位**选完片内地址线后剩下的地址总线分别接入 `CBA`
+- **输出端**：`/Y7~/Y0`  
+  有**多少组**芯片就**从低位分多少个输出端口**接到各组的 $\mathrm{\overline{CS}}$ 上
+- **使能端**：`G1 /G2A /G2B`：  
+  根据上述的地址范围转换，现在地址总线上剩下的**每一位都是确定的**(如 `A11=0`, `A12=0`)，根据 [[#片选组合电路设计:]] 的方法连接这些**使能端**
+
+*使用门电路*：
+
+根据 [[#片选组合电路设计:]] 的方法直接连接**片选**
+
+###### 片选组合电路设计:
+
+> **Ao**: @[CA_LQQ_PPT_Binder, p.517-518](attachment/CA_LQQ_PPT_Binder.pdf#page=517)
+
+不管你是从哪跳到这里的，你现在都有：
+
+- **输入**：一串数值确定的二进制位和读写信号线
+  > e.g., `A13 A12 A11 = 101` 和 `/MEMW`, `/MEMR`
+- **输出**：以下两种中一个
+	- 片选 $\mathrm{\overline{CS}}$
+	- 使能端 $\mathrm{G_{1}}$, $\mathrm{\overline{G_{2A}}}$, $\mathrm{\overline{G_{2B}}}$
+
+*连接方法*：
+
+现在对输入进行如下连接接到输出：
+
+- 输出为**片选** $\mathrm{\overline{CS}}$: 目的是得到一个输出 "`0`"
+	1. 对于输入中值为 `0` 的位，全部通过**或非门**连接后接入一个**与非门**
+	2. 对于输入中值为 `1` 的位，全部直接接入同一个**与非门**
+	3. 处理读写信号线按 [[#"访存有效信号" 的确定:]] 的方法确定 $E$ 并直接接入同一个**与非门**
+	4. 将**与非门的输出**接到 $\mathrm{\overline{CS}}$ 上
+- 输出为**使能端** $\mathrm{G_{1}}$, $\mathrm{\overline{G_{2A}}}$, $\mathrm{\overline{G_{2B}}}$: 目的是得到输出 "`100`"
+	1. 对于输入中值为 `0` 的位，全部通过**或门**连接后接入 $\mathrm{\overline{G_{2A}}}$
+	2. 对于输入中值为 `1` 的位，全部通过**与非门**连接后接入 $\mathrm{\overline{G_{2B}}}$
+	3. 处理读写信号线按 [[#"访存有效信号" 的确定:]] 的方法确定 $E$ 并直接接入 $\mathrm{G_{1}}$
+ 
+这只是公式的方法，反正最终目的是让译码输出低电平，可以自行探索不同方案
+
+<u>例题</u>:
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.517](attachment/CA_LQQ_PPT_Binder.pdf#page=517)
+
+<img src="attachment/6ba24a304a699122c91f84e2a5cc196e.png" width="316" alt="">
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.518](attachment/CA_LQQ_PPT_Binder.pdf#page=518)
+
+<img src="attachment/27f5faee890ab2d93d4abf8e8d4cd69f.png" width="320" alt="">
+
+###### "访存有效信号" 的确定:
+
+定义一个 “访存有效信号” $E$，按如下步骤确定实际电路：
+
+1. 将所有读写信号**统一转换为高有效**:
+2. 接**或门**
+3. 然后**化简电路**
+
+<u>示例</u>:
+
+读写信号为 $\mathrm{\overline{R}}/\mathrm{\overline{W}}$ (低有效读，低有效写)
+
+1. 将所有读写信号**统一转换为高有效**:
+	1. 先记原本的输入分别为 $r$ 和 $w$
+	2. 转为高有效 $r'=\overline{r}$, $w'=\overline{w}$
+2. 接**或门**: $E=r' +w'$
+3. 然后**化简电路**: $E=r' +w'=\overline{r}+\overline{w}=\overline{r\cdot w}$
+
+结果就是用一个**与非门**表示 $E$
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.518](attachment/CA_LQQ_PPT_Binder.pdf#page=518)
+
+<img src="attachment/ad2d7e5015e328e13bed70c2b0f00853.png" width="235" alt="">
+
+### 磁表面存储器 #Pending
+
+- 存储原理 @[CA_LQQ_PPT_Binder, p.549](attachment/CA_LQQ_PPT_Binder.pdf#page=549)
+	- 磁层
+	- 磁头
+	- 写入 @[CA_LQQ_PPT_Binder, p.550](attachment/CA_LQQ_PPT_Binder.pdf#page=550)
+	- 读出 @[CA_LQQ_PPT_Binder, p.551](attachment/CA_LQQ_PPT_Binder.pdf#page=551)
+- 磁记录编码方式 @[CA_LQQ_PPT_Binder, p.552](attachment/CA_LQQ_PPT_Binder.pdf#page=552)
+	- 归零制（RZ）
+	- 不归零制（NRZ）
+		- 不归零-1 制（NRZ1） @[CA_LQQ_PPT_Binder, p.553](attachment/CA_LQQ_PPT_Binder.pdf#page=553)
+			- 波形 @[CA_LQQ_PPT_Binder, p.554](attachment/CA_LQQ_PPT_Binder.pdf#page=554)
+			- 外同步 @[CA_LQQ_PPT_Binder, p.555](attachment/CA_LQQ_PPT_Binder.pdf#page=555)
+		- 调相制（PM） @[CA_LQQ_PPT_Binder, p.556](attachment/CA_LQQ_PPT_Binder.pdf#page=556)
+			- 波形与自同步 @[CA_LQQ_PPT_Binder, p.557](attachment/CA_LQQ_PPT_Binder.pdf#page=557)
+		- 调频制（FM） @[CA_LQQ_PPT_Binder, p.558](attachment/CA_LQQ_PPT_Binder.pdf#page=558)
+			- 波形与自同步 @[CA_LQQ_PPT_Binder, p.559](attachment/CA_LQQ_PPT_Binder.pdf#page=559)
+		- 改进型调频制（$\mathrm{M^2F}$） @[CA_LQQ_PPT_Binder, p.560](attachment/CA_LQQ_PPT_Binder.pdf#page=560)
+			- 波形与自同步 @[CA_LQQ_PPT_Binder, p.561](attachment/CA_LQQ_PPT_Binder.pdf#page=561)
+- 磁盘存储器
+	- 组成 @[CA_LQQ_PPT_Binder, p.562](attachment/CA_LQQ_PPT_Binder.pdf#page=562)
+		- 磁盘控制器
+		- 磁盘驱动器
+			- 盘片、磁头、定位系统、传动系统
+	- 信息分布
+		- 盘组、记录面、磁道 @[CA_LQQ_PPT_Binder, p.563](attachment/CA_LQQ_PPT_Binder.pdf#page=563)
+		- 扇区 @[CA_LQQ_PPT_Binder, p.564](attachment/CA_LQQ_PPT_Binder.pdf#page=564)
+		- 圆柱面 @[CA_LQQ_PPT_Binder, p.565](attachment/CA_LQQ_PPT_Binder.pdf#page=565)
+		- 磁道格式 @[CA_LQQ_PPT_Binder, p.566](attachment/CA_LQQ_PPT_Binder.pdf#page=566)
+			- 索引脉冲、间隔
+			- 扇区
+				- 标志区
+				- 数据区
+	- 磁盘寻址信息 @[CA_LQQ_PPT_Binder, p.567](attachment/CA_LQQ_PPT_Binder.pdf#page=567)
+		- 驱动器号、圆柱面号、磁头号、扇区号、交换量
+	- 技术指标
+		- 记录密度 @[CA_LQQ_PPT_Binder, p.568](attachment/CA_LQQ_PPT_Binder.pdf#page=568)
+			- 道密度
+			- 位密度
+		- 存储容量 @[CA_LQQ_PPT_Binder, p.569](attachment/CA_LQQ_PPT_Binder.pdf#page=569)
+			- 非格式化容量
+			- 格式化容量
+		- 速度指标 @[CA_LQQ_PPT_Binder, p.569](attachment/CA_LQQ_PPT_Binder.pdf#page=569)
+			- 平均定位时间
+				- 平均寻道时间
+				- 平均旋转等待时间
+			- 数据传输率
+- 循环校验码（CRC）@[[#CRC 校验:]] 
+
+###### CRC 校验:
+
+> **To**: @[CA_LQQ_PPT_Binder, p.570](attachment/CA_LQQ_PPT_Binder.pdf#page=570)
+
+- 有效信息、生成多项式与余数
+- 编码 @[CA_LQQ_PPT_Binder, p.571](attachment/CA_LQQ_PPT_Binder.pdf#page=571)
+- 译码与纠错 @[CA_LQQ_PPT_Binder, p.572](attachment/CA_LQQ_PPT_Binder.pdf#page=572)
+	- 单比特纠错
+
+### 计算机三级存储体系
+
+- 三级存储结构 @[CA_LQQ_PPT_Binder, p.574](attachment/CA_LQQ_PPT_Binder.pdf#page=574)
+	- Cache @[CA_LQQ_PPT_Binder, p.575](attachment/CA_LQQ_PPT_Binder.pdf#page=575)
+	- 主存
+	- 外存
+- Cache 与主存的映射 @[CA_LQQ_PPT_Binder, p.576](attachment/CA_LQQ_PPT_Binder.pdf#page=576)
+	- 等长分块
+	- 映射方式
+		- 直接映射
+		- 全相联映射
+		- 组相联映射
+	- 替换算法 @[CA_LQQ_PPT_Binder, p.577](attachment/CA_LQQ_PPT_Binder.pdf#page=577)
+		- 最不经常使用（LFU）
+		- 近期最久未使用（LRU）
+		- 随机替换
+	- Cache 读写
+		- Cache 写 @[CA_LQQ_PPT_Binder, p.578](attachment/CA_LQQ_PPT_Binder.pdf#page=578)
+			- 通写
+			- 回写
+		- Cache 读 @[CA_LQQ_PPT_Binder, p.579](attachment/CA_LQQ_PPT_Binder.pdf#page=579)
+			- 旁路式读
+			- 通过式读
+- 主存与外存的映射 @[CA_LQQ_PPT_Binder, p.580](attachment/CA_LQQ_PPT_Binder.pdf#page=580)
+	- 虚拟存储器
+	- 虚实地址映射

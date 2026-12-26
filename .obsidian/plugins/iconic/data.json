@@ -42,6 +42,9 @@
     "attachment": {
       "color": "orange"
     },
+    "ca-asgn.md": {
+      "icon": "lucide-notebook-pen"
+    },
     "ca.md": {
       "icon": "lucide-book"
     },

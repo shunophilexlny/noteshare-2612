@@ -8,7 +8,8 @@
 - [ ] chap4(pending full content)
 - [ ] chap5
 - [ ] sum
-- [ ] questions
+- [x] questions (!nearly, not reviewed)
+- [ ] backlink cross-update
 
 ## 第一章 概论
 
@@ -62,9 +63,11 @@
 2. 事先将程序和数据**存入计算机**，计算机工作时按一定顺序从存储器取出指令
 3. 启动程序后，计算机**自动连续运行**程序
 
-> __*Back to*__... <!-- omn@backlinks:v2:ed76dbcfe6a1c3ed -->
+> __*Back to*__... <!-- omn@backlinks:v2:1c48c50cc16a3d30 -->
 >
-> - **See also**(UD): @[[#冯·诺伊曼架构:]]
+> - **See also**(UD):
+>     - @[[#冯·诺伊曼架构:]]
+>     - @[[#知识点索引:]]
 
 ###### 冯·诺伊曼架构:
 
@@ -103,6 +106,10 @@
 
 <img src="attachment/4b8cb58e41dd0fec77411490fb7ff44f.webp" width="525" alt="">
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 计算机的分类(NOTSEEN):
 
 > **摘录**(图像): @[CA_LQQ_PPT_Binder, p.22](attachment/CA_LQQ_PPT_Binder.pdf#page=22)
@@ -117,6 +124,10 @@
 
 <img src="attachment/1edf6a66f3d4b8a1fe09b96599da31d2.png" width="572" alt="">
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### CPU 结构:
 
 CPU 由这两部分组成：
@@ -125,6 +136,10 @@ CPU 由这两部分组成：
 - **控制器** CU: @[CA_LQQ_PPT_Binder, p.29](attachment/CA_LQQ_PPT_Binder.pdf#page=29)
 
 > **后续**: @[[#第三章 CPU]]
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 存储器结构:
 
@@ -147,6 +162,10 @@ CPU 由这两部分组成：
 
 
 > **后续**: @[[#第四章 存储子系统]]
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 数据通路结构(NOTSEEN):
 
@@ -226,13 +245,17 @@ CPU 由这两部分组成：
 
 > **也见**: more on [[#数据通路宽度的影响:|数据通路宽度的影响]]
 
+> __*Back to*__... <!-- omn@backlinks:v2:dbaf20cb1572f1fd -->
+>
+> - **Further reading**: @[[#不同容量芯片组合的逻辑设计(例题):]]
+
 ---
 
 ## 第二章 数据的表示
 
 *概念*：
 
-- 进制(数制, 进位计数制) @[[#数制系统]]
+- 进制(数制, 进位计数制) @[[#数制系统:]]
 	- **基数**
 	- (位)**权**
 	- $xxx\text{B},\,xxx\text{H}$ (记号)
@@ -249,11 +272,11 @@ CPU 由这两部分组成：
 - **符号位** $\text{S}$
 - **有效位**(**尾数**) $\text{M}$
 - **模**: 指定位数的计数器计满溢出（进位）的量为**计数器的模**，也即：$n$ 位二进制数的模 $\mathrm{M}=2^{n}$
-- **偏置值**：[[#移码（增码）]] 中 $2^{m}+X$ 中的 $2^{m}$
+- **偏置值**：[[#移码（增码）(NOTSEEN):|移码（增码）]] 中 $2^{m}+X$ 中的 $2^{m}$
 - **定点数** @[[#定点数:]]
 	- 定点整数 @[CA_LQQ_PPT_Binder, p.99](attachment/CA_LQQ_PPT_Binder.pdf#page=99)
 	- 定点小数 @[CA_LQQ_PPT_Binder, p.101](attachment/CA_LQQ_PPT_Binder.pdf#page=101)
-- 浮点数 @[[#浮点数 - 浮点数的机器格式]]
+- 浮点数 @[[#浮点数 - 浮点数的机器格式:]]
 - 阶码 $E$
 - IEEE754 浮点数格式 @[[#IEEE754 标准浮点格式:]]
 - **IEEE754 尾数规格化** @[[#IEEE754 尾数规格化:]]
@@ -292,6 +315,10 @@ $xxx\text{B},\,xxx\text{H}$ 记号：在一串数字后贴上它的**数制标�
 > **摘录**(图像): @[CA_LQQ_PPT_Binder, p.68](attachment/CA_LQQ_PPT_Binder.pdf#page=68)
 
 <img src="attachment/18120ca18c3a97d36de09e3c6b6e63d6.png" width="643" alt="">
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 何移位:
 
@@ -332,9 +359,13 @@ $xxx\text{B},\,xxx\text{H}$ 记号：在一串数字后贴上它的**数制标�
 
 > **也见**:Use cases
 > 
-> - [[#浮点数 - R=2 的尾数规格化|浮点数 - $\text{R}=2$ 的尾数规格化]]：$(1.1)_{补}$ 的特例需要算术左移
-> - [[#原码一位乘法]]：算数右移
-> - [[#原码不恢复余数除法]]：算数左移
+> - [[#浮点数 - R=2 的尾数规格化:|浮点数 - $\text{R}=2$ 的尾数规格化]]：$(1.1)_{补}$ 的特例需要算术左移
+> - [[#原码一位乘法:]]：算数右移
+> - [[#原码不恢复余数除法:]]：算数左移
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 十进制转换:
 
@@ -408,6 +439,10 @@ $$ \dots[2^{3}][2^{2}][2^{1}][2^{0}].[2^{-1}][2^{-2}][2^{-3}] $$
 
 <img src="attachment/02451592170bb6233fe689a72d22a047.png" width="364" alt="">
 
+> __*Back to*__... <!-- omn@backlinks:v2:c7b21013f7f350e4 -->
+>
+> - **Further reading**: @[[#全地址译码设计:]]
+
 ### 机器数编码 - 带符号数的表示
 
 ###### 机器数编码的记号:
@@ -416,6 +451,10 @@ $$ \dots[2^{3}][2^{2}][2^{1}][2^{0}].[2^{-1}][2^{-2}][2^{-3}] $$
 
 - $[\mathrm{X}]_{真},\,(\mathrm{X})_{真},\,\mathrm{X}_{真}$：$\mathrm{X}$ 是一个数的真值，常用二进制表示这个数
 - $[\mathrm{X}]_{？},(\mathrm{X})_{？},\,\mathrm{X}_{？}$：同理，$\mathrm{X}$ 是一个数的反码/补码等
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 原码:
 
@@ -441,6 +480,10 @@ $$ \dots[2^{3}][2^{2}][2^{1}][2^{0}].[2^{-1}][2^{-2}][2^{-3}] $$
 
 > **To**: 原码的数学形式 [CA_LQQ_PPT_Binder, p.79](attachment/CA_LQQ_PPT_Binder.pdf#page=79) 
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 反码:
 
 - 最高位符号位：$+0\;-1$
@@ -457,6 +500,10 @@ $$ \dots[2^{3}][2^{2}][2^{1}][2^{0}].[2^{-1}][2^{-2}][2^{-3}] $$
 *补充 - 反码的数学形式*:
 
 > **To**: 反码的数学形式 [CA_LQQ_PPT_Binder, p.84](attachment/CA_LQQ_PPT_Binder.pdf#page=84) 
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 补码:
 
@@ -507,6 +554,10 @@ $$ \dots[2^{3}][2^{2}][2^{1}][2^{0}].[2^{-1}][2^{-2}][2^{-3}] $$
 
 > **也见**: [[#补码加减法运算的溢出判断:]]:双符号位（变形补码）
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 编码间转换:
 
 真值及各种编码方式间的互化
@@ -533,6 +584,10 @@ $$ X_{移}=2^{m}+X $$
 
 > **也见**: 会在考 IEEE754 时使用 @[[#IEEE754]]
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ### 机器数编码 - 定点数与浮点数的表示
 
 #### 定点数与浮点数的概念
@@ -554,6 +609,10 @@ $$ X_{移}=2^{m}+X $$
 > **摘录**(图像): @[CA_LQQ_PPT_Binder, p.102](attachment/CA_LQQ_PPT_Binder.pdf#page=102)
 
 <img src="attachment/e978cb0da6f47ed24ca67b4c984dd8a7.png" width="475" alt="">
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 浮点数 - 浮点数的机器格式:
 
@@ -583,6 +642,10 @@ $$ N=\pm \,\mathrm{R}^{E}\times \mathrm{M} $$
 
 <img src="attachment/5ba7d022202d00653a50ce524f6a3a9e.png" width="431" alt="">
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 浮点数 - R=2 的尾数规格化:
 
 > **Ref**: [CA_LQQ_PPT_Binder, p.105](attachment/CA_LQQ_PPT_Binder.pdf#page=105)  
@@ -599,6 +662,11 @@ $$ N=\pm \,\mathrm{R}^{E}\times \mathrm{M} $$
 > **Ao**(图像): @[CA_LQQ_PPT_Binder, p.106](attachment/CA_LQQ_PPT_Binder.pdf#page=106)
 
 <img src="attachment/3cfe0272fba3577bfb6457ccd40c727c.png" width="642" alt="">
+
+> __*Back to*__... <!-- omn@backlinks:v2:31775d37955a5e0d -->
+>
+> - **See also**: @[[#何移位:]]
+> - **Further reading**: @[[#IEEE754 尾数规格化:]]
 
 #### IEEE754
 
@@ -622,9 +690,14 @@ $$ N=\pm \,\mathrm{R}^{E}\times \mathrm{M} $$
 
 <img src="attachment/97fcf83877a71d980a6e939825afe24c.png" width="552" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:66036dcdd24aed85 -->
+> __*Back to*__... <!-- omn@backlinks:v2:dcb6788e0c575185 -->
 >
-> - **Further reading**: @[[#十进制真值到 IEEE754 浮点数格式]]
+> - **See also**(UD):
+>     - @[[#浮点数 - 浮点数的机器格式:]]
+>     - @[[#知识点索引:]]
+> - **Further reading**:
+>     - @[[#十进制真值到 IEEE754 浮点数格式:]]
+>     - @[[#IEEE754 浮点数格式到十进制真值:]]
 
 ###### IEEE754 尾数规格化:
 
@@ -638,9 +711,11 @@ $$ N=\pm \,\mathrm{R}^{E}\times \mathrm{M} $$
 
 <img src="attachment/7b33bf0125525739b86a0b035bbeb3cf.png" width="452" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:0d933f359d4f7baf -->
+> __*Back to*__... <!-- omn@backlinks:v2:18c280fe1527c75b -->
 >
-> - **See also**(UD): @[[#十进制真值到 IEEE754 浮点数格式]]
+> - **See also**(UD):
+>     - @[[#十进制真值到 IEEE754 浮点数格式:]]
+>     - @[[#知识点索引:]]
 
 ###### 十进制真值到 IEEE754 浮点数格式:
 
@@ -762,6 +837,10 @@ $$ \begin{aligned}\,\text{“最多”指令条数}=&(16-上一级指令条数)\
 
 <img src="attachment/3dbe08142b606f8be7c92555952c598a.png" width="457" alt=""> 
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 地址结构:
 
 > **摘录**: [CA_LQQ_PPT_Binder, p.137](attachment/CA_LQQ_PPT_Binder.pdf#page=137)
@@ -815,6 +894,10 @@ $$ \begin{aligned}\,\text{“最多”指令条数}=&(16-上一级指令条数)\
 *地址与操作数*：
 
 - ! 地址的数量并不限定操作数的数量，如使用**隐地址**则一个一地址指令可以操作双操作数
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 #### 寻址方式
 
@@ -875,6 +958,10 @@ $$ \begin{aligned}\,\text{“最多”指令条数}=&(16-上一级指令条数)\
 
   <img src="attachment/e4fd2601c74fa6c2a917870208b7a5cf.png" width="313" alt="">
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 变址与基址:
 
 > **摘录**: [CA_LQQ_PPT_Binder, p.173](attachment/CA_LQQ_PPT_Binder.pdf#page=173)
@@ -892,6 +979,10 @@ $$ \text{S}=((\text{R}_{\text{x}})+\text{D}) $$
 > **摘录**(图像): @[CA_LQQ_PPT_Binder, p.180](attachment/CA_LQQ_PPT_Binder.pdf#page=180)
 
 <img src="attachment/c3758854b3c5f4400d49e90177f75bdf.png" width="475" alt="">
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 浮动编址:
 
@@ -912,11 +1003,19 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 - [CA_LQQ_PPT_Binder, p.185](attachment/CA_LQQ_PPT_Binder.pdf#page=185): 正偏移
 - [CA_LQQ_PPT_Binder, p.186](attachment/CA_LQQ_PPT_Binder.pdf#page=186): 负偏移、溢出
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 寻址方式总结:
 
 > **REC**: [CA_LQQ_PPT_Binder, p.192](attachment/CA_LQQ_PPT_Binder.pdf#page=192)
 
 > **也见**: [[#模型机的指令系统]]: 模型机中的寻址方式
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 减少指令“地址”:
 
@@ -924,6 +1023,10 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 
 - **减少指令中地址数目**：采用**隐地址**
 - **减少地址码的位数**：采用**寄存器型**寻址
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 #### 指令类型
 
@@ -959,6 +1062,10 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 	- **通用的数据传送指令**（**隐式**I/O指令）
 	- 接口中的有关**寄存器**各占一个地址码
 	- 统一编址时则 CPU 根据**地址码**区分一条传送指令访问的是存储器还是 I/O 接口
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ### 总体设计
 
@@ -1045,6 +1152,10 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 
 注意一下与各个系统总线都是连的哪些东西和箭头的方向
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 各类信息传递路径:
 
 > **另见**: 各种模型机中用到的寻址方式对应的数据传递路径
@@ -1052,11 +1163,17 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 
 > **也见**: [[#指令流程与操作时间表]] ：RTL 指令流程和微命令序列
 
+> __*Back to*__... <!-- omn@backlinks:v2:eea23de7375098b0 -->
+>
+> - **See also**(UD):
+>     - @[[#各指令符号:]]
+>     - @[[#知识点索引:]]
+
 ###### 数据通路宽度的影响:
 
 > **前置**:
 > 
-> - [[#存储器常用容量单位]]: 1MB=$2^{？}$B
+> - [[#容量单位与编址方式:|存储器常用容量单位]]: 1MB=$2^{？}$B
 > - [[#寻址方式]]: 间接寻址与直接寻址？
 > - [[#模型机的指令系统]]：模型及的寻址方式？
 > - [[#模型机的CPU组成]]：CPU 的数据通路框图？
@@ -1083,6 +1200,11 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 
 也就是说一个按字编址的 ${16}$ 位机离存储 16MB 的数据还差了 ${7}$ 根地址线（${7}$ 个以 ${2}$ 为基的量级）
 
+> __*Back to*__... <!-- omn@backlinks:v2:ce13f1a3bbca5dbd -->
+>
+> - **Further reading**: @[[#浮动编址:]]
+> - **See also**(UD): @[[#知识点索引:]]
+
 #### 模型机的时序控制方式
 
 ###### 同步控制:
@@ -1099,6 +1221,10 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 *特点*：时序关系比较**简单**，时间安排上可能不经济
 
 *使用场景*：在**CPU内部**或设备内部一般使用同步控制，一般由CPU提供统一时序信号控制部件间信息传送
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 异步控制:
 
@@ -1118,6 +1244,10 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 
 - 对连接CPU、主存、外设的**系统总线**多采用异步控制
 - 同步扩展方式：以同步思想为基础，引入异步应答关系
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ### 控制逻辑
 
@@ -1169,6 +1299,13 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 
 CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的信息是指令还是数据
 
+> __*Back to*__... <!-- omn@backlinks:v2:159e85e206098342 -->
+>
+> - **See also**(UD):
+>     - @[[#执行周期 ET:]]
+>     - @[[#微命令序列:]]
+>     - @[[#知识点索引:]]
+
 ###### 时钟周期:
 
 - 模型机以一次**访存时间**作为时钟周期长度
@@ -1179,6 +1316,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 - 读主存：$\text{M}\rightarrow R_{i}$
 - 内部数据通路传送 $R_{i}\rightarrow R_{j}$
 - 写主存：$\text{MDR}\xlongrightarrow{\text{DB}}\text{M}$
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 工作脉冲:
 
@@ -1191,6 +1332,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 <img src="attachment/f7c7fcfaaf16fb01269d67556b656cb9.png" width="524" alt="">
 
 工作脉冲才是真正意义上的CLK脉冲，其他都可以看做这个脉冲被计数器分频后的上层结构
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 时序系统相关问题:
 
@@ -1207,9 +1352,11 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 - ! 只有一个箭头（寄存器传送）的操作都是能在一个时钟周期内完成的，题目会考有两个箭头的操作，其中 **M–>MDR–>C/D** 是可以在一个时钟周期内完成的， XXX–>MDR–>M 则需要拆成两步完成（原因： M–>MDR 根据[模型机的设计](attachment/CA_LQQ_PPT_Binder.pdf#page=228)采用了**异步置入**的方式，不需要同步定时，实际上只有 MDR–>C/D 在节拍内，而后者设计为同步控制）
 
-> __*Back to*__... <!-- omn@backlinks:v2:a6ece8bd60122be5 -->
+> __*Back to*__... <!-- omn@backlinks:v2:6030462dafb8b670 -->
 >
-> - **See also**(UD): @[[#执行周期 ET:]]
+> - **See also**(UD):
+>     - @[[#执行周期 ET:]]
+>     - @[[#知识点索引:]]
 
 #### 指令流程与操作时间表
 
@@ -1224,6 +1371,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 - $\text{CP}X$ 那些是脉冲型，用于把电平置入寄存器
 - 其他都是电平型，用于提供那个被置入的电平的值
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 各指令符号:
 
@@ -1260,6 +1411,12 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 2. 再按指令类型，对各类指令的ST、DT、ET拟定指令流程与操作时间表
 3. ST、DT、ET的指令流程取决于操作数的寻址方式
 
+> __*Back to*__... <!-- omn@backlinks:v2:1af24b47a353c0c6 -->
+>
+> - **See also**(UD):
+>     - @[[#微命令序列:]]
+>     - @[[#知识点索引:]]
+
 ##### 不同寻址方式的工作周期基础——传送类指令
 
 ###### 取指周期 FT0:
@@ -1278,9 +1435,11 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 > **前置**: 后面的几点按照[[#模型机的指令系统]]来设计
 
-> __*Back to*__... <!-- omn@backlinks:v2:745b920061e8493f -->
+> __*Back to*__... <!-- omn@backlinks:v2:1af24b47a353c0c6 -->
 >
-> - **See also**(UD): @[[#微命令序列:]]
+> - **See also**(UD):
+>     - @[[#微命令序列:]]
+>     - @[[#知识点索引:]]
 
 ###### 源周期 ST:
 
@@ -1302,9 +1461,11 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 变址寻址 `X(R)` 、自增型双间址 `@(R)+` 和自增型间址 `I/(R)+` 中寄存器自增 `X+1–>X` 和从主存取回内容 `M–>MDR–>X` 的两个流程由于数据上没有先后依赖关系，实际可以调换顺序，但出于设计硬件电路的考量，最好要**把同类型操作放在同一时钟周期**，如果要换就要一起换，而题目考的一般都是让你说不能换，理由同上。
 
-> __*Back to*__... <!-- omn@backlinks:v2:8227f762fd75d428 -->
+> __*Back to*__... <!-- omn@backlinks:v2:89d7069566726d5e -->
 >
-> - **See also**(UD): @[[#默写全周期指令流程及微命令:]]
+> - **See also**(UD):
+>     - @[[#默写全周期指令流程及微命令:]]
+>     - @[[#知识点索引:]]
 
 ###### 目的周期 DT:
 
@@ -1321,6 +1482,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 <img src="attachment/63de7127f26fd5e3eeb91ed6728671c2.png" width="644" alt="">
 
 - udst/ 其中 M–>MDR–>MAR 并不代表执行时直接是 `EMAR, R, SMDR, CPMAR`，还是要进过 ALU 那边的一条流程才能打入 MAR
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 执行周期 ET:
 
@@ -1339,6 +1504,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 > **SaOPT**: [[#时序系统相关问题:]]  
 > 从寄存器输入覆写数据 `X–>MDR` 和将数据写入主存的指定单元 `MDR–>M` 需要分成两步进行
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 微命令序列:
 
 将一个指令流程分解成微命令序列，微命令包含**电平型**和**脉冲型**两种，而分解出的序列可看作由**控制部分**和**时序部分**构成，时序部分可以是
@@ -1348,7 +1517,7 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 控制部分根据指令的类型不同可以套下面的公式：
 
-- [[#取指周期 FT0|FT 周期]] 流程固定
+- [[#取指周期 FT0:|FT 周期]] 流程固定
 - 控制数据通路和运算操作的总结：流程为 X–>Z (Z::=A|B|A/B), 传Z|$\text{Z}\pm1$|功能符号逻辑表达式，DM
 	- 选择器A/B的控制信号 AI/BI
 	- ALU功能控制SM
@@ -1363,13 +1532,17 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 > **另见**: `ADD @(R1)+, X(R3)`
 >  [CA_LQQ_PPT_Binder, p.354](attachment/CA_LQQ_PPT_Binder.pdf#page=354) 
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 默写全周期指令流程及微命令:
 
 *个人易错整理-注意事项*：
 
 > [!G] 指令流程默写易错 
 > 
-> - 按照[[#源周期 ST|上述设计]]^[其中的 “*有关 ST1 和 ST2 的顺序*” 小点]，我们需要**先读主存再自增寄存器** `M–>MDR–>X, X+1–>X`
+> - 按照[[#源周期 ST:|上述设计]]^[其中的 “*有关 ST1 和 ST2 的顺序*” 小点]，我们需要**先读主存再自增寄存器** `M–>MDR–>X, X+1–>X`
 > - 变址寻址 `X(R)` 传完 `PC–>MAR` 记得**自增** `PC+1–>PC`
 > - 执行周期中 `MDR–>M` 也需要**使能地址**，除去时序部分的微命令为 `EMAR, W(EMDR)`
 > - 执行周期最后需要从程序计数器**给出下一指令地址** `PC–>MAR`
@@ -1380,6 +1553,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 - 也可能给你部分微命令序列让你写出对应的**指令流程**
 - 或者给你全部微命令序列让你写出对应**汇编指令**
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 访存次数:
 
@@ -1396,6 +1573,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 - 取目的操作数获取主存地址**并没有访存操作** R1–>MAR
 - **执行周期写主存**一次  **MDR–>M**
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ##### 其他类型指令的全工作周期
 
 ###### 双操作数指令全周期:
@@ -1411,6 +1592,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 [CA_LQQ_PPT_Binder, p.354](attachment/CA_LQQ_PPT_Binder.pdf#page=354)
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 单操作数指令全周期:
 
 - 直接跳过 ST（$\text{SR}$）
@@ -1425,6 +1610,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 [CA_LQQ_PPT_Binder, p.361](attachment/CA_LQQ_PPT_Binder.pdf#page=361)
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### JMP/RST指令全周期(NOTSEEN):
 
 [CA_LQQ_PPT_Binder, p.362](attachment/CA_LQQ_PPT_Binder.pdf#page=362)
@@ -1437,6 +1626,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 [CA_LQQ_PPT_Binder, p.364](attachment/CA_LQQ_PPT_Binder.pdf#page=364)
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### JSR指令全周期(NOTSEEN):
 
 [CA_LQQ_PPT_Binder, p.365](attachment/CA_LQQ_PPT_Binder.pdf#page=365)
@@ -1448,6 +1641,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 <u>例题</u>:
 
 [CA_LQQ_PPT_Binder, p.367](attachment/CA_LQQ_PPT_Binder.pdf#page=367)
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 #### 组合逻辑控制器:
 
@@ -1483,6 +1680,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 <img src="attachment/a9e252dfd363caff780eba5ab34bf24e.png" width="435" alt="">
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 组合逻辑控制的设计思想与缺陷(RARELY):
 
 *逻辑设计*：
@@ -1492,6 +1693,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 *设计思想与缺陷*：
 
 [CA_LQQ_PPT_Binder, p.380](attachment/CA_LQQ_PPT_Binder.pdf#page=380)
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 #### 微程序控制器
 
@@ -1519,12 +1724,20 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 > **摘录**(图像): @[CA_LQQ_PPT_Binder, p.384](attachment/CA_LQQ_PPT_Binder.pdf#page=384)
 
 <img src="attachment/e3aaa4f1e536ffb0a83936e55ca52ee7.png" width="460" alt=""><br>
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 ###### 微命令的产生方式:
 
 微命令是组合逻辑控制器和微程序控制器共同使用的用于操作硬件的具体信号，他们在了两个控制器中的产生方式不同：
 
 - **组合逻辑控制器**：用**门电路**产生微命令（序列）
 - **微程序控制器**：用中我们从CM中取出**微程序**，其中的每条**微指令译码**得到对应的微命令序列
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 微程序控制器:
 
@@ -1541,12 +1754,20 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 > **CoOPT**: 控存的内容结构：[CA_LQQ_PPT_Binder, p.393](attachment/CA_LQQ_PPT_Binder.pdf#page=393)
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 微程序控制器工作过程(NOTSEEN):
 
 > **另见**: [CA_LQQ_PPT_Binder, p.393](attachment/CA_LQQ_PPT_Binder.pdf#page=393)
 
 - **增量方式**：以顺序执行为主，辅以各种常规转移方式
 - **断定方式**：由直接给定部分和条件断定相结合形成微地址
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 微程序控制器设计思想与优缺点:
 
@@ -1558,6 +1779,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 - 速度较**慢**，执行效率不高
 - **简化**控制器的设计与结构，设计效率高、易于修改扩展
 - 适用于速度要求不高、功能较复杂的情况
+
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
 
 ### 算术逻辑
 
@@ -1595,6 +1820,10 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 <u>考点</u>：加法器的运算速度不仅与**全加器的运算速度**有关，更主要的因素是取决于**进位传递速度**。
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 加法器进位链:
 
 > **X2REC**: [CA_LQQ_PPT_Binder, p.269](attachment/CA_LQQ_PPT_Binder.pdf#page=269) 
@@ -1618,6 +1847,10 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 > **OPT**: [CA_LQQ_PPT_Binder, p.272](attachment/CA_LQQ_PPT_Binder.pdf#page=272): NOTSEEN
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 #### 运算方法
 
 - **定点加减法**
@@ -1629,11 +1862,11 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 - **定点乘法**
 	- 手算二进制乘法 [CA_LQQ_PPT_Binder, p.298](attachment/CA_LQQ_PPT_Binder.pdf#page=298)
 	- 机器实现的问题 [CA_LQQ_PPT_Binder, p.298](attachment/CA_LQQ_PPT_Binder.pdf#page=298)
-	- [[#原码一位乘法]]
+	- [[#原码一位乘法:]]
 - **定点除法**
 	- 手算二进制除法 [CA_LQQ_PPT_Binder, p.305](attachment/CA_LQQ_PPT_Binder.pdf#page=305)
 	- 机器实现的问题 [CA_LQQ_PPT_Binder, p.306](attachment/CA_LQQ_PPT_Binder.pdf#page=306)
-	- [[#原码不恢复余数除法]]
+	- [[#原码不恢复余数除法:]]
 
 ###### 不同数制下的加减法:
 
@@ -1645,9 +1878,10 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 十六进制的加减法仿照十进制的分位来减，遇到在A-E范围内计算的就数手指
 
-> __*Back to*__... <!-- omn@backlinks:v2:dd5c906e9e5f1afb -->
+> __*Back to*__... <!-- omn@backlinks:v2:bcb48a2100f8bc75 -->
 >
-> - **See also**: @[[#数制系统:]]
+> - **Further reading**: @[[#不同容量芯片组合的逻辑设计(例题):]]
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 补码加减法运算的溢出判断:
 
@@ -1664,9 +1898,10 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 <img src="attachment/e6ef0c7b7e7c98baff12998f1936e819.png" width="433" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:9e8e31b35f0b2ff3 -->
+> __*Back to*__... <!-- omn@backlinks:v2:b669b7725236fea4 -->
 >
 > - **See also**: @[[#补码:]]
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 原码一位乘法:
 
@@ -1679,13 +1914,14 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 <u>例题</u>:
 
-> **摘录**(图像): @(MISSING:`作业3.pdf`)（第四题，手写解答）
+> **摘录**(图像): @[作业3, p.4](attachment/作业3.pdf#page=4)（第四题，手写解答）
 
 <img src="attachment/74b4fe8b434bef4d7c1d9ff34749ca2c.png" width="263" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:c674113d2118dddb -->
+> __*Back to*__... <!-- omn@backlinks:v2:0fbc156eb7bc3775 -->
 >
 > - **See also**: @[[#何移位:]]
+> - **See also**(UD): @[[#知识点索引:]]
 
 ###### 原码不恢复余数除法:
 
@@ -1710,9 +1946,10 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 <img src="attachment/0b8450cac257b1108e8a38d626d31296.png" width="324" alt="">
 
-> __*Back to*__... <!-- omn@backlinks:v2:c674113d2118dddb -->
+> __*Back to*__... <!-- omn@backlinks:v2:0fbc156eb7bc3775 -->
 >
 > - **See also**: @[[#何移位:]]
+> - **See also**(UD): @[[#知识点索引:]]
 
 ### MIPS32 架构(NOUSE)
 
@@ -1790,11 +2027,11 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 *三级存储结构*：
 
-> **X2**(img): @[CA_LQQ_PPT_Binder, p.471](attachment/CA_LQQ_PPT_Binder.pdf#page=471)
+> **摘录**(图像): @[CA_LQQ_PPT_Binder, p.471](attachment/CA_LQQ_PPT_Binder.pdf#page=471)
 
 <img src="attachment/59a977ee6cc7cb12da83f9a24877f243.png" width="245" alt="">
 
-> **Sa**: @[[#计算机三级存储体系]]
+> **也见**: @[[#计算机三级存储体系]]
 
 *特性对比*：
 
@@ -1818,12 +2055,12 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 - <u>按信息存储原理分类</u>: @[CA_LQQ_PPT_Binder, p.485](attachment/CA_LQQ_PPT_Binder.pdf#page=485)
 	- 静态存储器 **SRAM** （静态MOS型）
 	- 动态存储器 **DRAM** （动态MOS型）
-- 存储芯片 $n\mathrm{K}\times m \mathrm{b}$ (记号) @[[#存储芯片规格]]
+- 存储芯片 $n\mathrm{K}\times m \mathrm{b}$ (记号) @[[#存储芯片规格:]]
 - <u>SRAM</u>:
 	- 六管单元电路存储元 @[CA_LQQ_PPT_Binder, p.486](attachment/CA_LQQ_PPT_Binder.pdf#page=486)
-	- <u>存储芯片</u>: #Pending 
-		- **SRAM 2114** @[[#SRAM 2114:]]
-		- SRAM 6264 @[CA_LQQ_PPT_Binder, p.488](attachment/CA_LQQ_PPT_Binder.pdf#page=488)
+	- <u>存储芯片</u>: @[[#SRAM 常用芯片:]]
+		- **SRAM 2114** 
+		- SRAM 6264
 - <u>DRAM</u>: @[CA_LQQ_PPT_Binder, p.489](attachment/CA_LQQ_PPT_Binder.pdf#page=489)
 	- DRAM 存储原理 @[CA_LQQ_PPT_Binder, p.489](attachment/CA_LQQ_PPT_Binder.pdf#page=489)
 	- 刷新 @[CA_LQQ_PPT_Binder, p.489](attachment/CA_LQQ_PPT_Binder.pdf#page=489)
@@ -1834,7 +2071,7 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 	- 单管单元 @[CA_LQQ_PPT_Binder, p.496](attachment/CA_LQQ_PPT_Binder.pdf#page=496) #Pending 
 		- 单管单元的工作 @[CA_LQQ_PPT_Binder, p.497](attachment/CA_LQQ_PPT_Binder.pdf#page=497)
 	- DRAM 2164 @[CA_LQQ_PPT_Binder, p.498](attachment/CA_LQQ_PPT_Binder.pdf#page=498) #Pending 
-- 逻辑设计 @[[#确定芯片排列]] @[CA_LQQ_PPT_Binder, p.503](attachment/CA_LQQ_PPT_Binder.pdf#page=503)
+- 逻辑设计 @[[#确定芯片排列:]] @[CA_LQQ_PPT_Binder, p.503](attachment/CA_LQQ_PPT_Binder.pdf#page=503)
 	- 片选地址译码 @[CA_LQQ_PPT_Binder, p.511](attachment/CA_LQQ_PPT_Binder.pdf#page=511)
 	- <u>片选译码电路</u>
 		- 基本逻辑门 @[CA_LQQ_PPT_Binder, p.517](attachment/CA_LQQ_PPT_Binder.pdf#page=517)
@@ -1844,12 +2081,11 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 		- **全地址译码** @[[#全地址译码设计:]]
 		- **部分地址译码** @[[#部分地址译码设计:]]
 		- 线译码 @[CA_LQQ_PPT_Binder, p.515](attachment/CA_LQQ_PPT_Binder.pdf#page=515)
-- 动态存储器的刷新 @[CA_LQQ_PPT_Binder, p.538](attachment/CA_LQQ_PPT_Binder.pdf#page=538)
+- <u>动态存储器的刷新</u> @[CA_LQQ_PPT_Binder, p.538](attachment/CA_LQQ_PPT_Binder.pdf#page=538)
 	- **刷新**
 	- **重写**
-	- 按行刷新 @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
-		- 最大刷新间隔
-		- 刷新周期
+	- **最大刷新间隔** $2\mathrm{ms}$ @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
+	- 刷新周期 @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
 	- <u>刷新周期安排</u>
 		- 集中刷新 @[CA_LQQ_PPT_Binder, p.540](attachment/CA_LQQ_PPT_Binder.pdf#page=540)
 		- 分散刷新 @[CA_LQQ_PPT_Binder, p.541](attachment/CA_LQQ_PPT_Binder.pdf#page=541)
@@ -1857,9 +2093,9 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 			- 异步刷新间隔计算 @[CA_LQQ_PPT_Binder, p.542](attachment/CA_LQQ_PPT_Binder.pdf#page=542)
 - 主存储器的校验 @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
 	- 冗余校验
-	- **奇偶校验** @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
-		- 奇校验
-		- 偶校验
+	- 校验码
+	- **奇校验** @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
+	- **偶校验** @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
 	- 偶校验逻辑电路 @[CA_LQQ_PPT_Binder, p.545](attachment/CA_LQQ_PPT_Binder.pdf#page=545)
 
 *知识点*：
@@ -1900,6 +2136,14 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 - $8\mathrm{KB}=2^{13}$ $\dashrightarrow$ `A12~A0`
 - $16\mathrm{KB}=2^{14}$ $\dashrightarrow$ `A13~A0`
 - ...
+
+> __*Back to*__... <!-- omn@backlinks:v2:58fa6ef7cc8c55ee -->
+>
+> - **Further reading**:
+>     - @[[#数据通路宽度的影响:]]
+>     - @[[#确定芯片排列:]]
+>     - @[[#不同容量芯片组合的逻辑设计(例题):]]
+> - **See also**(UD): @[[#存储芯片规格:]]
 
 ###### 存储层次:
 
@@ -1949,6 +2193,12 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 - **读**：芯片在 `D3~D0` 上输出 `1010`，单元内容不变。
 - **写**：若外部在 `D3~D0` 上送入 `0110`，则写完后再读 `001H`，得到的就是 `0110`。
 
+> __*Back to*__... <!-- omn@backlinks:v2:26856d4e67948160 -->
+>
+> - **Further reading**:
+>     - @[[#存储芯片规格:]]
+>     - @[[#SRAM 常用芯片:]]
+
 ###### 存储芯片规格:
 
 *规格记号的意味*：
@@ -1958,7 +2208,7 @@ $n\mathrm{K}\times m \mathrm{b}$ 或 $n\mathrm{K}\times m$ 表示存储芯片的
 - $n\mathrm K$：存储单元的数量，即可寻址的单元数。
 - $m \mathrm{b}$：每个存储单元存储的二进制位数，即一次读写的数据位数。
 
-注意总容量按 KB (前字节)计算时公式为 $\dfrac{n\times m}{8}$（规格里是 Kb @[[#容量单位与编址方式]]）
+注意总容量按 KB (前字节)计算时公式为 $\dfrac{n\times m}{8}$（规格里是 Kb @[[#容量单位与编址方式:]]）
 
 <u>示例</u>:
 
@@ -1970,7 +2220,7 @@ $n\mathrm{K}\times m \mathrm{b}$ 或 $n\mathrm{K}\times m$ 表示存储芯片的
 
 *与数据线和地址线的关系*：
 
-> **Pre**: @[[#数据线和地址线:]]
+> **前置**: @[[#数据线和地址线:]]
 
 - **地址位数**：$\log_2(n\times1024)$  
   **字数**对应的是**地址线**。字数越多，也就是存储单元越多，需要用来区分存储单元的地址位数越多。
@@ -1996,27 +2246,60 @@ A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K
 
 以 `0` 为基开始编址也是后面题目给出的地址都是啥啥 `FFH` 的原因
 
-###### SRAM 2114:
+> __*Back to*__... <!-- omn@backlinks:v2:7762334d2dbdeed3 -->
+>
+> - **Further reading**:
+>     - @[[#SRAM 常用芯片:]]
+>     - @[[#确定芯片排列:]]
+> - **See also**(UD): @[[#知识点索引:]]
 
-> **X2**(img): @[CA_LQQ_PPT_Binder, p.487](attachment/CA_LQQ_PPT_Binder.pdf#page=487)
+###### SRAM 常用芯片:
+
+> **前置**:
+> 
+> - @[[#数据线和地址线:]]
+> - @[[#存储芯片规格:]]
+
+*SRAM 2114*:
+
+> **摘录**(图像): @[CA_LQQ_PPT_Binder, p.487](attachment/CA_LQQ_PPT_Binder.pdf#page=487)
 
 <img src="attachment/3595e312a67268f162ba4f7d63011d2b.png" width="305" alt="">
 
 - 地址端 `A9~A0`
 - 数据端 `D3~D0`
 - 控制端: 都是低电平有效（比如在上图 `10` 号端口输入 `0` 则写使能；可以理解为输入 $\mathrm{WE}=0$ 则有 $\overline{\mathrm{WE}}=1$ $\dashrightarrow$ `1` 激活这个端口的功能）
-	- 片选 $\mathrm{\overline{CS}}$
-	- 写使能 $\mathrm{\overline{WE}}$
+	- 片选 $\mathrm{\overline{CS}}$: 有效时**选中芯片**
+	- 写使能 $\mathrm{\overline{WE}}$: 有效时**允许写入芯片**
 - 电源相关 VCC GND
+
+*SRAM 6264*:
+
+> **摘录**(图像): @[CA_LQQ_PPT_Binder, p.488](attachment/CA_LQQ_PPT_Binder.pdf#page=488)
+
+<img src="attachment/520002406a4b3f51db73a96d05615482.png" width="273" alt="">
+
+> __*Back to*__... <!-- omn@backlinks:v2:2d6cbd9b890df165 -->
+>
+> - **Further reading**: @[[#确定芯片排列:]]
+
+
 
 ###### 74LS138:
 
-> **X2**(img): @[CA_LQQ_PPT_Binder, p.512](attachment/CA_LQQ_PPT_Binder.pdf#page=512)
+> **摘录**(图像): @[CA_LQQ_PPT_Binder, p.512](attachment/CA_LQQ_PPT_Binder.pdf#page=512)
 
 <img src="attachment/2f01aad90f8fbeb7762b4507655e1c40.png" width="687" alt="">
 
 - **使能端**：译码器**仅在 `G1 /G2A /G2B = 100` 时正常工作**
 - **输入端**：输入越大，`0` 处在的位置从 $\overline{Y_{0}}$ 到 $\overline{Y_{7}}$ 移动 ($\overline{Y_{输入值}}=0$)
+
+> __*Back to*__... <!-- omn@backlinks:v2:f837f59d33aa7334 -->
+>
+> - **See also**(UD): @[[#确定全地址译码电路逻辑:]]
+> - **Further reading**:
+>     - @[[#全地址译码设计:]]
+>     - @[[#部分地址译码设计:]]
 
 #### 全地址译码的主存逻辑设计
 
@@ -2029,11 +2312,11 @@ A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K
 
 ###### 确定芯片排列:
 
-> **Pre**:
+> **前置**:
 > 
 > - @[[#容量单位与编址方式:]]
 > - @[[#存储芯片规格:]]
-> - @[[#SRAM 2114:]]
+> - @[[#SRAM 常用芯片:]]
 
 *计算芯片数*：
 
@@ -2073,7 +2356,18 @@ A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K
 
 - 同种芯片组合 @[CA_LQQ_PPT_Binder, p.505](attachment/CA_LQQ_PPT_Binder.pdf#page=505)
 
+> __*Back to*__... <!-- omn@backlinks:v2:3bac5946e51f3684 -->
+>
+> - **Further reading**:
+>     - @[[#确定地址总线分配:]]
+>     - @[[#不同容量芯片组合的逻辑设计(例题):]]
+>     - @[[#全地址译码设计:]]
+> - **Related knowledge**: @[[#不同容量芯片组合的逻辑设计(例题):]]
+> - **See also**(UD): @[[#知识点索引:]]
+
 ###### 确定地址总线分配:
+
+> **前置**: @[[#确定芯片排列:]]
 
 给定 CPU 提供的**地址总线** `Ax~Ay`，要求将总线的每一位正确分配到选用的存储芯片的地址端口上。根据以下步骤确定：
 
@@ -2082,16 +2376,23 @@ A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K
    然后**每个芯片**的地址端都连选出来这些地址线
    > e.g., 每片 2114 的规格为 $1\mathrm{K}\times 4 \mathrm{b}$，即 $n_0=1$，片内有 $1\times 1024=2^{10}$ 个存储单元，故 $a=\log_2(1024n_0)=10$。将 CPU 的低 10 位地址线 `A9~A0` 分别接到**全部 8 片** 2114 的同名地址端。
 2. 根据题意判断：
-	- 如果题目明说了是**全地址译码**且给出了**地址范围**，那就直接下一步 @[[#确定译码电路逻辑:]]
-	- 如果题目**没有明说译码方式**：  
+	- 如果题目明说了是**全地址译码**且给出了**地址范围**，那就直接下一步 @[[#确定全地址译码电路逻辑:]]
+	- 如果题目**没有明说译码方式**：自行设计合理的片选译码电路
 		1. 根据排列的组数 $n=\dfrac{n_{1}}{n_{0}}$，计算出需要**分给片选的地址线位数*至少*为**
 		   $$ (\text{片选})c=\log_{2}n $$
 		   （$n$ 需要按 $2^{k}$ 向上取整）  
-		2. 从低位开始，在剩余的地址总线中选出 $c$ 位按真值表组合直接确定每一组片选信号 $\mathrm{\overline{CS}}$ 的连接
+		2. 从低位开始，在剩余的地址总线中选出 $c$ 位按**真值表组合**直接确定每一组片选信号 $\mathrm{\overline{CS}}$ 的连接  
+		
+		另：**芯片规格不同情况**的 *特殊情况* 处理 @[[#不同容量芯片组合的逻辑设计(例题):]] 
 
 <u>例题</u>:
 
 - 没有明说译码方式 @[CA_LQQ_PPT_Binder, p.506](attachment/CA_LQQ_PPT_Binder.pdf#page=506)
+
+> __*Back to*__... <!-- omn@backlinks:v2:31692b717ea84187 -->
+>
+> - **Further reading**: @[[#不同容量芯片组合的逻辑设计(例题):]]
+> - **Related knowledge**: @[[#不同容量芯片组合的逻辑设计(例题):]]
 
 ###### 确定全地址译码电路逻辑:
 
@@ -2158,13 +2459,23 @@ A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K
 
 <u>例题</u>:
 
-> **X2**(img): @[CA_LQQ_PPT_Binder, p.517](attachment/CA_LQQ_PPT_Binder.pdf#page=517)
+> **摘录**(图像): @[CA_LQQ_PPT_Binder, p.517](attachment/CA_LQQ_PPT_Binder.pdf#page=517)
 
 <img src="attachment/6ba24a304a699122c91f84e2a5cc196e.png" width="316" alt="">
 
-> **X2**(img): @[CA_LQQ_PPT_Binder, p.518](attachment/CA_LQQ_PPT_Binder.pdf#page=518)
+> **摘录**(图像): @[CA_LQQ_PPT_Binder, p.518](attachment/CA_LQQ_PPT_Binder.pdf#page=518)
 
 <img src="attachment/27f5faee890ab2d93d4abf8e8d4cd69f.png" width="320" alt="">
+
+<u>例题</u>: 根据**电路连接反过来推出地址范围**
+
+> **摘录**(图像): @[[ca-asgn#4-5-1. 反推地址范围与补接片选电路|“作业 4 - 五、1.”]]
+
+<img src="attachment/6f4c674360ef660806d8024284a5afe1.png" width="524" alt="">
+
+> __*Back to*__... <!-- omn@backlinks:v2:acb3bfbbcded89e3 -->
+>
+> - **See also**(UD): @[[#确定全地址译码电路逻辑:]]
 
 ###### "访存有效信号" 的确定:
 
@@ -2186,9 +2497,65 @@ A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K
 
 结果就是用一个**与非门**表示 $E$
 
-> **X2**(img): @[CA_LQQ_PPT_Binder, p.518](attachment/CA_LQQ_PPT_Binder.pdf#page=518)
+> **摘录**(图像): @[CA_LQQ_PPT_Binder, p.518](attachment/CA_LQQ_PPT_Binder.pdf#page=518)
 
 <img src="attachment/ad2d7e5015e328e13bed70c2b0f00853.png" width="235" alt="">
+
+> __*Back to*__... <!-- omn@backlinks:v2:ffe905c6d7946adb -->
+>
+> - **See also**(UD): @[[#片选组合电路设计:]]
+
+#### 其他类型的主存逻辑设计
+
+###### 不同容量芯片组合的逻辑设计(例题):
+
+> **前置**:
+> 
+> - $2^{n}\mathrm{B}$ @[[#计算机主要性能指标:]]
+> - 按字节编址 @[[#容量单位与编址方式:]]
+> - @[[#确定芯片排列:]]
+> - @[[#确定地址总线分配:]]
+> - 十六进制加法 @[[#不同数制下的加减法:]]
+
+<u>例题</u>:
+
+> **Ao**: 课件忘记说明字长为 8 了 @[CA_LQQ_PPT_Binder, p.508-510](attachment/CA_LQQ_PPT_Binder.pdf#page=508)
+
+1. 目标规格由**地址范围**给出，需要据此计算得到**目标容量**  
+   根据十六进制的首末地址，这里**按字节编址**，则
+   $$ N=(\text{末地址}+1)-\text{首地址},\qquad (\text{容量,KB})\;b=\frac{N\cdot u}{1024} $$
+   其中 $u=1$（表示一个地址对应一字节）
+   > e.g., 按字节编址，分别算 ROM、RAM 两区：
+   > - ROM 区 `0000H~07FFH`，共 `(07FFH + 1) - 0000H = 0800H` 个地址，即 **2 KB**。
+   > - RAM 区 `0800H~13FFH`，共 `(13FFH + 1) - 0800H = 0C00H` 个地址，即 **3 KB**。
+2. **分配芯片和地址空间**：按照 [[#确定芯片排列:]] 的方法，给每个存储区间分配存储芯片，遵循**从低到高，先大后小**的原则。地址使用以下公式计算（十六进制加减法）:
+   $$ \text{本组末地址}=\text{本组首地址}+芯片容量-1,\qquad \text{下一组首地址}=\text{本组末地址}+1 $$
+   > e.g., RAM 区需要 3KB，给出了 2KB, 1KB 的芯片，那就从 RAM 区的地址低端 `0800H` 开始，先用 2KB 的大芯片填（占用 `0800H~0FFFH`, 2KB），再用 1KB 的芯片填充剩下的 1KB 空间（`1000H~13FFFH`, 1KB）
+3. **确定片内地址和片选逻辑**：
+	- *片内地址*：根据 [[#确定地址总线分配:]] 的方法分配
+	   > e.g., 两片 2K 的各接 `A10~A0`（11 位），1K 的只接 `A9~A0`（10 位）
+	
+	- *片选逻辑*：由于**各组大小不同**，光看组数算不出每组的片选位数（[[#确定地址总线分配:|原链接]]中的 *特殊情况*）现在需要将**容量小的芯片没用到的地址位加入片选位**（原因见下文）
+	   > e.g., 两片 2K 的 RAM、ROM 各接 `A10~A0`（11 位），1K RAM 的只接 `A9~A0`（10 位）
+	   > - 2 KB ROM，`0000H~07FFH` 对应 `00X`，$CS_0=\overline{A_{12}}\,\overline{A_{11}}$。
+	   > - 2 KB RAM，`0800H~0FFFH` 对应 `01X`，$CS_1=\overline{A_{12}}A_{11}$。
+	   > - 1 KB RAM，`1000H~13FFH` 对应 `100`，$CS_2=A_{12}\overline{A_{11}}\,\boxed{\overline{A_{10}}}$ (没用到的 $A_{10}$ 加入片选中)
+	   > 
+1. **主存与 CPU 的连接**
+
+*需要将未用地址位加入片选位的原因*：
+
+在上面的片选逻辑确定种，最后一片若只看 `A12 A11 = 10`，则 `1400H~17FFH` 也会选中它。加上 `A10 = 0` 就只取这个 2K 块的前 1K。
+
+> e.g., 若把 `0800H~0FFFH` 的 2 KB RAM 换成两片 1 KB RAM，两片都有 `A12 A11 = 01`，还得靠 `A10` 区分:
+> 
+> - 前一片 `0800H~0BFFH` 的片选条件为 $A_{12}\overline{A_{11}}\,\overline{A_{10}}$
+> - 后一片 `0C00H~0FFFH` 的片选条件为 $A_{12}\overline{A_{11}}\,A_{10}$
+
+> __*Back to*__... <!-- omn@backlinks:v2:46d6bf80bb143254 -->
+>
+> - **See also**(UD): @[[#确定地址总线分配:]]
+> - **Further reading**: @[[#全地址译码设计:]]
 
 ### 磁表面存储器 #Pending
 
@@ -2248,6 +2615,10 @@ A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K
 - 译码与纠错 @[CA_LQQ_PPT_Binder, p.572](attachment/CA_LQQ_PPT_Binder.pdf#page=572)
 	- 单比特纠错
 
+> __*Back to*__... <!-- omn@backlinks:v2:4ed19295f8dc1e3a -->
+>
+> - **See also**(UD): @[[#知识点索引:]]
+
 ### 计算机三级存储体系
 
 - 三级存储结构 @[CA_LQQ_PPT_Binder, p.574](attachment/CA_LQQ_PPT_Binder.pdf#page=574)
@@ -2274,3 +2645,9 @@ A9~A0 = 0000000001 → 001H  │ 1 │ 0 │ 1 │ 0 │  │ 1024 个单元 (1K
 - 主存与外存的映射 @[CA_LQQ_PPT_Binder, p.580](attachment/CA_LQQ_PPT_Binder.pdf#page=580)
 	- 虚拟存储器
 	- 虚实地址映射
+
+## 练习题
+
+依旧没得期末真题，下面是 LQQ 的全部作业题汇总：
+
+> **To**: @[[ca-asgn|作业答案全解]]

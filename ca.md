@@ -4,12 +4,27 @@
 
 - [x] chap1
 - [x] chap2
-- [ ] chap3(pending review)
-- [ ] chap4(pending full content)
-- [ ] chap5
+- [x] chap3
+- [x] chap4
+- [x] chap5
+- [ ] chap3-5 review
 - [ ] sum
 - [x] questions (!nearly, not reviewed)
 - [x] backlink cross-update
+
+*快速修复*：如果课件的链接打不开，可能是忘记改掉本地绝对路径了。可以叫 AI 在笔记 `ca.md` 内跑这个妙妙正则表达式
+
+```js
+%s/\[\[file:(C:|D:(?:\/Obsidian)?)\/__VAULTS\//[[file:..\/..\//g
+```
+
+在 `ca-asgn.md` 内：
+
+```js
+%s/\[\[file:(C:|D:(?:\/Obsidian)?)\/__VAULTS\//[[file:..\/..\/..\//g
+```
+
+---
 
 ## 第一章 概论
 
@@ -41,8 +56,8 @@
 		- 控制器 CU
 		- 运算器 ALU
 	- 存储器 @[[#存储器结构:]]
-		- 主存(内存)
-		- 辅存(外存)
+		- **主存**(**内存**)
+		- **辅存**(**外存**)
 	- 总线 @[CA_LQQ_PPT_Binder, p.34](attachment/CA_LQQ_PPT_Binder.pdf#page=34)
 	- (I/O) 接口
 - **基本字长**: @[CA_LQQ_PPT_Binder, p.45](attachment/CA_LQQ_PPT_Binder.pdf#page=45)
@@ -1261,6 +1276,8 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 
 若主存按字编址，**数据总线**宽度小于一“字”的宽度，则对于间接寻址和主存直接寻址，一次无法将整个“字”的数据取回，需要分次取回会**增加访存次数**；同样对于地址总线，如果间址方式的地址无法一次直接打入地址总线，需要分次打入会增加一条指令中某些工作周期的时钟周期数
 
+#Pending 具体如何延长？（期中考考了两题）
+
 <u>例题</u>:
 
 ```txt
@@ -1351,6 +1368,8 @@ $$ \text{S}=((\text{PC})_{\text{next}}+\text{D}) $$
 - **工作脉冲**（定时脉冲）
 
 所有工作周期加一起，即一条指令的执行时间叫做**指令周期**
+
+> **也见**: @[[#总线]]
 
 *三级时序波形图*：[CA_LQQ_PPT_Binder, p.328](attachment/CA_LQQ_PPT_Binder.pdf#page=328)
 
@@ -1577,7 +1596,6 @@ CPU 依据时序系统中的**时间标志**来判断从数据总线上获取的
 
 - ! @(R)+ 中绕过了暂存器直接送到MAR（M–>MDR–>MAR）
 - ! 使用暂存器 D
-
 
 > **摘录**(图像): @[CA_LQQ_PPT_Binder, p.347](attachment/CA_LQQ_PPT_Binder.pdf#page=347)
 
@@ -2151,17 +2169,24 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 *知识点*：
 
+- <u>各级存储器存储的内容</u>:
+	- **主存**: 能由 CPU **直接编程访问**，存放当前CPU需要**执行的程序与需要处理的数据** @[CA_LQQ_PPT_Binder, p.473](attachment/CA_LQQ_PPT_Binder.pdf#page=473)
+	- **Cache**: 存放**即将要使用的程序与数据**，作为主存中当前**活跃指令和数据的副本** @[CA_LQQ_PPT_Binder, p.474](attachment/CA_LQQ_PPT_Binder.pdf#page=474)
+	- **外存**: 存放需要**长期保存**、但**暂不使用**的大量程序与数据 @[CA_LQQ_PPT_Binder, p.472](attachment/CA_LQQ_PPT_Binder.pdf#page=472)
 - 程序与数据只有进入**主存**才能真正运行，外存储器用作后援 @[CA_LQQ_PPT_Binder, p.472](attachment/CA_LQQ_PPT_Binder.pdf#page=472)
 - <u>存储介质和应用范围</u>：
 	- **半导体**存储器主要作**主存**和**高速缓存** @[CA_LQQ_PPT_Binder, p.475](attachment/CA_LQQ_PPT_Binder.pdf#page=475)
 	- **磁表面**存储器和**光盘**存储器主要作**外存** @[CA_LQQ_PPT_Binder, p.476-477](attachment/CA_LQQ_PPT_Binder.pdf#page=476)
-- <u>访问方式/存储器类型</u>: @[[#存储器类型对比:]]
+- <u>访问方式/存储器类型</u>:
+	- @[[#存储器类型/按存储介质分类:]]
+	- @[[#存储器类型/按访问方式分类:]]
+	- @[[#存储器类型/按掉电信息保持性分类:]]
 - <u>存储器相关名词区分</u>：
 	- **SRAM** 和 **DRAM**都是 RAM，按读写特性均属于 RWM @[CA_LQQ_PPT_Binder, p.479](attachment/CA_LQQ_PPT_Binder.pdf#page=479) @[CA_LQQ_PPT_Binder, p.485](attachment/CA_LQQ_PPT_Binder.pdf#page=485)
 	- **ROM** 是 RAM 的一种类型，与 RWM 相对 @[CA_LQQ_PPT_Binder, p.479](attachment/CA_LQQ_PPT_Binder.pdf#page=479)
 	- **固存**和**闪存**都属于 ROM @[CA_LQQ_PPT_Binder, p.479](attachment/CA_LQQ_PPT_Binder.pdf#page=479)
 	- **ROM** 并非完全不可写，“**只读**”表示正常使用时以读取为主，写入需专门的编程操作 @[CA_LQQ_PPT_Binder, p.479](attachment/CA_LQQ_PPT_Binder.pdf#page=479)
-	- **光盘**、**机械硬盘**、**磁盘**、**磁带**所属的存储器类型：[[#存储器类型对比:]]
+	- **光盘**、**机械硬盘**、**磁盘**、**磁带**所属的存储器类型：[[#存储器类型/按存储介质分类]]
 
 ###### 三级存储器对比:
 
@@ -2192,22 +2217,50 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 >     - @[[ca-asgn#4-3-3. 磁盘与辅存]]
 >     - @[[ca-asgn#4-3-10. 分层存储的目的]]
 
-###### 存储器类型对比:
+###### 存储器类型/按存储介质分类:
 
-*总结表*：
+> **Ref**: @[CA_LQQ_PPT_Binder, p.475](attachment/CA_LQQ_PPT_Binder.pdf#page=475)
 
-| 类型               | 典型例子                  | 访问特点           |
-| ---------------- | --------------------- | -------------- |
-| **RAM**（随机访问存储器） | 半导体存储器：主存、高速缓存（Cache） | 访问时间与地址无关      |
-| **SAM**（顺序访问存储器） | 磁带                    | 顺序查找 → 读写      |
-| **DAM**（直接访问存储器） | 磁盘（机械硬盘）、光盘           | 寻道 → 旋转等待 → 读写 |
+| 类型         | 典型例子                            | 存储原理                |
+| ---------- | ------------------------------- | ------------------- |
+| **半导体存储器** | SRAM（可用于高速缓存）、DRAM（可用于主存）       | 用半导体电路的不同状态表示信息     |
+| **磁表面存储器** | 磁带、磁卡、软盘、机械硬盘                   | 用磁性材料的不同磁化方向表示信息    |
+| **光盘存储器**  | 只读光盘（CD-ROM）、一次写入光盘（WORM）、可重写光盘 | 通过激光检测盘面反射光的变化来读取信息 |
 
-*知识点*：
+<u>例题</u>: @[[ca-asgn#4-2-7. 按存储介质分类]]
+
+###### 存储器类型/按访问方式分类:
+
+> **Ref**: @[CA_LQQ_PPT_Binder, p.478](attachment/CA_LQQ_PPT_Binder.pdf#page=478)
+
+| 类型                   | 典型例子                  | 访问特点           |
+| -------------------- | --------------------- | -------------- |
+| **RAM**（**随机**访问存储器） | 半导体存储器：主存、高速缓存（Cache） | 访问时间与地址无关      |
+| **SAM**（**顺序**访问存储器） | 磁带                    | 顺序查找 → 读写      |
+| **DAM**（**直接**访问存储器） | 磁盘（机械硬盘）、光盘           | 寻道 → 旋转等待 → 读写 |
 
 - **主存**和**高速缓存**都是 **RAM** @[CA_LQQ_PPT_Binder, p.478](attachment/CA_LQQ_PPT_Binder.pdf#page=478)
 - **磁带**等为 **SAM** @[CA_LQQ_PPT_Binder, p.480](attachment/CA_LQQ_PPT_Binder.pdf#page=480)
 - **磁盘**（机械硬盘）和**光盘**为 **DAM** @[CA_LQQ_PPT_Binder, p.477](attachment/CA_LQQ_PPT_Binder.pdf#page=477) @[CA_LQQ_PPT_Binder, p.481](attachment/CA_LQQ_PPT_Binder.pdf#page=481)
 - **SAM** 和 **DAM** 的**访存时间都和信息存放的位置有关**，RAM 则无关
+
+<u>例题</u>: @[[ca-asgn#4-2-8. 按访问方式分类]]
+
+###### 存储器类型/按掉电信息保持性分类:
+
+> **Ref**: (提了一嘴) @[CA_LQQ_PPT_Binder, p.479](attachment/CA_LQQ_PPT_Binder.pdf#page=479)
+
+按断电后信息能否保持，存储器分为**易失性存储器**和**非易失性存储器**。
+
+| 类型          | 断电后  | 典型例子                                                                     |
+| ----------- | ---- | ------------------------------------------------------------------------ |
+| **易失性存储器**  | 信息丢失 | **SRAM**、**DRAM**、**Cache**、普通内存条                                        |
+| **非易失性存储器** | 信息保持 | **ROM**(PROM、EPROM、EEPROM、**Flash** 等)、**非半导体存储器**(机械硬盘、固态硬盘、U 盘、磁带、光盘等) |
+
+<u>例题</u>:
+
+- @[[ca-asgn#4-1-6. 易失性存储器]]
+- @[[ca-asgn#4-3-7. SRAM 的信息保持]]
 
 ### 半导体存储原理和主存的组织
 
@@ -2237,6 +2290,15 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 	- 单管单元 @[CA_LQQ_PPT_Binder, p.496](attachment/CA_LQQ_PPT_Binder.pdf#page=496) #Pending 
 		- 单管单元的工作 @[CA_LQQ_PPT_Binder, p.497](attachment/CA_LQQ_PPT_Binder.pdf#page=497)
 	- DRAM 2164 @[CA_LQQ_PPT_Binder, p.498](attachment/CA_LQQ_PPT_Binder.pdf#page=498) #Pending 
+	- <u>DRAM 的刷新</u>:
+		- **刷新** @[CA_LQQ_PPT_Binder, p.538](attachment/CA_LQQ_PPT_Binder.pdf#page=538)
+		- **重写** @[CA_LQQ_PPT_Binder, p.538](attachment/CA_LQQ_PPT_Binder.pdf#page=538)
+		- **最大刷新间隔** $2\mathrm{ms}$ @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
+		- 刷新周期 @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
+		- <u>DRAM 刷新方式</u>:
+			- 集中刷新 @[CA_LQQ_PPT_Binder, p.540](attachment/CA_LQQ_PPT_Binder.pdf#page=540)
+			- 分散刷新 @[CA_LQQ_PPT_Binder, p.541](attachment/CA_LQQ_PPT_Binder.pdf#page=541)
+			- **异步刷新** @[CA_LQQ_PPT_Binder, p.541](attachment/CA_LQQ_PPT_Binder.pdf#page=541)
 - 逻辑设计 @[CA_LQQ_PPT_Binder, p.503](attachment/CA_LQQ_PPT_Binder.pdf#page=503)
 	- 片选地址译码 @[CA_LQQ_PPT_Binder, p.511](attachment/CA_LQQ_PPT_Binder.pdf#page=511)
 	- <u>片选译码电路</u>
@@ -2247,17 +2309,7 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 		- **全地址译码** @[[#全地址译码设计:]]
 		- **部分地址译码** @[[#部分地址译码设计:]]
 		- 线译码 @[CA_LQQ_PPT_Binder, p.515](attachment/CA_LQQ_PPT_Binder.pdf#page=515)
-- <u>动态存储器的刷新</u> @[CA_LQQ_PPT_Binder, p.538](attachment/CA_LQQ_PPT_Binder.pdf#page=538)
-	- **刷新**
-	- **重写**
-	- **最大刷新间隔** $2\mathrm{ms}$ @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
-	- 刷新周期 @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
-	- <u>刷新周期安排</u>
-		- 集中刷新 @[CA_LQQ_PPT_Binder, p.540](attachment/CA_LQQ_PPT_Binder.pdf#page=540)
-		- 分散刷新 @[CA_LQQ_PPT_Binder, p.541](attachment/CA_LQQ_PPT_Binder.pdf#page=541)
-		- 异步刷新 @[CA_LQQ_PPT_Binder, p.541](attachment/CA_LQQ_PPT_Binder.pdf#page=541)
-			- 异步刷新间隔计算 @[CA_LQQ_PPT_Binder, p.542](attachment/CA_LQQ_PPT_Binder.pdf#page=542)
-- 主存储器的校验 @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
+- <u>主存储器的校验</u> @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
 	- 冗余校验
 	- 校验码
 	- **奇校验** @[CA_LQQ_PPT_Binder, p.543](attachment/CA_LQQ_PPT_Binder.pdf#page=543)
@@ -2268,8 +2320,38 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 - 全译码与部分译码的**优缺点比较** @[CA_LQQ_PPT_Binder, p.534](attachment/CA_LQQ_PPT_Binder.pdf#page=534)
 - <u>半导体存储信息的原理</u>：
-	- 静态 MOS (SRAM) 通过**双稳态触发器内部交叉反馈的机制**存储信息 @[CA_LQQ_PPT_Binder, p.486](attachment/CA_LQQ_PPT_Binder.pdf#page=486)
-	- 动态 MOS (DRAM) 通过**电容存储电荷**存储信息 @[CA_LQQ_PPT_Binder, p.489](attachment/CA_LQQ_PPT_Binder.pdf#page=489)
+	- **静态** MOS (SRAM) 通过**双稳态触发器内部交叉反馈的机制**存储信息 @[CA_LQQ_PPT_Binder, p.486](attachment/CA_LQQ_PPT_Binder.pdf#page=486)
+	- **动态** MOS (DRAM) 通过**电容存储电荷**存储信息 @[CA_LQQ_PPT_Binder, p.489](attachment/CA_LQQ_PPT_Binder.pdf#page=489)
+- 存储器的片选逻辑采用**部分地址译码**方式会**破坏地址空间的连续性** @[[#地址译码方式区别:]]
+
+#### DRAM 的刷新
+
+*知识点*：
+
+- DRAM 刷新周期和刷新间隔**只和行数有关，与列数无关** @[CA_LQQ_PPT_Binder, p.539](attachment/CA_LQQ_PPT_Binder.pdf#page=539)
+- <u>DRAM 的不同存储元与读出重写</u>：
+	- **四管单元**为**非破坏性读出**，且读出过程为**刷新**过程 @[CA_LQQ_PPT_Binder, p.494](attachment/CA_LQQ_PPT_Binder.pdf#page=494)
+	- **单管单元**的**是破坏性读出**，读出后需**重写** @[CA_LQQ_PPT_Binder, p.497](attachment/CA_LQQ_PPT_Binder.pdf#page=497)
+
+###### 异步刷新时间间隔计算:
+
+> **Ref**: @[CA_LQQ_PPT_Binder, p.542](attachment/CA_LQQ_PPT_Binder.pdf#page=542)  
+
+**异步刷新**在题目无说明时按模型机的 $2\mathrm{ms}$ 刷新间隔**计算刷新请求间隔** 
+
+$$ 刷新请求间隔\;t=\frac{2\mathrm{ms}}{行数 \;n} $$
+
+<u>例题</u>: @[[ca-asgn#4-2-9. 异步刷新请求间隔]]
+
+###### DRAM 刷新方式特点:
+
+| 方式       | 安排                                        | 特点                            | 使用场景          | 参考课件                                                                  |
+| -------- | ----------------------------------------- | ----------------------------- | ------------- | --------------------------------------------------------------------- |
+| **集中刷新** | $2\mathrm{ms}$ 内**集中安排**所有刷新周期            | 控制简单，平时能连续访存，但刷新时有较长的访存**死区** | **实时要求不高**的场合 | @[p.540](attachment/CA_LQQ_PPT_Binder.pdf#page=540) |
+| **分散刷新** | **每个存取周期**都紧随安排一次刷新                       | 没有长死区，但**拉长存取周期**，可能过度刷新      | **低速**系统中     | @[p.541](attachment/CA_LQQ_PPT_Binder.pdf#page=541) |
+| **异步刷新** | 各刷新周期**分散**安排在 $2\mathrm{ms}$内，每隔一段时间刷新一行 | 可连续多次访存，又能按时刷完，**控制较复杂**      | **大多数**计算机中   | @[p.542](attachment/CA_LQQ_PPT_Binder.pdf#page=542) |
+
+<u>例题</u>: @[[ca-asgn#4-4-1. DRAM 的三种刷新方式]]
 
 #### 存储器基础
 
@@ -2286,7 +2368,7 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 - **按字编址**: 将存储器拆分成一个个“**字**”(16b, 2B)，每个“字”有自己的地址，则一个地址 ${16}$ 位
 - **按字节编址**: 将存储器拆分成一个个“**字节**”(8b, 1B)，每个“字节”有自己的地址，则一个地址 ${8}$ 位
 
-*容量单位*：记住常用的容量单位分别的 $2^{n}$B **字节数**
+*容量单位*：记住常用的容量单位分别的 $2^{n}$B **字节数**（**最重要的是 $1\mathrm{KB}=2^{10}\mathrm{B}$**）
 
 > **Ref**: [CA_LQQ_PPT_Binder, p.48](attachment/CA_LQQ_PPT_Binder.pdf#page=48) 
 
@@ -2368,6 +2450,11 @@ $$ \begin{aligned}\,C_{1}&=G_{1}+P_{1}C_{0}\\C_{2}&=G_{2}+P_{2}G_{1}+P_{2}P_{1}C
 
 - **读**：芯片在 `D3~D0` 上输出 `1010`，单元内容不变。
 - **写**：若外部在 `D3~D0` 上送入 `0110`，则写完后再读 `001H`，得到的就是 `0110`。
+
+<u>例题</u>:
+
+- 由容量计算地址总线和数据总线位数 @[[ca-asgn#4-2-5. DRAM 的地址与数据引脚]]
+- (Pre: "按字编址" @[[#容量单位与编址方式:]]) @[[ca-asgn#4-2-11. 按字编址的容量]]
 
 > __*Back to*__... <!-- omn@backlinks:v2:8ec65f2701cbdd52 -->
 >
@@ -2770,9 +2857,9 @@ CPU 提供 `A15~A0` 共 16 根地址线，按字节编址，可寻址 $2^{16}\ma
 
 <img src="attachment/3535eb5f34015fa7a5b2f83a8dc6a57d.png" width="524" alt="">
 
-	*地址重叠*：
+*地址重叠*：
 
-**多个 CPU 地址指向同一个存储单元**，就叫地址重叠。若有 $k$ 根地址线既不用作片内地址，也不参与片选，固定其余位后，这 $k$ 位有 $2^k$ 种取值，所以同一个单元有 $2^k$ 个地址。
+**多个 CPU 地址指向同一个存储单元**，就叫地址重叠。若有 $k$ 根地址线既不用作片内地址，也不参与片选，固定其余位后，这 $k$ 位有 $2^k$ 种取值，所以同一个单元有 $2^k$ 个地址。地址重叠会**破坏地址空间的连续性**
 
 > e.g., 只改变高 5 位 `A15~A11`，下面三个地址还会选中同一个存储单元吗？
 >
@@ -2807,7 +2894,7 @@ CPU 提供 `A15~A0` 共 16 根地址线，按字节编址，可寻址 $2^{16}\ma
 	- **明说**： 1K x 4b
 	- **仅字数**： 1K
 	- **容量**： `8KB`
-- 地址总线：`A19~A0`，““地址线 20 位”
+- 地址总线：`A19~A0`，“地址线 20 位”
 - 数据总线：`D7~D0`，“数据线 8 位”
 - 控制端口：读 $\overline{\mathrm{MEMR}}$
 - 片选要求：要求用 74LS138
@@ -2831,12 +2918,20 @@ CPU 提供 `A15~A0` 共 16 根地址线，按字节编址，可寻址 $2^{16}\ma
 
 > **To**: 
 
+基本上就是用 [[#确定全地址译码电路逻辑:]] 中计算地址的方法再结合 [[#容量单位与编址方式:]] 进行十六进制加减法，可能需要用到 [[#片选组合电路设计:]] 处理组合逻辑设计的方法，求出他想要的东西。
+
 <u>例题</u>:
 
 - 给出地址算片选 @[[ca-asgn#4-2-4. 两片 8 KB 芯片的片选逻辑]]
 - 给出部分译码的片选计算重叠地址 @[[ca-asgn#4-2-3. 部分译码与地址重叠]]
 - 给容量计算地址范围 @[[ca-asgn#4-1-3. 8 KB 芯片的地址范围]]
 - 给地址范围算容量 @[CA_LQQ_PPT_Binder, p.508](attachment/CA_LQQ_PPT_Binder.pdf#page=508) @[[ca-asgn#4-2-6. ROM 与 RAM 总容量]]
+
+*注意位数对齐*:
+
+数清楚位数，注意给出的地址范围是不是前面偷偷加零了
+
+<u>例题</u>: `8000H~0BFFFH`, 第二个地址 `BFFFH` 前面偷偷加个零 @[[ca-asgn#4-2-4. 两片 8 KB 芯片的片选逻辑]]
 
 ###### 不同容量芯片组合的逻辑设计(例题):
 
@@ -2896,6 +2991,8 @@ CPU 提供 `A15~A0` 共 16 根地址线，按字节编址，可寻址 $2^{16}\ma
 
 ### 磁表面存储器 #Pending
 
+作业里只出现了磁盘的速度指标的题，其他都没考到。
+
 - 存储原理 @[CA_LQQ_PPT_Binder, p.549](attachment/CA_LQQ_PPT_Binder.pdf#page=549)
 	- 磁层
 	- 磁头
@@ -2929,18 +3026,18 @@ CPU 提供 `A15~A0` 共 16 根地址线，按字节编址，可寻址 $2^{16}\ma
 				- 数据区
 	- 磁盘寻址信息 @[CA_LQQ_PPT_Binder, p.567](attachment/CA_LQQ_PPT_Binder.pdf#page=567)
 		- 驱动器号、圆柱面号、磁头号、扇区号、交换量
-	- 技术指标
-		- 记录密度 @[CA_LQQ_PPT_Binder, p.568](attachment/CA_LQQ_PPT_Binder.pdf#page=568)
+	- <u>技术指标</u>
+		- <u>记录密度</u> @[CA_LQQ_PPT_Binder, p.568](attachment/CA_LQQ_PPT_Binder.pdf#page=568)
 			- 道密度
 			- 位密度
-		- 存储容量 @[CA_LQQ_PPT_Binder, p.569](attachment/CA_LQQ_PPT_Binder.pdf#page=569)
+		- <u>存储容量</u> @[CA_LQQ_PPT_Binder, p.569](attachment/CA_LQQ_PPT_Binder.pdf#page=569)
 			- 非格式化容量
 			- 格式化容量
-		- 速度指标 @[CA_LQQ_PPT_Binder, p.569](attachment/CA_LQQ_PPT_Binder.pdf#page=569)
+		- <u>速度指标</u> @[CA_LQQ_PPT_Binder, p.569](attachment/CA_LQQ_PPT_Binder.pdf#page=569)
 			- 平均定位时间
-				- 平均寻道时间
-				- 平均旋转等待时间
-			- 数据传输率
+				- **平均寻道时间**
+				- **平均旋转等待时间**
+			- **数据传输率**
 - 循环校验码（CRC）@[[#CRC 校验:]] 
 
 ###### CRC 校验:
@@ -2982,6 +3079,596 @@ CPU 提供 `A15~A0` 共 16 根地址线，按字节编址，可寻址 $2^{16}\ma
 - 主存与外存的映射 @[CA_LQQ_PPT_Binder, p.580](attachment/CA_LQQ_PPT_Binder.pdf#page=580)
 	- 虚拟存储器
 	- 虚实地址映射
+
+## 第五章 输入输出系统
+
+输入输出系统（I/O）负责主机与外设之间的信息交换。
+
+涉及以下两种硬件：
+
+- **总线**提供共享的传输通路
+- **接口**负责缓冲数据、转换格式
+
+基于主机与外设进行信息交换的不同考量，有以下三种 I/O 控制方式：
+
+- **直接程序传送**由 CPU 主动读写外设
+- **中断**方式下，外设就绪后通知 CPU，由 CPU 执行中断服务程序传送数据
+- **DMA** 方式下，DMA 控制器直接在主存与外设之间传送数据。
+
+*概念*：
+
+1. **[[#总线]]**
+2. **[[#接口]]**
+3. **[[#直接程序传送]]**
+4. **[[#中断]]**
+5. **[[#DMA]]**
+
+- 本章小结 @[CA_LQQ_PPT_Binder, p.673](attachment/CA_LQQ_PPT_Binder.pdf#page=673)
+
+### 总线
+
+**总线**是一组供多个部件**分时共享**的信息传送线路，同一时刻由一个主设备控制。
+
+*概念*：
+
+- **总线**(概念) @[CA_LQQ_PPT_Binder, p.586](attachment/CA_LQQ_PPT_Binder.pdf#page=586)
+- <u>总线分类</u>:
+	- <u>按功能（层次）</u>: @[CA_LQQ_PPT_Binder, p.587](attachment/CA_LQQ_PPT_Binder.pdf#page=587)
+		- **片内总线**（**内总线**）
+		- **局部总线**（片级总线）
+		- **系统总线**（板级总线）
+		- **外总线**（通信总线）
+	- <u>按时序控制方式</u>:
+		- **同步总线** @[CA_LQQ_PPT_Binder, p.589](attachment/CA_LQQ_PPT_Binder.pdf#page=589)
+		- **异步总线** @[CA_LQQ_PPT_Binder, p.590](attachment/CA_LQQ_PPT_Binder.pdf#page=590)
+			- 主设备、从设备 @[CA_LQQ_PPT_Binder, p.591](attachment/CA_LQQ_PPT_Binder.pdf#page=591)
+			- <u>异步应答方式</u>:
+				- 不互锁 @[CA_LQQ_PPT_Binder, p.591](attachment/CA_LQQ_PPT_Binder.pdf#page=591)
+				  <img src="attachment/a6ec6c80e2d5a753f704557fcfa98293.png" width="415" alt="">
+				- 半互锁 @[CA_LQQ_PPT_Binder, p.592](attachment/CA_LQQ_PPT_Binder.pdf#page=592)
+				  <img src="attachment/fde6dc53c00382ce1c8be81e8d77c0db.png" width="440" alt="">
+				- 全互锁 @[CA_LQQ_PPT_Binder, p.592](attachment/CA_LQQ_PPT_Binder.pdf#page=592)
+				  <img src="attachment/3090e09b8b1ea7422987ba15151b6428.png" width="441" alt="">
+		- **扩展同步总线** @[CA_LQQ_PPT_Binder, p.593](attachment/CA_LQQ_PPT_Binder.pdf#page=593)
+			- 等待周期 $T_w$
+	- <u>按数据传送格式</u>: @[CA_LQQ_PPT_Binder, p.595](attachment/CA_LQQ_PPT_Binder.pdf#page=595)
+		- 并行总线
+		- 串行总线
+- **总线仲裁** @[CA_LQQ_PPT_Binder, p.596](attachment/CA_LQQ_PPT_Binder.pdf#page=596)
+	- 集中式仲裁 @[CA_LQQ_PPT_Binder, p.596](attachment/CA_LQQ_PPT_Binder.pdf#page=596)
+		- 链式查询 @[CA_LQQ_PPT_Binder, p.597](attachment/CA_LQQ_PPT_Binder.pdf#page=597)
+		- 计数器定时查询 @[CA_LQQ_PPT_Binder, p.598](attachment/CA_LQQ_PPT_Binder.pdf#page=598)
+		- 独立请求 @[CA_LQQ_PPT_Binder, p.599](attachment/CA_LQQ_PPT_Binder.pdf#page=599)
+	- 分布式仲裁 @[CA_LQQ_PPT_Binder, p.600](attachment/CA_LQQ_PPT_Binder.pdf#page=600)
+- 总线标准 @[CA_LQQ_PPT_Binder, p.601](attachment/CA_LQQ_PPT_Binder.pdf#page=601)
+
+*知识点*：
+
+- 总线：@[CA_LQQ_PPT_Binder, p.586](attachment/CA_LQQ_PPT_Binder.pdf#page=586)
+	- **概念**：一组能为多个部件分时共享的信息传送线路
+	- **特点**：分时和**共享**
+	- **功能**：在各部件之间传送**地址信息**、**数据**和**控制信号**（如读、写、应答）
+- **总线层次**框图：
+  > **X2**(img): @[CA_LQQ_PPT_Binder, p.588](attachment/CA_LQQ_PPT_Binder.pdf#page=588)
+  > 
+  > <img src="attachment/72be96c2a5e800e76c8161da651b3b6a.png" width="584" alt="">
+- *系统总线传送的内容*：@[CA_LQQ_PPT_Binder, p.236](attachment/CA_LQQ_PPT_Binder.pdf#page=236)
+	- **数据总线** AB
+	- **地址总线** DB
+	- **控制总线** CB
+	
+	<u>例题</u>: [[ca-asgn#5-2-1. 系统总线的组成]]
+- 区分三个周期 @[CA_LQQ_PPT_Binder, p.594](attachment/CA_LQQ_PPT_Binder.pdf#page=594) @Pre:[[#三级时序系统]]
+	- **时钟周期**：也叫**节拍** (就是那些 FT0, ST0, ST1, ...)
+	- **总线周期**：经过总线的一次数据传送(*访存*)时间，通常**包含若干时钟周期**（但模型机的一个总线周期只包含一个时钟周期）（就是那些 M–>MDR 的操作对应的时钟周期，需要拆开来就是一个总线周期对应多个时钟周期）
+	- **工作周期**：**指令周期**中的一个操作阶段（就是那些FT, DT, ST, ET），一个工作周期可**包含多个总线周期**
+- <u>各部件的总线类型</u>: @[CA_LQQ_PPT_Binder, p.595](attachment/CA_LQQ_PPT_Binder.pdf#page=595)
+	- **CPU 内总线**：同步、并行
+	- **系统总线**：同步、异步、扩展同步、并行
+	- **外总线**：异步、并行、串行
+
+### 接口
+
+**I/O 接口**位于系统总线与外设之间，负责协调主机与外设在速度、数据格式和控制方式上的差异。
+
+*概念*：
+
+- (I/O) 接口 @[CA_LQQ_PPT_Binder, p.603](attachment/CA_LQQ_PPT_Binder.pdf#page=603)
+- <u>接口分类</u>:
+	- <u>按<strong>数据传送格式</strong></u>: @[CA_LQQ_PPT_Binder, p.605](attachment/CA_LQQ_PPT_Binder.pdf#page=605)
+		- 并行接口
+		- 串行接口
+	- <u>按时序控制方式</u>: @[CA_LQQ_PPT_Binder, p.606](attachment/CA_LQQ_PPT_Binder.pdf#page=606)
+		- 同步接口
+		- 异步接口
+	- <u>按 I/O 传送控制方式</u>: @[CA_LQQ_PPT_Binder, p.606](attachment/CA_LQQ_PPT_Binder.pdf#page=606)
+		- 直接程序传送接口
+		- 中断接口
+		- DMA 接口
+- **硬件隐指令**: 由硬件自动执行的一系列操作，无须程序员显式编写对应的机器指令，也无须从主存取出这条指令 @[CA_LQQ_PPT_Binder, p.607](attachment/CA_LQQ_PPT_Binder.pdf#page=607)
+- <u>不同的 I/O 控制方式</u>: @[CA_LQQ_PPT_Binder, p.607](attachment/CA_LQQ_PPT_Binder.pdf#page=607)
+	- 直接程序传送方式 @[[#直接程序传送]]
+	- 中断方式 @[[#中断]]
+	- DMA 方式 @[[#DMA]]
+
+*知识点*：
+
+- 接口的四种**功能**:
+	- **寻址**: 根据 CPU 发来的地址码选中接口中的寄存器 @[CA_LQQ_PPT_Binder, p.603](attachment/CA_LQQ_PPT_Binder.pdf#page=603)
+	- **数据缓冲**: 缓存待传送的数据，协调主机与外设的速度差异 @[CA_LQQ_PPT_Binder, p.603](attachment/CA_LQQ_PPT_Binder.pdf#page=603)
+	- **预处理**: 完成以下转换 @[CA_LQQ_PPT_Binder, p.604](attachment/CA_LQQ_PPT_Binder.pdf#page=604)
+		- 串并转换
+		- 数据通路宽度转换
+		- 电平转换
+	- **控制逻辑**: 将 CPU 的命令解释为外设的操作信号，并将外设状态反馈给 CPU @[CA_LQQ_PPT_Binder, p.604](attachment/CA_LQQ_PPT_Binder.pdf#page=604)
+
+### 直接程序传送
+
+**直接程序传送**就是由 CPU 执行程序中的 I/O 指令，亲自完成与外设之间的数据传送。
+
+根据是否需要查询外设状态，分为两种：
+
+- **无条件传送**假定外设已就绪，直接读写
+- **程序查询传送**中，CPU 反复读取接口状态字（**忙等**），直到外设就绪才读写数据
+
+*概念*：
+
+- 无条件传送(无条件直接程序传送方式)
+	- 输入接口 @[CA_LQQ_PPT_Binder, p.611](attachment/CA_LQQ_PPT_Binder.pdf#page=611)
+	- 输出接口 @[CA_LQQ_PPT_Binder, p.612](attachment/CA_LQQ_PPT_Binder.pdf#page=612)
+- **程序查询传送方式**（条件传送） @[CA_LQQ_PPT_Binder, p.614](attachment/CA_LQQ_PPT_Binder.pdf#page=614)
+	- 外设状态与状态字
+		- 空闲
+		- 工作
+		- 结束
+	- 输入流程 @[CA_LQQ_PPT_Binder, p.615](attachment/CA_LQQ_PPT_Binder.pdf#page=615)
+	- 输出流程 @[CA_LQQ_PPT_Binder, p.617](attachment/CA_LQQ_PPT_Binder.pdf#page=617)
+
+*知识点*：
+
+- 无条件传送和条件传送的**优缺点**:
+	- *无条件传送*：@[CA_LQQ_PPT_Binder, p.613](attachment/CA_LQQ_PPT_Binder.pdf#page=613)
+	- *条件传送*：@[CA_LQQ_PPT_Binder, p.619](attachment/CA_LQQ_PPT_Binder.pdf#page=619)
+		- 优点: 控制简单，硬件开销小
+		- 缺点: 
+			- 外设准备期间，CPU**查询等待**，**并行程度低**
+			- CPU不能响应来自外部的**随机请求**，**实时性差**
+- 程序查询传送的状态转移图:
+  > **X2**(img): @[CA_LQQ_PPT_Binder, p.614](attachment/CA_LQQ_PPT_Binder.pdf#page=614)
+  > 
+  > <img src="attachment/3e7494196dfc668da70e3edad386e954.png" width="355" alt="">
+- 在各种 I/O 传送控制方式中，**直接程序传送**是外部设备工作期间，**CPU 不能与外部设备并行工作**的方式（若外设尚未就绪） @[[ca-asgn#5-1-7. CPU 与外设的并行工作]]
+
+### 中断
+
+**中断**是指 CPU 暂停当前程序，转去执行中断服务程序，处理完毕后再返回原程序继续执行。其实质是**程序切换**
+
+以外设输入数据为例：
+
+*概念*：
+
+- **[[#中断基本概念]]**
+- **[[#外中断全过程]]**
+- **[[#中断控制器和接口 Pending]]**
+- 8086/8088 中断系统 @[CA_LQQ_PPT_Binder, p.655](attachment/CA_LQQ_PPT_Binder.pdf#page=655) #Pending 
+- 本节小结 @[CA_LQQ_PPT_Binder, p.660](attachment/CA_LQQ_PPT_Binder.pdf#page=660)
+
+#### 中断基本概念
+
+*概念*：
+
+- **中断**(概念) @[CA_LQQ_PPT_Binder, p.622](attachment/CA_LQQ_PPT_Binder.pdf#page=622)
+- <u>中断的分类</u>:
+	- **硬件中断**、**软中断** @[CA_LQQ_PPT_Binder, p.625](attachment/CA_LQQ_PPT_Binder.pdf#page=625)
+	- **内中断**(内部中断)、**外中断**(外部中断) @[CA_LQQ_PPT_Binder, p.625](attachment/CA_LQQ_PPT_Binder.pdf#page=625)
+	- **可屏蔽**中断、**非屏蔽**中断 NMI @[CA_LQQ_PPT_Binder, p.626](attachment/CA_LQQ_PPT_Binder.pdf#page=626)
+	- **向量**中断、**非向量**中断 @[CA_LQQ_PPT_Binder, p.626](attachment/CA_LQQ_PPT_Binder.pdf#page=626)
+- <u>中断系统的软硬件组织</u>: @[CA_LQQ_PPT_Binder, p.628](attachment/CA_LQQ_PPT_Binder.pdf#page=628)
+	- <u>硬件</u>:
+		- I/O 接口
+		- CPU 响应逻辑
+	- <u>软件</u>:
+		- **中断请求源** @[CA_LQQ_PPT_Binder, p.628](attachment/CA_LQQ_PPT_Binder.pdf#page=628)
+			- 外部硬件中断源
+			- 内部硬件中断源
+			- 软中断指令 `INT n`
+		- **中断服务程序** @[CA_LQQ_PPT_Binder, p.629](attachment/CA_LQQ_PPT_Binder.pdf#page=629)
+		- **中断向量表** @[CA_LQQ_PPT_Binder, p.629](attachment/CA_LQQ_PPT_Binder.pdf#page=629)
+			- **中断向量**
+			- **中断类型号**(中断号, 中断类型码, 中断向量号)：为区分不同中断类型而分配的编号，在向量中断方式下用作中断向量表的下标
+			- 向量地址
+
+*知识点*：
+
+- 中断:
+	- *实质*：**程序切换** @[CA_LQQ_PPT_Binder, p.623](attachment/CA_LQQ_PPT_Binder.pdf#page=623)
+	- *特点*：随机性(可处理**随机事件**), 程序切换需花费一定时间, 适合中**低速 I/O 操作**与**随机事件** @[CA_LQQ_PPT_Binder, p.624](attachment/CA_LQQ_PPT_Binder.pdf#page=624)
+- 中断的切换：@[CA_LQQ_PPT_Binder, p.623](attachment/CA_LQQ_PPT_Binder.pdf#page=623)
+	- 切换的**方法**：
+		- **保存断点** (进入中断程序前)
+		- **保护现场** (中断服务处理前)
+		- **恢复现场**，**返回断点** (中断服务处理后)
+- 中断方式中，外设工作期间，CPU **可并行**工作
+- 切换的**时机**：一条**指令结束时**切换
+- 中断与转子程序的区别: @[CA_LQQ_PPT_Binder, p.624](attachment/CA_LQQ_PPT_Binder.pdf#page=624)
+	- **转子程序**：程序**主动调用**，调用位置由程序安排
+		- 执行转子指令 `JSR` 且转子条件满足时，将返回地址压栈，按指令的寻址方式取得子程序入口地址并送入 PC @[CA_LQQ_PPT_Binder, p.365](attachment/CA_LQQ_PPT_Binder.pdf#page=365)
+		- 子程序结束后，返回到 **`JSR` 的下一条指令** @[CA_LQQ_PPT_Binder, p.171](attachment/CA_LQQ_PPT_Binder.pdf#page=171)
+	- **外中断**：外设**随机提出请求**，被中断程序无需事先安排调用指令
+		- 满足响应条件时，CPU 在**当前指令结束时**响应中断 @[CA_LQQ_PPT_Binder, p.644](attachment/CA_LQQ_PPT_Binder.pdf#page=644)
+		- 根据中断源确定服务程序入口地址（向量中断查**中断向量表**，非向量中断由**软件查询**） @[CA_LQQ_PPT_Binder, p.647](attachment/CA_LQQ_PPT_Binder.pdf#page=647)
+		- 中断服务程序需保护、恢复现场，处理结束后返回**断点**（原程序下一条应执行的指令地址） @[CA_LQQ_PPT_Binder, p.623](attachment/CA_LQQ_PPT_Binder.pdf#page=623) @[CA_LQQ_PPT_Binder, p.648](attachment/CA_LQQ_PPT_Binder.pdf#page=648)
+	
+	*注意*：**软中断**由程序执行 `INT n` 指令主动触发 (并不是所有中断都看成随机发生的外中断) @[CA_LQQ_PPT_Binder, p.625](attachment/CA_LQQ_PPT_Binder.pdf#page=625)
+- 计算软中断向量地址 @[CA_LQQ_PPT_Binder, p.630](attachment/CA_LQQ_PPT_Binder.pdf#page=630)
+- *中断的优缺点*：@[CA_LQQ_PPT_Binder, p.624](attachment/CA_LQQ_PPT_Binder.pdf#page=624)
+	- 优点：可以响应**随机事件**
+	- 缺点: **中断切换有一定开销**，只适合**低速** I/O 操作 
+
+#### 外中断全过程
+
+下面是外部中断从发生到处理完成的全过程。可以理解成分为两部分：
+
+1. 外部中断信号**产生**并**传送**至某些电路中**判优**
+2. CPU **响应**中断并进行**处理**
+
+*概念*：@[CA_LQQ_PPT_Binder, p.632](attachment/CA_LQQ_PPT_Binder.pdf#page=632)
+
+1. **中断请求信号的产生**
+	- <u>接口结构</u>: @[CA_LQQ_PPT_Binder, p.633](attachment/CA_LQQ_PPT_Binder.pdf#page=633)
+		- 完成标志
+		- **屏蔽字**
+		- 请求触发器
+2. **中断请求信号的传送**
+	- 单独请求线 @[CA_LQQ_PPT_Binder, p.634](attachment/CA_LQQ_PPT_Binder.pdf#page=634)
+	- 公共请求线 @[CA_LQQ_PPT_Binder, p.634](attachment/CA_LQQ_PPT_Binder.pdf#page=634)
+	- 二维结构 @[CA_LQQ_PPT_Binder, p.635](attachment/CA_LQQ_PPT_Binder.pdf#page=635)
+	- 混合结构 @[CA_LQQ_PPT_Binder, p.636](attachment/CA_LQQ_PPT_Binder.pdf#page=636)
+3. **中断判优**
+	- **中断允许标志**(允许中断位) `IF` @[CA_LQQ_PPT_Binder, p.637](attachment/CA_LQQ_PPT_Binder.pdf#page=637)
+	- 软件判优 @[CA_LQQ_PPT_Binder, p.638](attachment/CA_LQQ_PPT_Binder.pdf#page=638)
+	- 硬件判优 
+		- 独立请求线并行判优 @[CA_LQQ_PPT_Binder, p.639](attachment/CA_LQQ_PPT_Binder.pdf#page=639)
+		- 链式优先排队 @[CA_LQQ_PPT_Binder, p.640](attachment/CA_LQQ_PPT_Binder.pdf#page=640)
+		- 专用芯片判优 (**8259 中断控制器**) @[[#8259 中断控制器/内部结构]] @[[#8259 中断控制器/工作原理]]
+4. **中断响应**
+	- 中断请求 $\mathrm{INTR}$ @[CA_LQQ_PPT_Binder, p.645](attachment/CA_LQQ_PPT_Binder.pdf#page=645)
+	- 中断响应 $\mathrm{\overline{INTA}}$ @[CA_LQQ_PPT_Binder, p.645](attachment/CA_LQQ_PPT_Binder.pdf#page=645)
+	- **中断周期 IT** @[CA_LQQ_PPT_Binder, p.646](attachment/CA_LQQ_PPT_Binder.pdf#page=646) @[[#中断响应与处理过程]] @[[#中断周期 IT:]]
+5. **中断服务处理及返回**
+	- **单级中断** @[[#中断响应与处理过程]] @[CA_LQQ_PPT_Binder, p.648](attachment/CA_LQQ_PPT_Binder.pdf#page=648)
+	- **多重中断** @[[#中断响应与处理过程]] @[CA_LQQ_PPT_Binder, p.649](attachment/CA_LQQ_PPT_Binder.pdf#page=649)
+	- 中断嵌套 @[CA_LQQ_PPT_Binder, p.650](attachment/CA_LQQ_PPT_Binder.pdf#page=650)
+
+*知识点*：
+
+- *中断请求信号的发生的两种设计*：@[CA_LQQ_PPT_Binder, p.633](attachment/CA_LQQ_PPT_Binder.pdf#page=633)
+	- 先屏蔽后请求 
+	- 先请求后屏蔽 
+	
+	<img src="attachment/265d8b90a9635507be066a15945817af.png" width="495" alt="">
+- *区分 8259 和上面那张图*：
+	- [[#8259 中断控制器/内部结构|8259 中断控制器]] 是一种**集中屏蔽**的电路设计
+	- 上面那张图的结构是**分散屏蔽**，每个外设接口自行设置屏蔽触发器
+	
+	他们是**不同的中断屏蔽方案**，不是连在一起的东西
+- *区分两个过程*：**中断周期**(@[CA_LQQ_PPT_Binder, p.646](attachment/CA_LQQ_PPT_Binder.pdf#page=646))是**外中断全过程**中的一个重要环节，它俩不是一个东西
+- *区分两个保存环节*：
+	- **保存断点地址**是**中断周期**的一个环节 @[CA_LQQ_PPT_Binder, p.646](attachment/CA_LQQ_PPT_Binder.pdf#page=646)
+	- **保存现场**是**中断服务程序**的一个环节 @[CA_LQQ_PPT_Binder, p.648](attachment/CA_LQQ_PPT_Binder.pdf#page=648)
+- *中断判优中的事件优先顺序*：@[CA_LQQ_PPT_Binder, p.637](attachment/CA_LQQ_PPT_Binder.pdf#page=637)
+	1. **故障**中断
+	2. **DMA**
+	3. **外部中断**(先输入后输出）
+	
+	<u>例题</u>: @[[ca-asgn#5-1-19. 中断判优顺序]]
+- *响应外部中断的条件*：@[CA_LQQ_PPT_Binder, p.644](attachment/CA_LQQ_PPT_Binder.pdf#page=644)
+	- 有**中断请求信号**，且**未被屏蔽**
+	- CPU处于**开中断**状态 (`IF=1`)
+	- 没有优先权更高的**事件**要处理
+	- 上一条指令**不是停机指令**
+	- 在一条指令**结束时**（ET 结束之后的 IT）
+- _中断服务程序**入口地址的获取方式**_: @[CA_LQQ_PPT_Binder, p.647](attachment/CA_LQQ_PPT_Binder.pdf#page=647)
+	- **向量中断**: 由**硬件**根据**中断类型号**产生向量地址，查询中断向量表，获取中断服务程序的入口地址。
+	- **非向量中断**: 响应时首先转向中断查询程序，通过**软件查询方式确定**中断源，获取相应的中断服务程序入口地址。
+- CPU 在**中断服务程序**的具体服务阶段与外设交换数据
+
+###### “屏蔽”辨析:
+
+byd 一个概念三个同义词，课件、作业、教材每一个都梦到哪种说法写哪种
+
+| 概念                                 | 含义                                                    | 示例（以用 8259 屏蔽 IRQ2 为例）                                                                           |
+| ---------------------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| **屏蔽字**<br>(中断屏蔽字, 屏蔽字代码, 中断屏蔽字代码) | 控制各路中断的**一整组**设置。分散屏蔽时由各外设接口分别保存对应位，集中屏蔽时由公用中断控制器统一保存 | CPU 向 IMR 写入 `00000100B`，8 路中只屏蔽 IRQ2。<br>写入的整个 8 位数 `00000100B` 就是**屏蔽字**。                      |
+| **屏蔽位**<br>(屏蔽标志)                  | 屏蔽字中控制**某一路**中断的那一位                                   | 在 `00000100B` 中，从右往左按 0～7 编号<br>**右起第 3 位** `IMR[2]` 就是 IRQ2 的**屏蔽位**                            |
+| **屏蔽信号**                           | 屏蔽位在**电路连线上**对应的高、低电平                                 | 以与门为例，`IMR[2]` 存的是 `1`<br>其输出线上的**高电平**就是 IRQ2 的**屏蔽信号**                                         |
+| **中断屏蔽**<br>(中断屏蔽技术, 屏蔽技术)         | CPU 向**中断接口**写入屏蔽字，由接口硬件控制**哪些中断源的请求能传给 CPU**         | IRQ2 和 IRQ4 同时请求，IRR 记下两路请求。8259 按 CPU 的设置**挡住 IRQ2，只让 IRQ4 参与判优**<br>这个过程/配置就是对 IRQ2 的**中断屏蔽**。 |
+
+###### 屏蔽相关概念辨析:
+
+*“控制字”和“屏蔽字”*：
+
+二者是包含关系
+
+- **控制字**: CPU 写入接口、用于控制硬件工作方式或行为的一组二进制代码的统称
+- **屏蔽字**: 专门用于控制各路中断是否被屏蔽的控制字
+
+一句话总结：**中断屏蔽字是由 CPU 向接口写入的控制字**
+
+<u>例题</u>:
+
+- @[[ca-asgn#5-3-8. 中断屏蔽字的写入]]
+- @[[ca-asgn#5-1-18. 中断屏蔽与中断允许]]
+
+*`IF` 和屏蔽*：
+
+- **屏蔽字**: 保存在**外设接口或中断控制器**中，按位控制**哪些中断源的请求能传给 CPU**。  
+  以 8259 为例，屏蔽位为 `1` 时屏蔽该路，为 `0` 时开放该路
+- **中断允许标志**(允许中断位) `IF`: 是 **CPU 内部** 的一个状态位，统一控制 **CPU 是否允许响应可屏蔽中断**。  
+  `IF=1` 开中断，`IF=0` 关中断。关中断时，外设仍可提出请求
+
+<u>示例</u>:
+
+8259 中断控制器中 `IMR=00000100B`，IRQ2 和 IRQ4 同时请求，假设其他响应条件均满足：
+
+- `IF=0` 时，8259 屏蔽 IRQ2 (IMR 的作用)，向 CPU 发出 IRQ4 的中断请求，但 **CPU 暂不响应**
+- 只把 `IF` 改为 `1`，CPU 就可以响应 IRQ4，**IRQ2 仍被屏蔽** (IMR 的作用)
+
+<u>例题</u>: @[[ca-asgn#5-2-4. 屏蔽字和 IF]]
+
+###### 中断响应与处理过程:
+
+下面是课件里教的**向量中断**的模型机的中断响应与处理全流程，前两步由硬件完成，第三步由 CPU 执行中断服务程序
+
+1. **响应中断(ET 最后一个节拍)**：若满足中断响应条件，CPU 响应 $\mathrm{INTR}$ 请求，向中断控制器发出 $\overline{\mathrm{INTA}}$。当前指令结束后进入 **IT**。@[CA_LQQ_PPT_Binder, p.645](attachment/CA_LQQ_PPT_Binder.pdf#page=645)
+2. **进入中断周期 IT**，由硬件执行中断的**硬件隐指令** @[CA_LQQ_PPT_Binder, p.646](attachment/CA_LQQ_PPT_Binder.pdf#page=646)
+	1. **关中断**（`IF=0`），防止响应过程被新的可屏蔽中断打断
+	2. **保存断点**，将当前 `PC` 的内容（被中断程序下一条要执行的指令地址）压栈
+	3. **获取中断服务程序入口地址**，根据中断控制器送来的**中断类型号**生成**向量地址**，查中断向量表，将读出的**入口地址**送入 `PC` 和 `MAR`。
+	4. **转中断服务程序**，进入 `FT`，取中断服务程序的第一条指令
+	
+	> **Sa**: RTL 操作流程 @[[#中断周期 IT:]]
+3. **执行中断服务程序并返回**
+	- <u>单级中断</u>（服务期间不允许嵌套） @[CA_LQQ_PPT_Binder, p.648](attachment/CA_LQQ_PPT_Binder.pdf#page=648)
+		1. **保护现场**，将服务程序会用到的寄存器内容压栈
+		2. **具体服务处理**，如在 CPU 与外设之间传送数据
+		3. **恢复现场**，恢复先前保存的寄存器内容
+		4. **开中断、返回**，将断点地址恢复到 `PC`，继续执行被中断的程序
+	- <u>多重中断</u>（允许更高级别的中断嵌套） @[CA_LQQ_PPT_Binder, p.649](attachment/CA_LQQ_PPT_Binder.pdf#page=649)
+		1. **保护现场**，并保存原屏蔽字
+		2. **送新屏蔽字、开中断**，先屏蔽同级和更低级别的请求，再置 `IF=1`，允许更高级别的请求抢占
+		3. **具体服务处理**，若发生嵌套，先处理更高级别的中断，返回后继续本级服务
+		4. **关中断**，防止恢复现场的过程被打断
+		5. **恢复现场及原屏蔽字**
+		6. **开中断、返回**，从断点继续执行被中断的程序
+
+###### 中断周期 IT:
+
+反正就是和第三章里的其他周期一样背下面的图
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.646](attachment/CA_LQQ_PPT_Binder.pdf#page=646)
+
+<img src="attachment/c6fcf6c3dd5bd1b83323c4bac8c3f489.png" width="354" alt="">
+
+#### 中断控制器和接口 #Pending
+
+中断接口不知道考不考，**8259** 反正可能考小设计题，需要掌握
+
+*概念*：
+
+- <u>中断接口寄存器级组成</u>:
+	- 端口地址译码 @[CA_LQQ_PPT_Binder, p.651](attachment/CA_LQQ_PPT_Binder.pdf#page=651)
+	- 命令字寄存器 @[CA_LQQ_PPT_Binder, p.651](attachment/CA_LQQ_PPT_Binder.pdf#page=651)
+	- 状态字寄存器 @[CA_LQQ_PPT_Binder, p.652](attachment/CA_LQQ_PPT_Binder.pdf#page=652)
+	- 数据缓冲器 @[CA_LQQ_PPT_Binder, p.652](attachment/CA_LQQ_PPT_Binder.pdf#page=652)
+	- 控制逻辑 @[CA_LQQ_PPT_Binder, p.653](attachment/CA_LQQ_PPT_Binder.pdf#page=653)
+	- 公用中断控制器 @[CA_LQQ_PPT_Binder, p.653](attachment/CA_LQQ_PPT_Binder.pdf#page=653)
+- 工作过程 @[CA_LQQ_PPT_Binder, p.654](attachment/CA_LQQ_PPT_Binder.pdf#page=654)
+
+*知识点*：
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.651](attachment/CA_LQQ_PPT_Binder.pdf#page=651)
+
+<img src="attachment/f11b9a5f3050ca952481bdc2ceec49b9.png" width="337" alt="">
+
+###### 8259 中断控制器/内部结构:
+
+CPU 只有一根公共的可屏蔽中断**请求线 `INT`**，但外面可能有键盘、鼠标、打印机等多个设备同时请求中断，使用 8259 中断控制器来裁决谁有资格申请到这个中断是中断判优的一种方式
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.642](attachment/CA_LQQ_PPT_Binder.pdf#page=642)
+
+<img src="attachment/a1a58af04c71ac99b3bdc08b81cff0ae.png" width="558" alt="">
+
+
+*端口解释*：
+
+- `D7~D0`：**双向数据总线**，用于 CPU 与 8259 之间传送各种信息(屏蔽字等)
+- `INT`：**中断请求信号**，由 **8259 发给 CPU**，表示有符合条件的中断请求 (Interrupt)
+- `/INTA`：**中断响应信号**，由 **CPU 发给 8259**，低电平有效，表示 CPU 接受中断请求 (Interrupt ACK)
+- `IRQ7~IRQ0`：接入外设的 8 根**中断请求线**，外设提出中断请求时，8259 将 IRR 的对应位置 `1`
+
+信号方向：
+
+```txt
+外设 ──── IRQ ────→ 8259 ──── INT ────→ CPU
+                         ←── /INTA ────
+                         ←── D7~D0 ───→
+```
+
+*寄存器位排列及优先级*：
+
+本课程默认采用**固定优先级**，编号越小优先级越高，且 `IR0` 对应最低位。
+
+```txt
+位号     7   6   5   4   3   2   1   0
+设备    IR7 IR6 IR5 IR4 IR3 IR2 IR1 IR0
+优先级  低 ────────────────────────→ 高
+```
+
+*中断寄存器*：
+
+| 寄存器     | 全称      | 某位为 1 的含义   |
+| ------- | ------- | ----------- |
+| **IRR** | 中断请求寄存器 | 该设备有中断请求    |
+| **IMR** | 中断屏蔽寄存器 | 该设备的请求被屏蔽   |
+| **ISR** | 中断服务寄存器 | 该设备的中断正在服务中 |
+
+寄存器设计方式：
+
+- **IRR** 由 8259 根据外设的请求自动设置
+- **IMR** 由 CPU 写入的**屏蔽字**设置，`1` 表示屏蔽，`0` 表示开放
+- **ISR** 由 8259 在 CPU 响应中断时设置相应位
+- **允许中断嵌套**时，ISR 中可以同时有多个 `1`，其中优先级最高的那个对应当前正在执行的中断服务程序
+- ! 屏蔽某个请求不会直接清除 IRR 中对应的请求位
+
+###### 8259 中断控制器/工作原理:
+
+> **Pre**: @[[#8259 中断控制器/内部结构:]]
+
+*工作原理*：
+
+1. **接收请求**：外设通过 IRQ 线提出请求，IRR 对应位置 `1`
+2. **屏蔽检查**：根据 IMR 将被屏蔽的请求排除，得到参与判优的有效请求
+
+   $$ \boxed{\text{有效请求}=\mathrm{IRR}\land\overline{\mathrm{IMR}}} $$
+
+3. **优先级裁决**：从有效请求中选出优先级最高的一个，与 ISR 中优先级最高的中断进行比较
+	- 没有有效请求：不发 `INT`
+	- 有有效请求且 ISR 全为 `0`：发 `INT`
+	- 有效请求的**最高优先级 > 正在服务的最高优先级**：发 `INT`
+	- 有效请求的**最高优先级 ≤ 正在服务的最高优先级**：不发 `INT`
+4. **CPU 响应中断**：CPU 满足中断响应条件后发出 `/INTA`，8259 对选中的中断源进行如下操作
+	- IRR 对应位清 `0`
+	- ISR 对应位置 `1`
+	- 通过数据总线向 CPU 提供中断类型号
+5. **中断服务结束**：在普通手动结束方式下，CPU 向 8259 发送中断结束命令 `EOI`，8259 将 ISR 中相应的位清 `0`
+
+<u>示例</u>: 根据 IRR、IMR、ISR 判断是否发出 INT
+
+> **X2**(img): @[CA_LQQ_PPT_Binder, p.642](attachment/CA_LQQ_PPT_Binder.pdf#page=642)
+
+<img src="attachment/c110a21325611e46c90d532b763bd760.png" width="281" alt="">
+
+课件中**左边的例子**：
+
+1. **IRR 收集中断请求**：IRQ2 和 IRQ4 同时请求中断
+
+   ```txt
+   IRQ     7 6 5 4 3 2 1 0
+   IRR     0 0 0 1 0 1 0 0
+   ```
+
+   所以 `IRR = 00010100B`
+
+2. **IMR 屏蔽不允许通过的请求**：CPU 设置了屏蔽字 `IMR = 00000100B`，即禁止 IRQ2
+
+   ```txt
+   IRQ          7 6 5 4 3 2 1 0
+
+   IRR          0 0 0 1 0 1 0 0
+   IMR          0 0 0 0 0 1 0 0
+   IMR 取反     1 1 1 1 1 0 1 1
+   ─────────────────────────────
+   有效请求     0 0 0 1 0 0 0 0
+   ```
+
+   根据 $\text{有效请求}=\mathrm{IRR}\land\overline{\mathrm{IMR}}$，现在只剩下 IRQ4
+
+3. **优先级裁决器结合 ISR 判优**：`ISR = 00001000B`，说明当前正在处理 IRQ3
+
+   ```txt
+   IR0 > IR1 > IR2 > IR3 > IR4 > IR5 > IR6 > IR7
+                      ↑     ↑
+                   正在处理  有效请求
+   ```
+
+   IRQ4 的优先级低于 IRQ3，不能打断正在进行的中断服务
+
+因此 **8259 不向 CPU 发出 INT**。
+
+看到**右边的例子**：
+
+仅将屏蔽字改为 `IMR = 00000000B`，即不屏蔽任何请求。
+
+```txt
+IRQ          7 6 5 4 3 2 1 0
+
+IRR          0 0 0 1 0 1 0 0
+IMR          0 0 0 0 0 0 0 0
+IMR 取反     1 1 1 1 1 1 1 1
+─────────────────────────────
+有效请求     0 0 0 1 0 1 0 0
+ISR          0 0 0 0 1 0 0 0
+```
+
+1. IRQ2 和 IRQ4 都通过了屏蔽检查
+2. IRQ2 的优先级高于 IRQ4，选出 IRQ2
+3. IRQ2 的优先级又高于当前正在服务的 IRQ3
+
+因此 **8259 向 CPU 发出 INT**，申请处理 IRQ2。
+
+若 CPU 响应了此次请求，则各寄存器的变化如下（假设期间没有其他新的请求，也没有修改 IMR）：
+
+| 寄存器 | 响应 IRQ2 前  | 响应 IRQ2 后  | IRQ2 服务结束，发送 EOI 后 |
+| --- | ---------- | ---------- | ------------------ |
+| IRR | `00010100` | `00010000` | `00010000`         |
+| IMR | `00000000` | `00000000` | `00000000`         |
+| ISR | `00001000` | `00001100` | `00001000`         |
+
+注意 IRQ2 抢占 IRQ3 后，IRQ3 的服务还没有结束，所以 ISR 的第 3 位仍然为 `1`。IRQ4 的请求也一直保留在 IRR 中，等待后续处理。
+
+<u>例题</u>: @[[ca-asgn#5-5-1. 8259 的请求、屏蔽与判优]]
+
+*IMR 设置原则*：
+
+> **Ref**: @[CA_LQQ_PPT_Binder, p.649](attachment/CA_LQQ_PPT_Binder.pdf#page=649)
+
+多重中断的服务程序在保护现场后需要**送新屏蔽字、开中断**，禁止同级或更低级别的请求， 开放更高级别的请求：
+
+- **高于**当前中断优先级的请求：允许抢占，IMR 对应位填 `0`
+- **等于或低于**当前中断优先级的请求：禁止抢占，IMR 对应位填 `1`
+
+这只是**手动设置**时需要遵循的设置原则，题目要是给了一个不是这么设置的 IMR 是没有错的
+
+<u>例题</u>: IMR 的设置 @[[ca-asgn#5-1-4. IR3 的中断屏蔽字]]
+
+### DMA
+
+**DMA**（直接存储器访问）的实质是**总线控制权的切换**。DMA 控制器接管总线后，直接在主存与外设之间传送数据，CPU 无须逐次执行传送指令。经过一系列处理，整批数据传送完毕后，磁盘接口发出中断请求，CPU 响应中断并进行善后处理。
+
+*概念*：
+
+- 直接存储器访问 **DMA** @[CA_LQQ_PPT_Binder, p.663](attachment/CA_LQQ_PPT_Binder.pdf#page=663)
+- <u>DMA 硬件组成</u>: @[CA_LQQ_PPT_Binder, p.665](attachment/CA_LQQ_PPT_Binder.pdf#page=665)
+	- CPU 响应逻辑
+	- DMA 控制器
+		- 控制与状态逻辑
+		- 地址计数器
+		- 交换量计数器
+	- 外设接口
+		- DMA 请求与中断请求
+		- 数据缓冲器
+		- 外设寻址逻辑
+- <u>DMA 控制器类型</u>:
+	- 单路型 @[CA_LQQ_PPT_Binder, p.666](attachment/CA_LQQ_PPT_Binder.pdf#page=666)
+	- 选择型 @[CA_LQQ_PPT_Binder, p.667](attachment/CA_LQQ_PPT_Binder.pdf#page=667)
+	- 多路型 @[CA_LQQ_PPT_Binder, p.668](attachment/CA_LQQ_PPT_Binder.pdf#page=668)
+- <u>DMA 传送的三个阶段</u>: @[CA_LQQ_PPT_Binder, p.669](attachment/CA_LQQ_PPT_Binder.pdf#page=669)
+	1. 初始化
+	2. 传送前
+	3. 传送间
+- 磁盘的 DMA 传输过程 @[CA_LQQ_PPT_Binder, p.671-672](attachment/CA_LQQ_PPT_Binder.pdf#page=671)
+
+*知识点*：
+
+- DMA 控制
+	- **实质**: **总线权切换** @[CA_LQQ_PPT_Binder, p.663](attachment/CA_LQQ_PPT_Binder.pdf#page=663)
+- **DMA 响应流程** (DMAT) @[CA_LQQ_PPT_Binder, p.664](attachment/CA_LQQ_PPT_Binder.pdf#page=664)
+  <img src="attachment/bfdb845714a0a46d1de2e1d6b48570a1.png" width="511" alt="">
+- **DMA 控制器功能** @[CA_LQQ_PPT_Binder, p.669](attachment/CA_LQQ_PPT_Binder.pdf#page=669)
+- **外设接口功能** @[CA_LQQ_PPT_Binder, p.670](attachment/CA_LQQ_PPT_Binder.pdf#page=670)
+
+---
 
 ## 练习题
 

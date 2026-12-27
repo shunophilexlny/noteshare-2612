@@ -9,6 +9,7 @@
 - [x] chap5
 - [ ] chap3-5 review
 - [ ] sum
+	- [x] index
 - [x] questions (!nearly, not reviewed)
 - [x] backlink cross-update
 
@@ -3670,8 +3671,558 @@ ISR          0 0 0 0 1 0 0 0
 
 ---
 
+## 专题汇总
+
+###### 知识点索引:
+
+1. **[[#第一章 概论|概论]]**
+	- <u>计算机中的信息</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=4|CA_LQQ_PPT_Binder, p.4]]
+		- 数据信息
+			- 数值型数据
+			- 非数值型数据
+		- 控制信息
+			- 指令序列
+			- 控制命令(微命令序列)
+	- <u>电信号</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=9|CA_LQQ_PPT_Binder, p.9]]
+		- 模拟信号
+		- 数字信号
+			- **电平信号**（电位信号） @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=10|CA_LQQ_PPT_Binder, p.10]]
+			- **脉冲信号** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=11|CA_LQQ_PPT_Binder, p.11]]
+	- 存储程序的工作方式 @[[#存储程序的工作方式:]]
+	- **冯·诺伊曼架构** @[[#冯·诺伊曼架构:]]
+	- <u>计算机硬件系统 (冯·诺伊曼架构)</u>: @[[#计算机硬件结构:]]
+		- <u>信息流</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=24|CA_LQQ_PPT_Binder, p.24]]
+			- 控制流
+			- 数据流
+			- 状态流
+		- 主机
+		- 外设
+		- CPU @[[#CPU 结构:]]
+			- 控制器 CU
+			- 运算器 ALU
+		- 存储器 @[[#存储器结构:]]
+			- **主存**(**内存**)
+			- **辅存**(**外存**)
+		- 总线 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=34|CA_LQQ_PPT_Binder, p.34]]
+		- (I/O) 接口
+	- **基本字长**: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=45|CA_LQQ_PPT_Binder, p.45]]
+	- <u>几个频率</u>：@[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=46|CA_LQQ_PPT_Binder, p.46]]
+		- **外频**(**基频**, 系统时钟频率)
+		- **主频**
+	- IPS
+	- FLOPS
+	- CPI
+	- **数据通路宽度** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=47|CA_LQQ_PPT_Binder, p.47]]
+	- **数据传输率**(带宽) @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=47|CA_LQQ_PPT_Binder, p.47]]
+2. **[[#第二章 数据的表示|数据的表示]]**
+	- 进制(数制, 进位计数制) @[[#数制系统:|数制系统]]
+		- **基数**
+		- (位)**权**
+		- $xxx\text{B},\,xxx\text{H}$ (记号)
+	- 逻辑移位 @[[#何移位:]]
+	- **算术移位** @[[#何移位:]]
+	- 无符号数
+	- 带符号数
+	- $[\mathrm{X}]_{真},\,(\mathrm{X})_{原},\,\mathrm{X}_{补}$ (记号) @[[#机器数编码的记号:]]
+	- <u>数值编码方式</u>: @[[#机器数编码 - 带符号数的表示]]
+		- **原码** @[[#原码:]]
+		- **反码** @[[#反码:]]
+		- **补码** @[[#补码:]]
+		- **移码** @[[#移码（增码）(NOTSEEN):]]
+	- **符号位** $\text{S}$
+	- **有效位**(**尾数**) $\text{M}$
+	- **模**
+	- **偏置值** @[[#移码（增码）(NOTSEEN):|移码（增码）]]
+	- **定点数** @[[#定点数:]]
+		- 定点整数 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=99|CA_LQQ_PPT_Binder, p.99]]
+		- 定点小数 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=101|CA_LQQ_PPT_Binder, p.101]]
+	- 浮点数 @[[#浮点数 - 浮点数的机器格式:|浮点数 - 浮点数的机器格式]]
+	- 阶码 $E$
+	- IEEE754 浮点数格式 @[[#IEEE754 标准浮点格式:]]
+	- **IEEE754 尾数规格化** @[[#IEEE754 尾数规格化:]]
+3. **[[#第三章 CPU|CPU]]**
+	- **[[#指令系统]]**
+		- **[[#指令格式]]**
+			- 指令
+			- 操作码
+			- 扩展操作码 @[[#扩展操作码:]]
+			- 地址码
+			- 操作数
+			- **隐地址**
+			- <u>地址结构</u>: @[[#地址结构:]]
+				- 四地址指令 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=137|CA_LQQ_PPT_Binder, p.137]]
+				- 三地址指令 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=138|CA_LQQ_PPT_Binder, p.138]]
+				- 二地址指令 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=139|CA_LQQ_PPT_Binder, p.139]]
+				- 一地址指令 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=140|CA_LQQ_PPT_Binder, p.140-141]]
+				- 零地址指令 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=142|CA_LQQ_PPT_Binder, p.142]]
+		- **[[#寻址方式]]**
+			- <u>寻址相关记号</u>：
+				- `;` 记号（汇编注释）
+				- `(X)` 记号
+				- `[X]` 记号
+				- `@(R)` 记号（双间址） @[[#模型机的指令系统]]
+			- 立即寻址
+			- 直接寻址
+				- 主存直接寻址 `M`
+				- 寄存器直接寻址 `R`
+			- 间接寻址
+				- 主存间接寻址 `(M)`
+				- 寄存器间接寻址 `(R)`
+				- 自增型寄存器间址 `(Ri)+`
+				- 自减型寄存器间址 `-(Ri)`
+				- 堆栈寻址 `(SP)+`, `-(SP)` @[[#堆栈寻址:|堆栈寻址]]
+			- 变址方式 `X(R)` @[[#变址与基址:|变址与基址]]
+				- 变址寻址
+				- 基址寻址
+				- 基址加变址方式
+				- 相对寻址
+					- [[#浮动编址:|浮动编址]]
+				- 页面寻址
+			- 形式地址 $\text{D}$
+			- 访存
+			- “向上生成”
+		- **[[#指令类型]]**
+			- 指令分类 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=196|CA_LQQ_PPT_Binder, p.196]]
+				- 双操作数指令、单操作数指令、……
+				- RR型（寄存器—寄存器型）、RS型（寄存器—存储器型）、RX型（寄存器—变址型）、SI型（存储器—立即数型）、……
+				- 指令功能分类：
+					- 传送指令
+					- 输入/输出（I/O）
+					- 运算指令（算术运算、逻辑运算指令）
+					- 程序控制类指令
+					- 处理机控制类指令等
+			- 传送类指令
+				- 一般传送类指令
+				- 堆栈指令
+				- 数据交换指令
+			- I/O指令 @[[#I/O指令:|I/O指令]]
+				- 外围设备编址
+				- 指令设置
+	- **[[#总体设计]]**
+		- **[[#模型机的指令系统]]**
+			- 指令格式：[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=214|CA_LQQ_PPT_Binder, p.214]]
+				- 双操作数指令
+				- 单操作数指令
+				- 转移指令
+			- 寻址规定：[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=216|CA_LQQ_PPT_Binder, p.216]]
+			- 寻址方式记号：[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=219|CA_LQQ_PPT_Binder, p.219]]：[[#寻址方式]]
+			- 操作记号：[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=221|CA_LQQ_PPT_Binder, p.221]]
+				- 传送类指令 ${1}$ 种：$\text{MOV}$
+				- 双操作数指令 ${5}$ 种：$\text{ADD},\;\text{SUB},\dots$
+				- 单操作数指令 ${6}$ 种：$\text{COM},\dots$
+				- 程序控制类指令 ${3}$ 种：$\text{JMP, RST, JSR}$
+			- 按字编址、按字节编址 @[[#数据通路宽度的影响:]]
+		- **[[#模型机的CPU组成]]**
+			- **寄存器**：
+				- 数据类
+					- GPR：`R0`,`R1`,`R2`,`R3`
+					- 暂存器：`C`,`D`
+				- 程序控制类
+					- `SP`（栈顶指针）
+					- `IR`
+					- `PC`（程序计数器）
+					- `PSW` @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=226|CA_LQQ_PPT_Binder, p.226]]
+						- 特征位、控制位
+						- 溢出标志
+				- 主存接口类：[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=227|CA_LQQ_PPT_Binder, p.227]]
+					- `MAR`
+					- `MDR`
+			- **运算器**：
+				- 输入选择器 `A`, `B`
+				- ALU @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=282|CA_LQQ_PPT_Binder, p.282]]
+				- 移位器
+			- **控制逻辑** @[[#控制逻辑]]
+				- 组合逻辑控制器
+				- 微程序控制器
+			- **总线**
+				- CPU 内总线 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=232|CA_LQQ_PPT_Binder, p.232]]
+				- **系统总线**：
+					- 地址总线 `AB`
+					- 数据总线 `DB`
+					- 控制总线 `CB`
+			- **时序系统**
+		- **[[#模型机CPU的数据通路结构]]**
+			- 与数据传送相关的概念 @[[#数据通路宽度的影响:|数据通路宽度的影响]]
+				- **数据通路宽度**
+				- **系统总线位数**
+		- **[[#模型机的时序控制方式]]**
+			- [[#同步控制:|同步控制]]
+			- [[#异步控制:|异步控制]]
+			- 同步扩展方式
+	- **[[#控制逻辑]]**
+		- **[[#三级时序系统]]**
+			- 三级时序结构 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=317|CA_LQQ_PPT_Binder, p.317]]
+				- **工作周期**（机器周期） @[[#工作周期:|工作周期]]
+					- 正常执行工作周期 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=318|CA_LQQ_PPT_Binder, p.318]]
+						- 取指周期 `FT`
+						- 源周期 `ST`
+						- 目的周期 `DT`
+						- 执行周期 `ET`
+					- I/O 传送控制工作周期
+						- 中断周期 `IT`
+						- DMA周期 `DMAT`
+				- **时钟周期**（节拍） @[[#时钟周期:|时钟周期]]
+				- **工作脉冲**（定时脉冲） @[[#工作脉冲:|工作脉冲]]
+			- **指令周期**
+		- **[[#指令流程与操作时间表]]**
+			- 指令流程（RTL） @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=329|CA_LQQ_PPT_Binder, p.329]]
+			- 操作时间表 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=330|CA_LQQ_PPT_Binder, p.330]]
+			- 微命令
+				- 电平型、脉冲型
+		- **[[#组合逻辑控制器:|组合逻辑控制器]]**
+		- **[[#微程序控制器]]**
+			- **微命令**（序列）
+			- **微指令**
+			- **微程序**
+			- 控制储存器 CM
+			- 两级时序：[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=387|CA_LQQ_PPT_Binder, p.387]]
+				- 微周期 $\mu \text{I}$
+				- 工作脉冲
+			- 微指令寄存器 $\mu \text{IR}$
+			- 微地址 $\mu \text{AR}$
+	- **[[#算术逻辑]]**
+		- **[[#运算部件]]**
+			- **加法器**
+				- 半加器
+				- 全加器
+				- 串行加法器
+				- 并行加法器
+					- n位全加器
+					- 进位链
+				- 进位链 @[[#加法器进位链:|加法器进位链]]
+					- 进位信号逻辑
+					- 进位产生函数
+					- 进位传递函数
+				- 进位链加法器
+					- 串行进位链
+					- 并行进位链
+					- 分组进位
+			- **ALU**
+				- 一位ALU [[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=277|CA_LQQ_PPT_Binder, p.277]]
+				- 四位ALU芯片 [[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=278|CA_LQQ_PPT_Binder, p.278]]
+			- **运算器组织**：[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=280|CA_LQQ_PPT_Binder, p.280]]
+				- 运算器基本逻辑组成：ALU、寄存器组、判别逻辑
+				- 带多路选择器的运算器
+				- 带暂存器的运算器
+		- **[[#运算方法]]**
+			- **定点加减法**
+				- 补码运算 [[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=286|CA_LQQ_PPT_Binder, p.286]]
+				- 溢出判断 @[[#补码加减法运算的溢出判断:|补码加减法运算的溢出判断]]
+					- 和判断
+					- 进位判断
+					- 双符号位判断
+			- **定点乘法**
+				- [[#原码一位乘法:|原码一位乘法]]
+			- **定点除法**
+				- [[#原码不恢复余数除法:|原码不恢复余数除法]]
+	- **[[#MIPS32 架构(NOUSE)|MIPS32 架构]]**
+	- **[[#流水线(NOUSE)|流水线]]**
+		- 指令流水线
+		- 流水深度
+		- 超标量
+		- 超流水
+		- 超标量超流水处理技术：[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=461|CA_LQQ_PPT_Binder, p.461]]
+		- 流水线冒险
+4. **[[#第四章 存储子系统|存储子系统]]**
+	- **[[#存储子系统概述]]**
+		- 瓶颈问题 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=470|CA_LQQ_PPT_Binder, p.470]]
+		- **三级存储结构** @[[#三级存储器对比:]] @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=471|CA_LQQ_PPT_Binder, p.471]]
+			- 外储存器(**外存**) @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=472|CA_LQQ_PPT_Binder, p.472]]
+			- 主存储器(**主存**, **内存**) @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=473|CA_LQQ_PPT_Binder, p.473]]
+			- 高速缓存(**Cache**) @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=474|CA_LQQ_PPT_Binder, p.474]]
+		- <u>存储器分类</u>:
+			- <u>按存储介质</u>:
+				- 半导体存储器 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=475|CA_LQQ_PPT_Binder, p.475]] @[[#半导体存储原理和主存的组织]]
+				- 磁表面存储器 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=476|CA_LQQ_PPT_Binder, p.476]]
+				- 光盘存储器 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=477|CA_LQQ_PPT_Binder, p.477]]
+			- <u>按访问方式</u>:
+				- **RAM** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=478|CA_LQQ_PPT_Binder, p.478]]
+					- <u>RAM 读写特性分类</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=479|CA_LQQ_PPT_Binder, p.479]]
+						- **RWM**
+							- SDR
+							- DDR
+						- **ROM**
+							- **固存**
+							- PROM
+							- EPROM
+							- EEPROM
+							- **闪存**
+				- **SAM** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=480|CA_LQQ_PPT_Binder, p.480]]
+				- **DAM** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=481|CA_LQQ_PPT_Binder, p.481]]
+		- <u>存储器技术指标</u> @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=482|CA_LQQ_PPT_Binder, p.482]]
+			- 存取时间(访问时间) $\mathrm{T_{A}}$
+			- 存取周期 $\mathrm{T_{M}}$
+			- 数据传输率 DTR
+			- SAM 指标 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=483|CA_LQQ_PPT_Binder, p.483]]
+			- DAM 指标 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=483|CA_LQQ_PPT_Binder, p.483]]
+	- **[[#半导体存储原理和主存的组织]]**
+		- <u>存储层次</u>: @[[#存储层次:]]
+			1. 存储元
+			2. 存储单元
+			3. 存储芯片
+			4. 存储器
+		- <u>按信息存储原理分类</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=485|CA_LQQ_PPT_Binder, p.485]]
+			- 静态存储器 **SRAM** （静态MOS型）
+			- 动态存储器 **DRAM** （动态MOS型）
+		- 存储芯片 $n\mathrm{K}\times m \mathrm{b}$ (记号) @[[#存储芯片规格:|存储芯片规格]]
+		- <u>SRAM</u>:
+			- 六管单元电路存储元 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=486|CA_LQQ_PPT_Binder, p.486]]
+			- <u>存储芯片</u>: @[[#SRAM 常用芯片:|SRAM 常用芯片]]
+				- **SRAM 2114** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=487|CA_LQQ_PPT_Binder, p.487]]
+				- SRAM 6264 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=488|CA_LQQ_PPT_Binder, p.488]]
+		- <u>DRAM</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=489|CA_LQQ_PPT_Binder, p.489]]
+			- DRAM 存储原理 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=489|CA_LQQ_PPT_Binder, p.489]]
+			- 刷新 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=489|CA_LQQ_PPT_Binder, p.489]]
+			- 四管单元电路存储元 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=490|CA_LQQ_PPT_Binder, p.490]] #Pending
+				- 写 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=491|CA_LQQ_PPT_Binder, p.491]]
+				- 读 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=493|CA_LQQ_PPT_Binder, p.493]]
+				- 保持 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=495|CA_LQQ_PPT_Binder, p.495]]
+			- 单管单元 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=496|CA_LQQ_PPT_Binder, p.496]] #Pending
+				- 单管单元的工作 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=497|CA_LQQ_PPT_Binder, p.497]]
+			- DRAM 2164 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=498|CA_LQQ_PPT_Binder, p.498]] #Pending
+			- <u>DRAM 的刷新</u>:
+				- **刷新** @[[file:C:/__VAULTS/RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=538|CA_LQQ_PPT_Binder, p.538]]
+				- **重写** @[[file:C:/__VAULTS/RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=538|CA_LQQ_PPT_Binder, p.538]]
+				- **最大刷新间隔** $2\mathrm{ms}$ @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=539|CA_LQQ_PPT_Binder, p.539]]
+				- 刷新周期 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=539|CA_LQQ_PPT_Binder, p.539]]
+				- <u>DRAM 刷新方式</u>:
+					- 集中刷新 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=540|CA_LQQ_PPT_Binder, p.540]]
+					- 分散刷新 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=541|CA_LQQ_PPT_Binder, p.541]]
+					- **异步刷新** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=541|CA_LQQ_PPT_Binder, p.541]]
+		- 逻辑设计 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=503|CA_LQQ_PPT_Binder, p.503]]
+			- 片选地址译码 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=511|CA_LQQ_PPT_Binder, p.511]]
+			- <u>片选译码电路</u>
+				- 基本逻辑门 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=517|CA_LQQ_PPT_Binder, p.517]]
+				- **74LS138 译码器** (3-8 译码器) @[[#74LS138:]]
+				- 74LS139 译码器 (2-4 译码器) @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=513|CA_LQQ_PPT_Binder, p.513]]
+			- <u>片选译码方式</u> @[[#地址译码方式区别:]] @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=514|CA_LQQ_PPT_Binder, p.514]]
+				- **全地址译码** @[[#全地址译码设计:]]
+				- **部分地址译码** @[[#部分地址译码设计:]]
+				- 线译码 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=515|CA_LQQ_PPT_Binder, p.515]]
+		- <u>主存储器的校验</u> @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=543|CA_LQQ_PPT_Binder, p.543]]
+			- 冗余校验
+			- 校验码
+			- **奇校验** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=543|CA_LQQ_PPT_Binder, p.543]]
+			- **偶校验** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=543|CA_LQQ_PPT_Binder, p.543]]
+			- 偶校验逻辑电路 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=545|CA_LQQ_PPT_Binder, p.545]]
+	- **[[#磁表面存储器 Pending|磁表面存储器]]** #Pending
+		- 存储原理 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=549|CA_LQQ_PPT_Binder, p.549]]
+			- 磁层
+			- 磁头
+			- 写入 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=550|CA_LQQ_PPT_Binder, p.550]]
+			- 读出 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=551|CA_LQQ_PPT_Binder, p.551]]
+		- 磁记录编码方式 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=552|CA_LQQ_PPT_Binder, p.552]]
+			- 归零制（RZ）
+			- 不归零制（NRZ）
+				- 不归零-1 制（NRZ1） @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=553|CA_LQQ_PPT_Binder, p.553]]
+					- 波形 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=554|CA_LQQ_PPT_Binder, p.554]]
+					- 外同步 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=555|CA_LQQ_PPT_Binder, p.555]]
+				- 调相制（PM） @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=556|CA_LQQ_PPT_Binder, p.556]]
+					- 波形与自同步 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=557|CA_LQQ_PPT_Binder, p.557]]
+				- 调频制（FM） @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=558|CA_LQQ_PPT_Binder, p.558]]
+					- 波形与自同步 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=559|CA_LQQ_PPT_Binder, p.559]]
+				- 改进型调频制（$\mathrm{M^2F}$） @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=560|CA_LQQ_PPT_Binder, p.560]]
+					- 波形与自同步 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=561|CA_LQQ_PPT_Binder, p.561]]
+		- 磁盘存储器
+			- 组成 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=562|CA_LQQ_PPT_Binder, p.562]]
+				- 磁盘控制器
+				- 磁盘驱动器
+					- 盘片、磁头、定位系统、传动系统
+			- 信息分布
+				- 盘组、记录面、磁道 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=563|CA_LQQ_PPT_Binder, p.563]]
+				- 扇区 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=564|CA_LQQ_PPT_Binder, p.564]]
+				- 圆柱面 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=565|CA_LQQ_PPT_Binder, p.565]]
+				- 磁道格式 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=566|CA_LQQ_PPT_Binder, p.566]]
+					- 索引脉冲、间隔
+					- 扇区
+						- 标志区
+						- 数据区
+			- 磁盘寻址信息 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=567|CA_LQQ_PPT_Binder, p.567]]
+				- 驱动器号、圆柱面号、磁头号、扇区号、交换量
+			- <u>技术指标</u>
+				- <u>记录密度</u> @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=568|CA_LQQ_PPT_Binder, p.568]]
+					- 道密度
+					- 位密度
+				- <u>存储容量</u> @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=569|CA_LQQ_PPT_Binder, p.569]]
+					- 非格式化容量
+					- 格式化容量
+				- <u>速度指标</u> @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=569|CA_LQQ_PPT_Binder, p.569]]
+					- 平均定位时间
+						- **平均寻道时间**
+						- **平均旋转等待时间**
+					- **数据传输率**
+		- 循环校验码（CRC）@[[#CRC 校验:]] @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=570|CA_LQQ_PPT_Binder, p.570]]
+	- **[[#计算机三级存储体系]]**
+		- 三级存储结构 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=574|CA_LQQ_PPT_Binder, p.574]]
+			- Cache @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=575|CA_LQQ_PPT_Binder, p.575]]
+			- 主存
+			- 外存
+		- Cache 与主存的映射 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=576|CA_LQQ_PPT_Binder, p.576]]
+			- 等长分块
+			- 映射方式
+				- 直接映射
+				- 全相联映射
+				- 组相联映射
+			- 替换算法 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=577|CA_LQQ_PPT_Binder, p.577]]
+				- 最不经常使用（LFU）
+				- 近期最久未使用（LRU）
+				- 随机替换
+			- Cache 读写
+				- Cache 写 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=578|CA_LQQ_PPT_Binder, p.578]]
+					- 通写
+					- 回写
+				- Cache 读 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=579|CA_LQQ_PPT_Binder, p.579]]
+					- 旁路式读
+					- 通过式读
+		- 主存与外存的映射 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=580|CA_LQQ_PPT_Binder, p.580]]
+			- 虚拟存储器
+			- 虚实地址映射
+	- 本章小结 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=581|CA_LQQ_PPT_Binder, p.581]]
+5. **[[#第五章 输入输出系统|输入输出系统]]**
+	- **[[#总线]]**
+		- **总线**(概念) @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=586|CA_LQQ_PPT_Binder, p.586]]
+		- <u>总线分类</u>:
+			- <u>按功能（层次）</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=587|CA_LQQ_PPT_Binder, p.587]]
+				- **片内总线**（**内总线**）
+				- **局部总线**（片级总线）
+				- **系统总线**（板级总线）
+				- **外总线**（通信总线）
+			- <u>按时序控制方式</u>:
+				- **同步总线** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=589|CA_LQQ_PPT_Binder, p.589]]
+				- **异步总线** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=590|CA_LQQ_PPT_Binder, p.590]]
+					- 主设备、从设备 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=591|CA_LQQ_PPT_Binder, p.591]]
+					- <u>异步应答方式</u>:
+						- 不互锁 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=591|CA_LQQ_PPT_Binder, p.591]]
+						- 半互锁 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=592|CA_LQQ_PPT_Binder, p.592]]
+						- 全互锁 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=592|CA_LQQ_PPT_Binder, p.592]]
+				- **扩展同步总线** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=593|CA_LQQ_PPT_Binder, p.593]]
+					- 等待周期 $T_w$
+			- <u>按数据传送格式</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=595|CA_LQQ_PPT_Binder, p.595]]
+				- 并行总线
+				- 串行总线
+		- **总线仲裁** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=596|CA_LQQ_PPT_Binder, p.596]]
+			- 集中式仲裁 @[[file:C:/__VAULTS/RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=596|CA_LQQ_PPT_Binder, p.596]]
+				- 链式查询 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=597|CA_LQQ_PPT_Binder, p.597]]
+				- 计数器定时查询 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=598|CA_LQQ_PPT_Binder, p.598]]
+				- 独立请求 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=599|CA_LQQ_PPT_Binder, p.599]]
+			- 分布式仲裁 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=600|CA_LQQ_PPT_Binder, p.600]]
+		- 总线标准 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=601|CA_LQQ_PPT_Binder, p.601]]
+	- **[[#接口]]**
+		- (I/O) 接口 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=603|CA_LQQ_PPT_Binder, p.603]]
+		- <u>接口分类</u>:
+			- <u>按<strong>数据传送格式</strong></u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=605|CA_LQQ_PPT_Binder, p.605]]
+				- 并行接口
+				- 串行接口
+			- <u>按时序控制方式</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=606|CA_LQQ_PPT_Binder, p.606]]
+				- 同步接口
+				- 异步接口
+			- <u>按 I/O 传送控制方式</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=606|CA_LQQ_PPT_Binder, p.606]]
+				- 直接程序传送接口
+				- 中断接口
+				- DMA 接口
+		- **硬件隐指令** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=607|CA_LQQ_PPT_Binder, p.607]]
+		- <u>不同的 I/O 控制方式</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=607|CA_LQQ_PPT_Binder, p.607]]
+			- 直接程序传送方式 @[[#直接程序传送]]
+			- 中断方式 @[[#中断]]
+			- DMA 方式 @[[#DMA]]
+	- **[[#直接程序传送]]**
+		- 无条件传送(无条件直接程序传送方式)
+			- 输入接口 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=611|CA_LQQ_PPT_Binder, p.611]]
+			- 输出接口 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=612|CA_LQQ_PPT_Binder, p.612]]
+		- **程序查询传送方式**（条件传送） @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=614|CA_LQQ_PPT_Binder, p.614]]
+			- 外设状态与状态字
+				- 空闲
+				- 工作
+				- 结束
+			- 输入流程 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=615|CA_LQQ_PPT_Binder, p.615]]
+			- 输出流程 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=617|CA_LQQ_PPT_Binder, p.617]]
+	- **[[#中断]]**
+		- **[[#中断基本概念]]**
+			- **中断**(概念) @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=622|CA_LQQ_PPT_Binder, p.622]]
+			- <u>中断的分类</u>:
+				- **硬件中断**、**软中断** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=625|CA_LQQ_PPT_Binder, p.625]]
+				- **内中断**(内部中断)、**外中断**(外部中断) @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=625|CA_LQQ_PPT_Binder, p.625]]
+				- **可屏蔽**中断、**非屏蔽**中断 NMI @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=626|CA_LQQ_PPT_Binder, p.626]]
+				- **向量**中断、**非向量**中断 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=626|CA_LQQ_PPT_Binder, p.626]]
+			- <u>中断系统的软硬件组织</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=628|CA_LQQ_PPT_Binder, p.628]]
+				- <u>硬件</u>:
+					- I/O 接口
+					- CPU 响应逻辑
+				- <u>软件</u>:
+					- **中断请求源** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=628|CA_LQQ_PPT_Binder, p.628]]
+						- 外部硬件中断源
+						- 内部硬件中断源
+						- 软中断指令 `INT n`
+					- **中断服务程序** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=629|CA_LQQ_PPT_Binder, p.629]]
+					- **中断向量表** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=629|CA_LQQ_PPT_Binder, p.629]]
+						- **中断向量**
+						- **中断类型号**(中断号, 中断类型码, 中断向量号)
+						- 向量地址
+		- **[[#外中断全过程]]** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=632|CA_LQQ_PPT_Binder, p.632]]
+			1. **中断请求信号的产生**
+				- <u>接口结构</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=633|CA_LQQ_PPT_Binder, p.633]]
+					- 完成标志
+					- **屏蔽字**
+					- 请求触发器
+			2. **中断请求信号的传送**
+				- 单独请求线 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=634|CA_LQQ_PPT_Binder, p.634]]
+				- 公共请求线 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=634|CA_LQQ_PPT_Binder, p.634]]
+				- 二维结构 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=635|CA_LQQ_PPT_Binder, p.635]]
+				- 混合结构 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=636|CA_LQQ_PPT_Binder, p.636]]
+			3. **中断判优**
+				- **中断允许标志**(允许中断位) `IF` @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=637|CA_LQQ_PPT_Binder, p.637]]
+				- 软件判优 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=638|CA_LQQ_PPT_Binder, p.638]]
+				- 硬件判优
+					- 独立请求线并行判优 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=639|CA_LQQ_PPT_Binder, p.639]]
+					- 链式优先排队 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=640|CA_LQQ_PPT_Binder, p.640]]
+					- 专用芯片判优 (**8259 中断控制器**) @[[#8259 中断控制器/内部结构:|8259 中断控制器/内部结构]] @[[#8259 中断控制器/工作原理:|8259 中断控制器/工作原理]]
+			4. **中断响应**
+				- 中断请求 $\mathrm{INTR}$ @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=645|CA_LQQ_PPT_Binder, p.645]]
+				- 中断响应 $\mathrm{\overline{INTA}}$ @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=645|CA_LQQ_PPT_Binder, p.645]]
+				- **中断周期 IT** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=646|CA_LQQ_PPT_Binder, p.646]] @[[#中断响应与处理过程:|中断响应与处理过程]] @[[#中断周期 IT:]]
+			5. **中断服务处理及返回**
+				- **单级中断** @[[#中断响应与处理过程:|中断响应与处理过程]] @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=648|CA_LQQ_PPT_Binder, p.648]]
+				- **多重中断** @[[#中断响应与处理过程:|中断响应与处理过程]] @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=649|CA_LQQ_PPT_Binder, p.649]]
+				- 中断嵌套 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=650|CA_LQQ_PPT_Binder, p.650]]
+		- **[[#中断控制器和接口 Pending|中断控制器和接口]]** #Pending
+			- <u>中断接口寄存器级组成</u>:
+				- 端口地址译码 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=651|CA_LQQ_PPT_Binder, p.651]]
+				- 命令字寄存器 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=651|CA_LQQ_PPT_Binder, p.651]]
+				- 状态字寄存器 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=652|CA_LQQ_PPT_Binder, p.652]]
+				- 数据缓冲器 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=652|CA_LQQ_PPT_Binder, p.652]]
+				- 控制逻辑 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=653|CA_LQQ_PPT_Binder, p.653]]
+				- 公用中断控制器 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=653|CA_LQQ_PPT_Binder, p.653]]
+			- 工作过程 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=654|CA_LQQ_PPT_Binder, p.654]]
+		- 8086/8088 中断系统 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=655|CA_LQQ_PPT_Binder, p.655]] #Pending
+		- 本节小结 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=660|CA_LQQ_PPT_Binder, p.660]]
+	- **[[#DMA]]**
+		- 直接存储器访问 **DMA** @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=663|CA_LQQ_PPT_Binder, p.663]]
+		- <u>DMA 硬件组成</u>: @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=665|CA_LQQ_PPT_Binder, p.665]]
+			- CPU 响应逻辑
+			- DMA 控制器
+				- 控制与状态逻辑
+				- 地址计数器
+				- 交换量计数器
+			- 外设接口
+				- DMA 请求与中断请求
+				- 数据缓冲器
+				- 外设寻址逻辑
+		- <u>DMA 控制器类型</u>:
+			- 单路型 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=666|CA_LQQ_PPT_Binder, p.666]]
+			- 选择型 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=667|CA_LQQ_PPT_Binder, p.667]]
+			- 多路型 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=668|CA_LQQ_PPT_Binder, p.668]]
+		- <u>DMA 传送的三个阶段</u>: @[[file:C:/__VAULTS/RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=669|CA_LQQ_PPT_Binder, p.669]]
+			1. 初始化
+			2. 传送前
+			3. 传送间
+		- 磁盘的 DMA 传输过程 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=671|CA_LQQ_PPT_Binder, p.671-672]]
+	- 本章小结 @[[file:../../RES/CS-CA/CA_LQQ_PPT_Binder.pdf#page=673|CA_LQQ_PPT_Binder, p.673]]
+
+---
+
 ## 练习题
 
 依旧没得期末真题，下面是 LQQ 的全部作业题汇总：
 
 > **To**: @[[ca-asgn|作业答案全解]]
+

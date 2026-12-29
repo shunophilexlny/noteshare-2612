@@ -8,8 +8,9 @@
 
 - [x] [软工](se.md): 已经考到，停止更新
 - [x] [编译](ct.md): 已经考到，停止更新
-- [ ] [计组](ca.md): 冲刺中，正在最后冲刺
+- [x] [计组](ca.md): 已经考到，停止更新
 - [ ] [概率论](attachment/GUNMU.jpg): 准备开始预习
+   - [ ] [概率论练习题]: 正在整理
 
 ## 使用和更新
 
@@ -61,6 +62,7 @@ Obsidian 内主要阅读使用：
 - 编译 CAL 和 DFH 的课件 [CT_CAL](attachment/CT_CAL_PPT.pdf) / [CT_DFH](attachment/CT_DFH_PPT.pdf)
 - 软工的雷霆 1000 页课件合订本 [XY-QWZ](attachment/XY-QWZ-PPT.pdf)
 - 计组 LQQ 的课件 [LQQ](attachment/CA_LQQ_PPT_Binder.pdf)
+- 概率论[教材](attachment/概率论与数理统计教材(第四版).pdf)，可能不会用 PJY 的课件了（因为风格太狂野了真的不好整理
 
 标了 `MISSING` 的文件没收进仓库，可能后面会直接去掉，或者等我整理好了再放上来。
 
@@ -76,6 +78,7 @@ Obsidian 内主要阅读使用：
 	- 前三章内容是手搓的，还没经过 AI 审查
 	- 后面都是叫 AI 根据前三章的笔记风格生成的，部分经过人工核验和改动
 	- 第六章还没来得及看，格式可能有问题
+- [概率论练习题](ps-ex.md): 纯 AI 无人工，还没看过
 
 ## 许可证
 
